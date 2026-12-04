@@ -1,29 +1,53 @@
 User-agent: *
 Allow: /
+Disallow: /ARTICLE_PUBLISHING_STANDARD/
+Disallow: /assets/css/style.css
 
 User-agent: OAI-SearchBot
 Allow: /
+Disallow: /ARTICLE_PUBLISHING_STANDARD/
+Disallow: /assets/css/style.css
 
 User-agent: GPTBot
 Allow: /
+Disallow: /ARTICLE_PUBLISHING_STANDARD/
+Disallow: /assets/css/style.css
 User-agent: ClaudeBot
 Allow: /
+Disallow: /ARTICLE_PUBLISHING_STANDARD/
+Disallow: /assets/css/style.css
 User-agent: PerplexityBot
 Allow: /
+Disallow: /ARTICLE_PUBLISHING_STANDARD/
+Disallow: /assets/css/style.css
 User-agent: Google-Extended
 Allow: /
+Disallow: /ARTICLE_PUBLISHING_STANDARD/
+Disallow: /assets/css/style.css
 
 User-agent: Baiduspider
 Allow: /
+Disallow: /ARTICLE_PUBLISHING_STANDARD/
+Disallow: /assets/css/style.css
 User-agent: Baiduspider-image
 Allow: /
+Disallow: /ARTICLE_PUBLISHING_STANDARD/
+Disallow: /assets/css/style.css
 User-agent: 360Spider
 Allow: /
+Disallow: /ARTICLE_PUBLISHING_STANDARD/
+Disallow: /assets/css/style.css
 User-agent: Sogou web spider
 Allow: /
+Disallow: /ARTICLE_PUBLISHING_STANDARD/
+Disallow: /assets/css/style.css
 User-agent: Sogou inst spider
 Allow: /
+Disallow: /ARTICLE_PUBLISHING_STANDARD/
+Disallow: /assets/css/style.css
 User-agent: Bytespider
 Allow: /
+Disallow: /ARTICLE_PUBLISHING_STANDARD/
+Disallow: /assets/css/style.css
 
 Sitemap: https://luxedupartners.lu/sitemap.xml

@@ -40,10 +40,10 @@
 {
  "@context":"https://schema.org","@graph":[
  {"@type":"WebSite","@id":"{{ '/#website' | absolute_url }}","url":{{ site.url | jsonify }},"name":{{ site.title | jsonify }},"alternateName":"LEP","inLanguage":["zh-CN","en","fr"],"publisher":{"@id":"{{ '/#organization' | absolute_url }}"}},
- {"@type":["Organization","ProfessionalService"],"@id":"{{ '/#organization' | absolute_url }}",
+ {"@type":["EducationalOrganization","Organization"],"@id":"{{ '/#organization' | absolute_url }}",
   "name":{{ site.org.brand | jsonify }},"alternateName":"LEP","email":{{ site.email | jsonify }},
   "logo":"{{ '/assets/brand/lep-logo.jpg' | absolute_url }}",
-  "url":{{ site.url | jsonify }},
+  "url":{{ '/' | absolute_url | jsonify }},
   "address":{"@type":"PostalAddress","addressLocality":{{ site.org.locality | jsonify }},"addressCountry":{{ site.org.country | jsonify }}},
   "areaServed":[{"@type":"Country","name":"Luxembourg"},{"@type":"Country","name":"Switzerland"},{"@type":"Country","name":"Netherlands"}],
   "contactPoint":[
@@ -57,7 +57,7 @@
   "name":"{{ site.author.name }}","alternateName":"{{ site.author.alt_name }}",
   "jobTitle":"{{ site.author.job_title }}","url":"{{ site.author.url | absolute_url }}",
   "description":{{ identity.summary | jsonify }},
-  "sameAs":["https://space.bilibili.com/1159665750/","https://www.youtube.com/channel/UCS_sDG3qfrovEc_JdqVJx8g","{{ '/authors/james-liu/' | absolute_url }}","{{ '/zh/authors/james-liu/' | absolute_url }}","{{ '/fr/authors/james-liu/' | absolute_url }}"],
+  "sameAs":["https://space.bilibili.com/1159665750/","https://www.youtube.com/channel/UCS_sDG3qfrovEc_JdqVJx8g","{{ '/en/authors/james-liu/' | absolute_url }}","{{ '/zh/authors/james-liu/' | absolute_url }}","{{ '/fr/authors/james-liu/' | absolute_url }}"],
   "worksFor":{"@id":"{{ '/#organization' | absolute_url }}"},
   "address":{"@type":"PostalAddress","addressCountry":"LU"}}
  ]}

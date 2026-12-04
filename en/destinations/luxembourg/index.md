@@ -51,4 +51,4 @@
 
 ## About James Liu and LEP
 
-[About James Liu and LEP](/authors/james-liu/) · [School visits](/en/fieldwork/) · [School decisions](/en/guides/school-decisions/) · [School names and profiles](/en/school-guides/)
+[About James Liu and LEP](/en/authors/james-liu/) · [School visits](/en/fieldwork/) · [School decisions](/en/guides/school-decisions/) · [School names and profiles](/en/school-guides/)

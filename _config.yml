@@ -6,12 +6,19 @@ email: contact@luxedupartners.lu
 markdown: kramdown
 permalink: /:categories/:title/
 
+# null disables GitHub Pages' default primer theme, which otherwise publishes /assets/css/style.css
+theme: null
+
 plugins:
   - jekyll-feed
+  - jekyll-optional-front-matter
+  - jekyll-default-layout
+  - jekyll-titles-from-headings
 
 exclude:
   - README.md
   - WRITING.md
+  - ARTICLE_PUBLISHING_STANDARD.md
   - Gemfile
   - Gemfile.lock
 
@@ -79,5 +86,5 @@ org:
 author:
   name: James Liu
   alt_name: 修印先生
-  url: /authors/james-liu/
+  url: /en/authors/james-liu/
   job_title: Founder
