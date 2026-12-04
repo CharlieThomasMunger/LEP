@@ -1,0 +1,95 @@
+{%- assign contact_lang = page.lang | default: lang -%}
+{%- assign contact_placement = include.placement | default: 'end' -%}
+{%- assign source_slug = '' -%}
+{%- assign source_parts = page.url | split: '/' -%}
+{%- for part in source_parts -%}
+  {%- if part != '' -%}{%- assign source_slug = part -%}{%- endif -%}
+{%- endfor -%}
+{%- assign source_code = contact_lang | append: '-' | append: source_slug -%}
+{%- if contact_lang == 'zh' -%}
+  {%- capture mail_subject -%}咨询 {{ source_code }}{%- endcapture -%}
+  {%- capture mail_body -%}孩子年级：
+计划入学年份：
+预算：
+想问的问题：
+文章代号：{{ source_code }}{%- endcapture -%}
+  {%- capture wa_text -%}您好，我想结合孩子的情况咨询。文章代号：{{ source_code }}。孩子年级： 计划入学年份： 预算： 想问的问题：{%- endcapture -%}
+  {%- assign contact_label = '联系 LEP' -%}
+  {%- assign contact_lead = '想结合孩子的情况聊聊这个项目？发条消息，我们回复下一步。' -%}
+  {%- assign source_label = '文章代号' -%}
+  {%- assign email_copy_label = '复制邮箱' -%}
+  {%- assign close_label = '关闭' -%}
+{%- elsif contact_lang == 'fr' -%}
+  {%- capture mail_subject -%}Demande {{ source_code }}{%- endcapture -%}
+  {%- capture mail_body -%}Niveau :
+Année de rentrée :
+Budget :
+Question :
+Référence : {{ source_code }}{%- endcapture -%}
+  {%- capture wa_text -%}Bonjour, j’aimerais vous écrire au sujet d’un programme. Référence : {{ source_code }}. Niveau : Année de rentrée : Budget : Question :{%- endcapture -%}
+  {%- assign contact_label = 'Contacter LEP' -%}
+  {%- assign contact_lead = 'Hésitez-vous entre plusieurs programmes ? Écrivez-nous.' -%}
+  {%- assign source_label = 'Référence' -%}
+  {%- assign email_copy_label = 'Copier' -%}
+  {%- assign close_label = 'Fermer' -%}
+{%- else -%}
+  {%- capture mail_subject -%}Enquiry {{ source_code }}{%- endcapture -%}
+  {%- capture mail_body -%}Grade:
+Intended start year:
+Budget:
+Question:
+Source: {{ source_code }}{%- endcapture -%}
+  {%- capture wa_text -%}Hello, I would like to ask about a programme. Source: {{ source_code }}. Grade: Intended start year: Budget: Question:{%- endcapture -%}
+  {%- assign contact_label = 'Contact LEP' -%}
+  {%- assign contact_lead = 'Want help choosing the right programme? Send us a short note.' -%}
+  {%- assign source_label = 'Source' -%}
+  {%- assign email_copy_label = 'Copy' -%}
+  {%- assign close_label = 'Close' -%}
+{%- endif -%}
+{%- assign subject_q = mail_subject | strip | uri_escape -%}
+{%- assign body_q = mail_body | strip | uri_escape -%}
+{%- assign wa_q = wa_text | strip | uri_escape -%}
+{%- capture mail_href -%}mailto:contact@luxedupartners.lu?subject={{ subject_q }}&body={{ body_q }}{%- endcapture -%}
+{%- capture wa_href -%}https://wa.me/352661221289?text={{ wa_q }}{%- endcapture -%}
+{%- capture contact_facts -%}
+<p class="lep-source-line">{{ source_label }} <span class="lep-source-code">{{ source_code }}</span></p>
+{%- if contact_lang == 'zh' -%}
+<p class="lep-wechat-line">微信 <strong class="lep-wechat-id">xiuyinxiansheng</strong></p>
+<div class="lep-wechat-qr-slot" data-qr-slot="wechat"></div>
+{%- endif -%}
+<p class="lep-email-line"><a class="lep-email-address" href="{{ mail_href | strip }}">contact@luxedupartners.lu</a> <button type="button" class="lep-copy-button" data-lep-copy="email" data-lep-channel="email" data-lep-placement="{{ contact_placement }}" data-lep-source="{{ source_code }}">{{ email_copy_label }}</button></p>
+<p class="lep-phone-line">WhatsApp <span class="lep-phone">+352661221289</span></p>
+{%- endcapture -%}
+{%- capture contact_details -%}
+<p class="lep-contact-lead">{{ contact_lead }}</p>
+{{ contact_facts }}
+{%- endcapture -%}
+{%- capture contact_actions -%}
+<p class="lep-article-contact-actions">
+{%- if contact_lang == 'zh' -%}
+<button type="button" class="lep-channel" data-lep-copy="wechat" data-lep-channel="wechat" data-lep-placement="{{ contact_placement }}" data-lep-source="{{ source_code }}">复制微信号</button><a class="lep-channel" href="{{ mail_href | strip }}" data-lep-channel="email" data-lep-placement="{{ contact_placement }}" data-lep-source="{{ source_code }}">邮件咨询</a><a class="lep-channel" href="{{ wa_href | strip }}" data-lep-channel="whatsapp" data-lep-placement="{{ contact_placement }}" data-lep-source="{{ source_code }}">WhatsApp</a>
+{%- elsif contact_lang == 'fr' -%}
+<a class="lep-channel" href="{{ wa_href | strip }}" data-lep-channel="whatsapp" data-lep-placement="{{ contact_placement }}" data-lep-source="{{ source_code }}">WhatsApp</a><a class="lep-channel" href="{{ mail_href | strip }}" data-lep-channel="email" data-lep-placement="{{ contact_placement }}" data-lep-source="{{ source_code }}">E-mail</a>
+{%- else -%}
+<a class="lep-channel" href="{{ wa_href | strip }}" data-lep-channel="whatsapp" data-lep-placement="{{ contact_placement }}" data-lep-source="{{ source_code }}">WhatsApp</a><a class="lep-channel" href="{{ mail_href | strip }}" data-lep-channel="email" data-lep-placement="{{ contact_placement }}" data-lep-source="{{ source_code }}">Email</a>
+{%- endif -%}
+</p>
+<p class="lep-copy-status" role="status" aria-live="polite"></p>
+{%- endcapture -%}
+{%- if contact_placement == 'sticky' -%}
+<div class="lep-sticky" data-lep-contact="sticky" data-lep-source="{{ source_code }}">
+  <div class="lep-sticky-bar">
+    <button type="button" class="lep-sticky-toggle" aria-expanded="false" aria-controls="lep-sticky-panel">{{ contact_lead }}</button>
+    <button type="button" class="lep-sticky-close" aria-label="{{ close_label }}">×</button>
+  </div>
+  <div class="lep-sticky-panel" id="lep-sticky-panel">
+    {{ contact_facts }}
+    {{ contact_actions }}
+  </div>
+</div>
+{%- else -%}
+<aside class="lep-article-contact" {% if contact_placement == 'end' %}id="contact-lep" {% endif %}data-lep-contact="{{ contact_placement }}" data-lep-source="{{ source_code }}" aria-label="{{ contact_label }}">
+{{ contact_details }}
+{{ contact_actions }}
+</aside>
+{%- endif -%}

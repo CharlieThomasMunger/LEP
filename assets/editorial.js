@@ -53,25 +53,129 @@
 
 // Copy only when requested; nothing is sent or stored by this page.
 (() => {
+  const lang = document.documentElement.lang.slice(0, 2);
+  const wechatArticle = '已复制，请打开微信 → 添加朋友 → 粘贴，验证消息可填文章代号';
+  const wechatFooter = '微信号已复制，请在微信添加朋友。';
+  const emailOk = lang === 'zh' ? '邮箱已复制' : lang === 'fr' ? 'Adresse e-mail copiée' : 'Email address copied';
+  const manual = lang === 'zh' ? '请长按或手动复制选中的文字。' : lang === 'fr' ? 'Sélectionnez le texte et copiez-le.' : 'Select the text and copy it.';
+
+  function copyViaExec(text) {
+    const area = document.createElement('textarea');
+    area.value = text;
+    area.setAttribute('readonly', '');
+    area.style.position = 'fixed';
+    area.style.top = '0';
+    area.style.left = '0';
+    area.style.width = '1px';
+    area.style.height = '1px';
+    area.style.opacity = '0';
+    document.body.appendChild(area);
+    area.focus();
+    area.select();
+    try { area.setSelectionRange(0, area.value.length); } catch (err) {}
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+    area.remove();
+    return ok;
+  }
+
+  async function copyText(text) {
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(text);
+        return true;
+      }
+    } catch (err) {}
+    return copyViaExec(text);
+  }
+
   document.querySelectorAll('[data-lep-copy]').forEach(button => {
     button.hidden = false;
     button.addEventListener('click', async () => {
-      const section = button.closest('.lep-contact');
-      const source = section.querySelector(button.dataset.lepCopy === 'wechat' ? '.lep-wechat-id' : '.lep-brief-text');
+      const section = button.closest('.lep-article-contact, .lep-sticky, .lep-contact');
+      if (!section) return;
+      const kind = button.dataset.lepCopy;
+      const source = section.querySelector(kind === 'wechat' ? '.lep-wechat-id' : kind === 'email' ? '.lep-email-address' : '.lep-brief-text');
       const status = section.querySelector('.lep-copy-status');
+      if (!source || !status) return;
       const value = Array.from(source.childNodes).map(node => node.nodeName === 'BR' ? '\n' : node.textContent).join('').trim();
       const intent = section.dataset.intent ? '\n本次希望 LEP 协助：' + section.dataset.intent : '';
-      const text = value + (button.dataset.lepCopy === 'brief' ? intent + '\n我正在看的文章：' + document.title + '\n' + location.origin + location.pathname : '');
-      try {
-        await navigator.clipboard.writeText(text);
-        status.textContent = button.dataset.lepCopy === 'wechat' ? '微信号已复制，请在微信添加朋友。' : '提纲已复制，补充情况后可发给修印先生。';
-      } catch {
+      const text = value + (kind === 'brief' ? intent + '\n我正在看的文章：' + document.title + '\n' + location.origin + location.pathname : '');
+      const copied = await copyText(text);
+      if (copied) {
+        if (kind === 'wechat') status.textContent = section.matches('.lep-article-contact, .lep-sticky') ? wechatArticle : wechatFooter;
+        else if (kind === 'email') status.textContent = emailOk;
+        else status.textContent = '提纲已复制，补充情况后可发给修印先生。';
+      } else {
         const details = section.querySelector('details');
-        if (button.dataset.lepCopy === 'brief') details.open = true;
-        const range = document.createRange();range.selectNodeContents(source);
-        const selection = window.getSelection();selection.removeAllRanges();selection.addRange(range);
-        status.textContent = '请长按或手动复制选中的文字。';
+        if (kind === 'brief' && details) details.open = true;
+        const range = document.createRange();
+        range.selectNodeContents(source);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        status.textContent = manual;
       }
     });
   });
+
+  document.addEventListener('click', event => {
+    const el = event.target.closest('[data-lep-channel]');
+    if (!el || !window._hmt || typeof window._hmt.push !== 'function') return;
+    window._hmt.push(['_trackEvent', 'contact', el.getAttribute('data-lep-channel'), el.getAttribute('data-lep-source') || '']);
+  });
+})();
+
+(() => {
+  const sticky = document.querySelector('.lep-sticky');
+  if (!sticky) return;
+  const toggle = sticky.querySelector('.lep-sticky-toggle');
+  const closeBtn = sticky.querySelector('.lep-sticky-close');
+  const end = document.querySelector('[data-lep-contact="end"]');
+  const key = 'lepContactStickyClosed';
+  let closed = false;
+  try { closed = sessionStorage.getItem(key) === '1'; } catch (err) {}
+  let endVisible = false;
+  const mobile = window.matchMedia('(max-width: 760px)');
+
+  function pastThreshold() {
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    if (max <= 0) return false;
+    return window.scrollY / max >= 0.25;
+  }
+
+  function update() {
+    const show = !closed && mobile.matches && pastThreshold() && !endVisible;
+    sticky.classList.toggle('is-shown', show);
+    document.body.style.paddingBottom = show ? sticky.offsetHeight + 'px' : '';
+  }
+
+  if (end && 'IntersectionObserver' in window) {
+    new IntersectionObserver(entries => {
+      endVisible = entries.some(entry => entry.isIntersecting);
+      update();
+    }, {threshold: 0}).observe(end);
+  }
+
+  if (toggle) {
+    toggle.addEventListener('click', () => {
+      const open = sticky.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      update();
+    });
+  }
+
+  if (closeBtn) {
+    closeBtn.addEventListener('click', () => {
+      closed = true;
+      try { sessionStorage.setItem(key, '1'); } catch (err) {}
+      sticky.classList.remove('is-open', 'is-shown');
+      if (toggle) toggle.setAttribute('aria-expanded', 'false');
+      document.body.style.paddingBottom = '';
+    });
+  }
+
+  window.addEventListener('scroll', update, {passive: true});
+  window.addEventListener('resize', update);
+  update();
 })();
