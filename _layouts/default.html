@@ -79,7 +79,7 @@
 <script type="application/ld+json">
 {
  "@context":"https://schema.org","@graph":[
- {"@type":"Article",
+ {"@type":["Article","BlogPosting"],
   "@id":"{{ page.url | absolute_url }}#article",
   "headline":{{ page.title | jsonify }},
   {% if page.image %}"image":{{ page.image | absolute_url | jsonify }},{% endif %}
@@ -110,8 +110,8 @@
 {%- endif %}
 
 <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/editorial.css?v=20261118-trust-photos-first' | relative_url }}">
-<script src="{{ '/assets/editorial.js?v=20261026-context' | relative_url }}" defer></script>
+<link rel="stylesheet" href="{{ '/assets/editorial.css?v=20261204-article-contact' | relative_url }}">
+<script src="{{ '/assets/editorial.js?v=20261204-article-contact' | relative_url }}" defer></script>
 {% if page.home_refresh %}<link rel="stylesheet" href="{{ '/assets/homepage.css?v=20261027-family-support' | relative_url }}">
 <script src="{{ '/assets/homepage.js?v=20260929-1' | relative_url }}" defer></script>{% endif %}
 {% if page.layout == 'destination' or page.home_refresh %}<link rel="stylesheet" href="{{ '/assets/destinations.css?v=20261027-public-visits' | relative_url }}">{% endif %}
@@ -178,7 +178,8 @@
       <a href="{{ home_href | relative_url }}" aria-label="Lux Education Partners"><span class="brand-logo"><img src="{{ '/assets/brand/lep-logo.jpg' | relative_url }}" alt="Lux Education Partners" width="1100" height="750" loading="lazy"></span></a>
       <p>{% case lang %}{% when 'zh' %}扎根卢森堡，连接欧洲教育与未来。{% when 'fr' %}Ancrés au Luxembourg.<br>Votre avenir en Europe.{% else %}Rooted in Luxembourg.<br>Your future in Europe.{% endcase %}</p>
     </div>
-    {% unless page.home_refresh %}{% unless content contains 'id="contact-lep"' %}{% include lep-contact.html %}{% endunless %}{% endunless %}
+    {% assign insight_article = false %}{% if page.layout == 'node' and page.url contains '/insights/' %}{% assign insight_article = true %}{% endif %}
+    {% unless page.home_refresh or insight_article %}{% unless content contains 'id="contact-lep"' %}{% include lep-contact.html %}{% endunless %}{% endunless %}
     <p><a href="{{ '/' | append: lang | append: '/schools/' | relative_url }}">{{ t.nav_schools }}</a></p>
     {% assign family_page = site.pages | where: "translation_key", "family-services" | where: "lang", lang | first %}
     {% if family_page %}<p><a href="{{ family_page.url | relative_url }}">{{ identity.scope }}</a></p>{% endif %}

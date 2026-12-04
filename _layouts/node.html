@@ -7,6 +7,15 @@ layout: default
 {%- assign cl = site.clusters[page.cluster] -%}
 {%- include education-context.html -%}
 {%- include breadcrumb-path.html -%}
+{%- assign insight_article = false -%}
+{%- if page.url contains '/insights/' -%}{%- assign insight_article = true -%}{%- endif -%}
+{%- assign will_service = false -%}
+{%- unless page.lep_service_page or page.custom_lep_support or page.cluster == 'netherlands-school' -%}
+  {%- if page.school_article or page.cluster == 'switzerland-hotel' or page.cluster == 'switzerland-boarding' -%}
+    {%- assign will_service = true -%}
+  {%- endif -%}
+{%- endunless -%}
+{%- assign mid_in_body = false -%}
 {%- comment -%}
 Only move existing, trust-building portraits of James Liu with a school
 principal, owner, admissions officer, teacher or official school host.
@@ -76,8 +85,17 @@ articles already have their own lead photograph in front matter.
     {% include school-overview.html %}
     {% include school-name-card.html %}
     <div class="article-body">
-    {{ article_body_html }}
+    {%- if insight_article -%}
+      {%- capture body_with_mid -%}{% include article-body-with-contact.html %}{%- endcapture -%}
+      {%- if body_with_mid contains 'data-lep-contact="mid"' -%}{%- assign mid_in_body = true -%}{%- endif -%}
+      {{ body_with_mid }}
+    {%- else -%}
+      {{ article_body_html }}
+    {%- endif -%}
     </div>
+    {%- if insight_article and mid_in_body != true and will_service != true -%}
+      {% include article-contact.html placement="mid" %}
+    {%- endif -%}
 
     {%- if page.variables %}
     <h2>{{ t.variables_label }}</h2>
@@ -128,10 +146,15 @@ articles already have their own lead photograph in front matter.
         <p><a href="/{{ lang }}/insights/apply-to-eerde-with-lep/">{% if lang == 'zh' %}了解LEP的Eerde申请服务{% elsif lang == 'fr' %}L’accompagnement LEP pour Eerde{% else %}LEP application support for Eerde{% endif %} →</a></p>
       {% elsif page.school_article or page.cluster == 'switzerland-hotel' or page.cluster == 'switzerland-boarding' %}
         {% include lep-service-link.html %}
+        {%- if insight_article and mid_in_body != true -%}
+          {% include article-contact.html placement="mid" %}
+        {%- endif -%}
       {% endif %}
     {% endunless %}
 
+    {%- unless insight_article -%}
     <p class="cta">{{ t.cta }} <a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu →</a></p>
+    {%- endunless -%}
 
     <p class="meta">
       {{ t.written_by }} <a href="{{ author_page.url | default: site.author.url | relative_url }}">{% if lang == 'zh' %}修印先生（James Liu）{% else %}{{ site.author.name }}{% endif %}</a>
@@ -156,7 +179,16 @@ articles already have their own lead photograph in front matter.
     </div>
     {%- endif %}
 
+    {%- if insight_article -%}
+      {%- unless content contains 'data-lep-contact="end"' -%}
+        {% include article-contact.html placement="end" %}
+      {%- endunless -%}
+    {%- endif -%}
+
   </div>
   <aside class="article-toc" aria-label="{% case lang %}{% when 'zh' %}本文目录{% when 'fr' %}Sommaire{% else %}Article contents{% endcase %}" hidden></aside>
   </div>
 </article>
+{%- if insight_article -%}
+{% include article-contact.html placement="sticky" %}
+{%- endif -%}
