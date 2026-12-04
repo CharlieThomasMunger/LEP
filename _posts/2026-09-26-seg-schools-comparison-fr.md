@@ -82,7 +82,7 @@ Ces 1 100 heures représentent, à mes yeux, un véritable parcours vers la maî
 | HIM | 131 800 |
 | CAA | 176 200 |
 
-Ces montants incluent l’hébergement, les repas et les services prévus pendant les périodes couvertes sur campus, avant bourses. Cautions et dépenses hors périodes couvertes sont à ajouter. Les frais peuvent varier légèrement ; le montant confirmé par l’école lors de la candidature fait foi.
+Ces montants incluent l’hébergement, les repas et les services prévus pendant les périodes couvertes sur campus, avant bourses. Cautions et dépenses hors périodes couvertes sont à ajouter. Les frais peuvent varier légèrement ; contactez-nous directement pour obtenir les tarifs à jour du programme.
 
 [Frais et bourses](/fr/insights/seg-fees-scholarships/) · [Comparer IMI aux quatre écoles](/fr/insights/imi-vs-seg-schools/)
 

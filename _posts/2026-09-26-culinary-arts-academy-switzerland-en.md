@@ -63,7 +63,7 @@ When I assess culinary education, I look at both technique and business training
 | Swiss Diploma / Grand Diploma | Concentrated professional skills | Modular professional diploma; study and internship arrangements depend on the route |
 | MA in Culinary Business Management | Develop food-business management after a degree or relevant management experience | Two 11-week teaching terms and a six-month internship; 240 kitchen hours |
 
-The professional diploma is distinct from a bachelor’s degree. CAA’s own award titles differ between the two undergraduate pathways; the Derby award is listed as BA (Hons) Culinary Arts for both. LEP confirms the award and entry route for the intake concerned.
+The professional diploma is distinct from a bachelor’s degree. CAA’s own award titles differ between the two undergraduate pathways; the Derby award is listed as BA (Hons) Culinary Arts for both. Contact us directly for the current award and entry route for your intake.
 
 The MA addresses food culture, people management, business performance, sustainability, marketing, research and entrepreneurship. Its focus is business management rather than a shortcut from beginner to experienced chef.
 
@@ -81,7 +81,7 @@ Both bachelor’s pathways are budgeted at **CHF 176,200**. The MA is **CHF 49,0
 <figcaption>CAA undergraduate fees for 2027.</figcaption>
 </figure>
 
-Paid internships offer experience and income; the contribution to the family budget depends on living costs during the placement. Fees may vary slightly; the amount confirmed by the school for your application takes precedence.
+Paid internships offer experience and income; the contribution to the family budget depends on living costs during the placement. Fees may vary slightly; contact us directly for the latest programme fees.
 
 ## Who would I recommend considering CAA?
 

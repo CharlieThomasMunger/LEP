@@ -47,7 +47,7 @@ Each internship lasts four to six months. I want to see the student learn from t
 
 ## Degrees and diplomas
 
-The BBA is awarded by **Northwood University** in the United States. Approval of the Swiss ES higher professional diploma route is planned for October 2026. LEP will confirm its status and applicability with the school for the relevant intake.
+The BBA is awarded by **Northwood University** in the United States. Approval of the Swiss ES higher professional diploma route is planned for October 2026. For the latest status for your intake, contact us directly.
 
 ## Applied AI in Customer Experience: a year across several locations
 
@@ -80,7 +80,7 @@ The 2027 undergraduate budget is **CHF 131,800**, including scheduled on-campus 
 <figcaption>HIM undergraduate fees for 2027.</figcaption>
 </figure>
 
-The AI master’s budget is approximately **CHF 38,000**. Fees may vary slightly; the amount confirmed by the school for your application takes precedence.
+The AI master’s budget is approximately **CHF 38,000**. Fees may vary slightly; contact us directly for the latest programme fees.
 
 <div class="visit-gallery"><figure class="article-photo"><a href="/assets/fieldwork/him-lounge.jpg" target="_blank" rel="noopener"><img src="/assets/fieldwork/him-lounge.jpg" alt="A campus lounge at HIM. Photograph by LEP." loading="lazy" style="width:100%;height:auto;max-height:680px;object-fit:contain" width="464" height="802" decoding="async"></a><figcaption>A campus lounge at HIM. Photograph by LEP.</figcaption></figure><figure class="article-photo"><a href="/assets/fieldwork/him-james-alumni-wall.jpg" target="_blank" rel="noopener"><img src="/assets/fieldwork/him-james-alumni-wall.jpg" alt="James Liu visiting the alumni photograph wall at HIM. Photograph by LEP." loading="lazy" style="width:100%;height:auto;max-height:680px;object-fit:contain" width="458" height="784" decoding="async"></a><figcaption>James Liu visiting the alumni photograph wall at HIM. Photograph by LEP.</figcaption></figure><figure class="article-photo"><a href="/assets/fieldwork/him-alumni-corridor.jpg" target="_blank" rel="noopener"><img src="/assets/fieldwork/him-alumni-corridor.jpg" alt="Alumni photographs and a shared space at HIM. Photograph by LEP." loading="lazy" style="width:100%;height:auto;max-height:680px;object-fit:contain" width="464" height="802" decoding="async"></a><figcaption>Alumni photographs and a shared space at HIM. Photograph by LEP.</figcaption></figure></div>
 

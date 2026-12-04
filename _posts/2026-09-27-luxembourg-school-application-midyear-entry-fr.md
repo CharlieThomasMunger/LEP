@@ -19,7 +19,7 @@ image_alt: "James Liu lit près des rayonnages."
 
 <h2>La rentrée ne marque pas toujours la fin des admissions</h2>
 
-<p>Une famille qui a manqué la rentrée doit-elle attendre l’année suivante ? Il reste généralement utile de se renseigner. Les écoles internationales accueillent des familles qui déménagent et des élèves venant d’autres pays.</p>
+<p>Une famille qui a manqué la rentrée doit-elle attendre l’année suivante ? Il reste généralement une possibilité : contactez LEP directement. Les écoles internationales accueillent des familles qui déménagent et des élèves venant d’autres pays.</p>
 
 <p>St George’s indique accepter des candidatures durant l’année scolaire, sous réserve de places. ISL reçoit également des demandes pour l’année en cours. Pour OTR, nous vérifions la classe, l’avancement du cursus et les places disponibles.</p>
 

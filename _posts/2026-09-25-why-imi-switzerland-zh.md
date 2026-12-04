@@ -45,7 +45,7 @@ IMI 三条本科都把学习和工作交替安排：**22 周学习，22 周实�
 
 <figure class="article-photo">
 <a href="/assets/imi/hospitality-curriculum.png" target="_blank" rel="noopener"><img src="/assets/imi/hospitality-curriculum.png" alt="IMI 酒店商业管理本科官方课程与实习安排" loading="lazy" width="1273" height="1800" decoding="async"></a>
-<figcaption>IMI 官方课程资料第 4 页。三段课堂学习各 22 周，两段必修实习各 22 周，第三段实习为可选。课程资料概述学制为 2.5—3 年，官网本科总览写三年。</figcaption>
+<figcaption>IMI 官方课程资料第 4 页。三段课堂学习各 22 周，两段必修实习各 22 周，第三段实习为可选。课程资料概述学制为 2.5—3 年，本科总览为三年。</figcaption>
 </figure>
 
 对一个还没有工作经历的年轻人，这样的安排很有意义。他第一次上岗，可能发现英语还不够、做事不够细，也可能发现自己很喜欢某个部门。带着这些经历回到课堂，再学管理和经营，就有了具体参照。

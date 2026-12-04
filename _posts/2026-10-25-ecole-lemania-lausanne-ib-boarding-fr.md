@@ -81,7 +81,7 @@ Le tableau public d’admission IB indique CHF 39 220 pour la pension sept jours
 
 Les chiffres portent sur **une année scolaire**. L’école décrit dans ses prestations les cours et manuels, la chambre choisie, la pension complète, la blanchisserie, le ménage, l’aide aux devoirs et certaines activités de week-end. Le niveau et l’éligibilité à l’internat sont examinés dans le dossier individuel.
 
-La chambre choisie peut modifier sensiblement le montant. Assurance, examens, soutien complémentaire, vacances et dépenses personnelles complètent le budget. LEP demande le détail pertinent et compare l’engagement nécessaire pour achever les études prévues.
+La chambre choisie peut modifier sensiblement le montant. Assurance, examens, soutien complémentaire, vacances et dépenses personnelles complètent le budget. Contactez-nous directement pour obtenir le détail à jour ; nous comparons ensuite l’engagement nécessaire pour achever les études prévues.
 
 ## Relier les matières de l’IB au projet universitaire
 

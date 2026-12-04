@@ -58,7 +58,7 @@ I ask about the student’s actual experience of cooking. If the ambition is to 
 
 ## Budget comparison
 
-These are budgets before scholarships, using current IMI fees and 2027 SEG fees. Figures may vary slightly; the school’s final confirmation for the application takes precedence.
+These are budgets before scholarships, using current IMI fees and 2027 SEG fees. Figures may vary slightly; contact us directly for the latest programme fees.
 
 | Route | Starting budget, CHF | Included basis |
 |---|---:|---|

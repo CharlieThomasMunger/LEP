@@ -35,10 +35,10 @@ consultation: "eerde"
 <p>据我在2026年与校方交流了解到的情况，学校当时只有5名华人学生。对希望孩子真正走进国际环境的家庭，这一点很有吸引力，孩子日常接触的会是不同文化背景的同学。</p>
 <p>华人同学少，更需要把孩子和家长的实际需求向学校表达清楚。LEP了解中国家庭常关心的学业、语言适应和日常生活问题，也熟悉欧洲学校的沟通方式，可以把双方的需要接起来。</p>
 <figure class="article-photo"><a href="/assets/eerde/eerde-fold-modern-teaching.jpg" target="_blank" rel="noopener"><img src="/assets/eerde/eerde-fold-modern-teaching.jpg" width="1600" height="1200" alt="Eerde古堡与现代教学楼同处一座校园。LEP实拍。" loading="lazy" decoding="async"></a><figcaption>Eerde古堡与现代教学楼同处一座校园。LEP实拍。</figcaption></figure><h2>马术、运动与艺术，不是课表之外可有可无的事</h2>
-<p>学校现行马术项目册与官网介绍了Galaxy International Stables、H&H Stables等合作资源，以及学业与训练的协调方向。具体教练、马匹、训练频次与比赛安排，需要结合孩子情况确认。</p>
+<p>学校现行马术项目包括Galaxy International Stables、H&H Stables等合作资源，以及学业与训练的协调方向。具体教练、马匹、训练频次与比赛安排，需要结合孩子情况确认。</p>
 <p>校园有体育馆和健身空间，学校介绍这些设施用于课程，也供寄宿学生在空闲时间使用。周围的自然环境，也适合步行、跑步和骑行。</p>
 <p>音乐与艺术同样是这里的一部分。我了解到学校有音乐室；校方资料也介绍了艺术创作空间，学生可以接触绘画、设计和造型等活动。对一个住在学校里的孩子，这些空间让放学后的生活更充实，也给不同兴趣的学生留下位置。</p>
-<p>家长如果已经知道孩子特别喜欢马术、音乐或某项运动，可以直接告诉LEP，我们再与校方确认相应安排和费用。</p>
+<p>家长如果已经知道孩子特别喜欢马术、音乐或某项运动，可以直接告诉LEP，找我们咨询相应安排和最新费用。</p>
 <figure class="article-photo"><img src="/assets/eerde/n7-4.webp" width="1600" height="1000" alt="Eerde 马术活动" loading="lazy"><figcaption>Eerde 马术活动</figcaption></figure><h2>适合什么样的孩子？</h2>
 <p>首先是父母不在荷兰，需要全寄宿的孩子。我们重点评估14岁及以上的中学阶段，把课程衔接和独立生活一起考虑。</p>
 <p>其次是愿意进入英文环境、与不同国家同学相处的孩子。英语已经不错，可以讨论合适年级；需要加强英语，也可以研究学校的Pre-IB衔接安排。</p>

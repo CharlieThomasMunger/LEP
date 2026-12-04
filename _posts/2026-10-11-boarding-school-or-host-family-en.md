@@ -64,10 +64,6 @@
 <p>Tell us the student’s age, current curriculum and results, languages, intended start date, budget and the two questions that matter most to your family.</p>
 <p><a href="https://wa.me/352661221289">Contact LEP on WhatsApp</a> · <a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a></p>
 
-</section><section class="source-note"><h2>Sources</h2>
-<p>Checked 27 October 2026. School schedules retain their stated academic year; visit observations are by James Liu.</p>
-<p><a href="https://chantemerle.ch/en/fees/">Chantemerle — fees</a>; <a href="https://cdn.prod.website-files.com/6964c7b4ab6723b37f5f5366/6a2661fcec1827f781eaa6f1_annual_fees_2026-2027_boarding.pdf">ENSR — fees</a>; <a href="https://ibexperience.lemania.ch/admissions/">Lémania — fees</a>; <a href="https://saintcharles.static.amais.com/Fees_20262027__7_Days_Boarding_15_-787.pdf?version=639107519398470000">Saint-Charles — fees</a></p>
-
 </section><nav class="related"><h2>Continue comparing</h2>
 <ul><li><a href="/en/insights/luxembourg-free-public-school-parents-in-china/">Luxembourg school without relocating the parents: what can LEP arrange?</a></li><li><a href="/en/insights/uk-private-school-transfer-switzerland/">Moving from a UK private school to Switzerland: year placement, total costs and future choices</a></li><li><a href="/en/insights/swiss-maturite-ib-eth-epfl/">IB or Swiss Maturité for ETH Zurich and EPFL: subjects, language and school choice</a></li><li><a href="/en/insights/luxembourg-school-support-lep/">Luxembourg secondary-school applications and host families: working with LEP</a></li></ul>
 

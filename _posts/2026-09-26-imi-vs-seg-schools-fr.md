@@ -58,7 +58,7 @@ Je m’intéresse à l’expérience concrète du jeune en cuisine. Si son proje
 
 ## Comparer les budgets
 
-Ces budgets avant bourses utilisent les frais actuels d’IMI et ceux de 2027 pour le SEG. Ils peuvent varier légèrement ; le montant confirmé par l’école lors de la candidature fait foi.
+Ces budgets avant bourses utilisent les frais actuels d’IMI et ceux de 2027 pour le SEG. Ils peuvent varier légèrement ; contactez-nous directement pour obtenir les tarifs à jour du programme.
 
 | Parcours | Budget de départ, CHF | Base incluse |
 |---|---:|---|

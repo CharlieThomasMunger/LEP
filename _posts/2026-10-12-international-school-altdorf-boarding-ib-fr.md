@@ -82,7 +82,7 @@ La fourchette annuelle évoquée pendant la visite était d’environ **55 000 �
 
 J’évalue le rapport coût-prestations à travers les locaux, les enseignants, le programme et la vie quotidienne. Les rénovations, les équipements et le repas ont contribué à mon impression favorable ; l’organisation du sport entre aussi dans cette appréciation.
 
-LEP demandera un décompte correspondant à la classe, à l’internat, aux repas, au soutien linguistique et à la date d’entrée, puis intégrera assurance, vacances et dépenses personnelles au budget annuel. La famille pourra ainsi comparer une proposition précise.
+Contactez-nous directement pour obtenir le décompte à jour correspondant à la classe, à l’internat, aux repas, au soutien linguistique et à la date d’entrée ; nous intégrons ensuite assurance, vacances et dépenses personnelles au budget annuel. La famille pourra ainsi comparer une proposition précise.
 
 ## Une orientation principalement IB : comment préparer le transfert ?
 

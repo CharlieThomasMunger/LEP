@@ -9,7 +9,7 @@ custom_lep_support: true
 has_topic_navigation: true
 title: "Which Saudi students can apply to Glion or Les Roches with a government scholarship?"
 description: "Saudi Excellence Track eligibility for Glion and Les Roches: school qualifications, Swiss campuses, unconditional offers and application support from LEP."
-answer: "Saudi nationals considering hospitality management in Switzerland can explore Glion and Les Roches, both named on the Saudi Ministry of Education's additional university list for hospitality management. Eligibility also depends on the current scholarship rules, the exact degree, the Swiss study location and the student's admission profile. LEP helps applicants check these points and apply directly with the schools, without an additional LEP application-support fee."
+answer: "Saudi nationals considering hospitality management in Switzerland can explore Glion and Les Roches, both named on the Saudi Ministry of Education's additional university list for hospitality management. Eligibility also depends on the current scholarship rules, the exact degree, the Swiss study location and the student's admission profile. LEP helps applicants check these points and apply to the schools, without an additional LEP application-support fee."
 date: 2026-11-18T10:00:00+01:00
 reviewed: '2026-11-18'
 image: /assets/fieldwork/glion-james-students-teacher-20261021.jpg
@@ -30,10 +30,6 @@ sources:
     url: https://www.moe.gov.sa/ar/education/higher-education/additional-unis
   - name: "Saudi Ministry of Education — Excellence Track conditions"
     url: https://moe.gov.sa/ar/education/study-abroad/scholarship
-  - name: "Glion — bachelor admission requirements"
-    url: https://www.glion.edu/apply-to-glion/application-process/admission-requirements/
-  - name: "Les Roches — admission requirements"
-    url: https://lesroches.edu/apply/admission-requirements/
 ---
 
 If you are a Saudi student who wants to study hospitality management in Switzerland, you may already be much closer to a workable plan than you think. The important question is not simply *“Which school is on the scholarship list?”* It is **“Which degree can I enter, at which campus, with which qualifications—and how do I get the right admission letter in time?”**
@@ -72,7 +68,7 @@ Your nationality establishes one part of a Saudi funding application; your indiv
 
 Glion offers hospitality and business education across more than one study location. Les Roches has campuses in Switzerland and other countries. For a government-funded student, the **name printed on the admission letter is only one part of the picture**: the degree, teaching location and study arrangement matter too.
 
-This is a practical reason to involve LEP early. Rather than sending identical enquiries to several admissions inboxes, we help establish which programme and Swiss campus fit your goal, then ask the school the questions relevant to your case.
+This is a practical reason to involve LEP early. Rather than sending identical enquiries to several admissions inboxes, we help establish which programme and Swiss campus fit your goal, then work through the questions relevant to your case.
 
 If you have a conditional offer already, our next step is to identify the outstanding conditions and establish a sensible sequence for meeting them. See our [guide to pursuing an unconditional offer for a Saudi scholarship](/en/insights/unconditional-glion-les-roches-offer-saudi-scholarship/).
 

@@ -21,7 +21,7 @@
     },
     {
       "q": "What annual budget was discussed?",
-      "a": "Approximately CHF55,000–60,000. LEP obtains the breakdown for the pupil’s year, boarding and support, then prepares the wider annual budget."
+      "a": "Approximately CHF55,000–60,000. Contact us directly for the latest breakdown for the pupil’s year, boarding and support; we then prepare the wider annual budget."
     },
     {
       "q": "How large was the school during the visit?",
@@ -82,7 +82,7 @@ The annual fee range discussed during this visit was approximately **CHF55,000�
 
 I judge value through the teaching spaces, staff, curriculum and everyday experience that the expenditure supports. The refurbished environment, equipment and food contributed positively to my impression, while the sports arrangements remain part of the decision.
 
-LEP will obtain the fee breakdown for the child’s year, boarding, meals, language support and entry date, then add insurance, holidays and personal spending to the annual plan. This turns an initial budget bracket into a proposal the family can assess.
+Contact us directly for the latest fee breakdown for the child’s year, boarding, meals, language support and entry date; we then add insurance, holidays and personal spending to the annual plan. This turns an initial budget bracket into a proposal the family can assess.
 
 ## An IB-focused route: how would your child transfer?
 

@@ -47,7 +47,7 @@ Chaque stage dure quatre à six mois. Je souhaite que l’étudiant tire des ens
 
 ## Quels diplômes ?
 
-Le BBA est délivré par **Northwood University**, aux États-Unis. L’approbation de la voie menant au diplôme professionnel supérieur suisse ES est prévue pour octobre 2026. LEP vérifiera auprès de l’école son statut et son application à la promotion concernée.
+Le BBA est délivré par **Northwood University**, aux États-Unis. L’approbation de la voie menant au diplôme professionnel supérieur suisse ES est prévue pour octobre 2026. Pour connaître le statut à jour pour votre rentrée, contactez-nous directement.
 
 ## Le master en IA appliquée à l’expérience client
 
@@ -80,7 +80,7 @@ Le budget bachelor 2027 est de **CHF 131 800**, avec l’hébergement, les repas
 <figcaption>Frais bachelor HIM 2027.</figcaption>
 </figure>
 
-Le master IA représente un budget d’environ **CHF 38 000**. Les frais peuvent varier légèrement ; le montant confirmé par l’école lors de la candidature fait foi.
+Le master IA représente un budget d’environ **CHF 38 000**. Les frais peuvent varier légèrement ; contactez-nous directement pour obtenir les tarifs à jour du programme.
 
 <div class="visit-gallery"><figure class="article-photo"><a href="/assets/fieldwork/him-lounge.jpg" target="_blank" rel="noopener"><img src="/assets/fieldwork/him-lounge.jpg" alt="Un salon du campus HIM. Photo prise par LEP." loading="lazy" style="width:100%;height:auto;max-height:680px;object-fit:contain" width="464" height="802" decoding="async"></a><figcaption>Un salon du campus HIM. Photo prise par LEP.</figcaption></figure><figure class="article-photo"><a href="/assets/fieldwork/him-james-alumni-wall.jpg" target="_blank" rel="noopener"><img src="/assets/fieldwork/him-james-alumni-wall.jpg" alt="James Liu devant les photographies des anciens élèves de HIM. Photo prise par LEP." loading="lazy" style="width:100%;height:auto;max-height:680px;object-fit:contain" width="458" height="784" decoding="async"></a><figcaption>James Liu devant les photographies des anciens élèves de HIM. Photo prise par LEP.</figcaption></figure><figure class="article-photo"><a href="/assets/fieldwork/him-alumni-corridor.jpg" target="_blank" rel="noopener"><img src="/assets/fieldwork/him-alumni-corridor.jpg" alt="Photographies des anciens élèves et espace commun à HIM. Photo prise par LEP." loading="lazy" style="width:100%;height:auto;max-height:680px;object-fit:contain" width="464" height="802" decoding="async"></a><figcaption>Photographies des anciens élèves et espace commun à HIM. Photo prise par LEP.</figcaption></figure></div>
 

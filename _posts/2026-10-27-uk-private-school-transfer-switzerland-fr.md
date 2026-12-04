@@ -32,7 +32,7 @@
     },
     {
       "q": "L’internat sept jours couvre-t-il toutes les vacances ?",
-      "a": "Il faut vérifier les dates réelles d’ouverture."
+      "a": "Demandez-nous les dates réelles d’ouverture."
     }
   ],
   "education_key": "schools"
@@ -86,7 +86,7 @@
 
 </section><section class="source-note"><h2>Sources</h2>
 <p>Vérifié le 27 octobre 2026. Chaque barème conserve son année indiquée ; les observations de visite sont celles de James Liu.</p>
-<p><a href="https://chantemerle.ch/en/fees/">Chantemerle — fees</a>; <a href="https://cdn.prod.website-files.com/6964c7b4ab6723b37f5f5366/6a2661fcec1827f781eaa6f1_annual_fees_2026-2027_boarding.pdf">ENSR — fees</a>; <a href="https://ibexperience.lemania.ch/admissions/">Lémania — fees</a>; <a href="https://saintcharles.static.amais.com/Fees_20262027__7_Days_Boarding_15_-787.pdf?version=639107519398470000">Saint-Charles — fees</a>; <a href="https://www.gov.uk/graduate-visa">GOV.UK — Graduate visa</a>; <a href="https://www.gov.uk/skilled-worker-visa">GOV.UK — Skilled Worker visa</a>; <a href="https://www.haileybury.com/admissions/school-fees">Haileybury — 2026/27 fees</a>; <a href="https://www.manchester.ac.uk/study/undergraduate/courses/2027/00560/bsc-computer-science/">Manchester — 2027 Computer Science BSc</a>; <a href="https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/">EPFL — tuition and other fees</a>; <a href="https://www.epfl.ch/education/studies/en/financing-study/">EPFL — living budget</a>; <a href="https://study-uk.britishcouncil.org/moving-uk/cost-studying">British Council — study costs</a>; <a href="https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/overview_d93131c3.html">OECD — Taxing Wages 2026, 2025 data</a>; <a href="https://ethz.ch/en/news-and-events/eth-news/news/2026/06/global-qs-ranking.html">ETH — QS World University Rankings 2027</a></p>
+<p><a href="https://www.gov.uk/graduate-visa">GOV.UK — Graduate visa</a>; <a href="https://www.gov.uk/skilled-worker-visa">GOV.UK — Skilled Worker visa</a>; <a href="https://study-uk.britishcouncil.org/moving-uk/cost-studying">British Council — study costs</a>; <a href="https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/overview_d93131c3.html">OECD — Taxing Wages 2026, 2025 data</a></p>
 
 </section><nav class="related"><h2>Poursuivre la comparaison</h2>
 <ul><li><a href="/fr/insights/swiss-maturite-ib-eth-epfl/">IB ou Maturité pour ETH Zurich et l’EPFL : matières, langues et choix d’école</a></li><li><a href="/fr/insights/chantemerle-switzerland-a-level-boarding-school/">Chantemerle convient-il à votre enfant ? A Levels, internat et budget annuel</a></li><li><a href="/fr/insights/ensr-lausanne-ib-swiss-maturity-boarding/">ENSR Lausanne : internat rénové, sport, IB et Maturité après notre visite</a></li><li><a href="/fr/insights/boarding-school-or-host-family/">Famille d’accueil au Luxembourg ou internat suisse : vie quotidienne et budget</a></li></ul>

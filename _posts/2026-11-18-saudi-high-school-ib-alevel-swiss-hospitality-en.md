@@ -18,7 +18,7 @@ lead_photo_alt: "James Liu of LEP with a member of the Les Roches careers and in
 lead_photo_caption: "James Liu with the Les Roches careers and internship team in Switzerland, October 2026."
 faq:
   - q: "Can I start an application before my final IB or A-level results?"
-    a: "You can prepare documents and ask the school to assess your current or predicted results. LEP plans the next steps around your final-results date."
+    a: "You can prepare documents now and send them to LEP to have your current or predicted results assessed. LEP plans the next steps around your final-results date."
   - q: "What IELTS score does Glion publish for its Swiss hospitality bachelor?"
     a: "The published standard is 5.5 overall, with at least 5.0 in each component, when an English test is required. Certificate timing also matters."
   - q: "Can a Saudi high-school diploma be considered?"
@@ -26,12 +26,6 @@ faq:
   - q: "What will LEP do after I send my grades?"
     a: "We identify the right school route, review missing documents, coordinate admissions questions and follow up on your application."
 sources:
-  - name: "Glion — published admission requirements"
-    url: https://www.glion.edu/apply-to-glion/application-process/admission-requirements/
-  - name: "Glion — application process"
-    url: https://www.glion.edu/apply-to-glion/application-process/
-  - name: "Les Roches — admissions"
-    url: https://lesroches.edu/apply/admission-requirements/
   - name: "Saudi Ministry of Education — Excellence Track"
     url: https://moe.gov.sa/ar/education/study-abroad/scholarship
 ---
@@ -50,7 +44,7 @@ These are three different academic routes, not three labels for the same applica
 | International Baccalaureate (IB) | Predicted or final results, subject record and the form of the diploma | Release of the official final IB results |
 | UK A-levels | Subjects, predicted or achieved grades and expected completion | Final A-level results and the school's admissions assessment |
 
-Glion's [published bachelor criteria](https://www.glion.edu/apply-to-glion/application-process/admission-requirements/) expressly include eligible high-school diplomas, the IB Diploma and A-levels among the qualifications considered for its undergraduate route. Les Roches considers a range of academic and personal factors through its admissions process.
+Glion's published bachelor criteria expressly include eligible high-school diplomas, the IB Diploma and A-levels among the qualifications considered for its undergraduate route. Les Roches considers a range of academic and personal factors through its admissions process.
 
 An international qualification does not automatically mean the same starting point at both institutions. We help you ask the *specific* question: which course stage should I apply for, and what evidence will admissions want to see?
 
@@ -65,7 +59,7 @@ Start with a small, well-organised application file:
 5. A brief CV and a convincing explanation of why hospitality business interests you.
 6. Your desired course, Swiss campus and intake—particularly if scholarship timing is important.
 
-Glion's [application process](https://www.glion.edu/apply-to-glion/application-process/) lists supporting documents such as a CV, transcripts, passport, motivation letter and post-study plan. The school may request additional material or an assessment. Les Roches will specify the documents appropriate to its programme and campus.
+Glion's application process lists supporting documents such as a CV, transcripts, passport, motivation letter and post-study plan. The school may request additional material or an assessment. Les Roches will specify the documents appropriate to its programme and campus.
 
 LEP turns that list into an actual submission plan. We help you identify what is ready today, what can be reviewed now and what must follow when final results arrive.
 

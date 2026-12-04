@@ -64,10 +64,6 @@
 <p>Précisez l’âge, le cursus et les résultats, les langues, la rentrée souhaitée, le budget et les deux questions prioritaires de votre famille.</p>
 <p><a href="https://wa.me/352661221289">Contacter LEP sur WhatsApp</a> · <a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a></p>
 
-</section><section class="source-note"><h2>Sources</h2>
-<p>Vérifié le 27 octobre 2026. Chaque barème conserve son année indiquée ; les observations de visite sont celles de James Liu.</p>
-<p><a href="https://chantemerle.ch/en/fees/">Chantemerle — fees</a>; <a href="https://cdn.prod.website-files.com/6964c7b4ab6723b37f5f5366/6a2661fcec1827f781eaa6f1_annual_fees_2026-2027_boarding.pdf">ENSR — fees</a>; <a href="https://ibexperience.lemania.ch/admissions/">Lémania — fees</a>; <a href="https://saintcharles.static.amais.com/Fees_20262027__7_Days_Boarding_15_-787.pdf?version=639107519398470000">Saint-Charles — fees</a></p>
-
 </section><nav class="related"><h2>Poursuivre la comparaison</h2>
 <ul><li><a href="/fr/insights/luxembourg-free-public-school-parents-in-china/">Scolariser un enfant au Luxembourg sans y installer les parents : que peut faire LEP ?</a></li><li><a href="/fr/insights/uk-private-school-transfer-switzerland/">Passer d’une école privée britannique à la Suisse : classe, budget global et perspectives</a></li><li><a href="/fr/insights/swiss-maturite-ib-eth-epfl/">IB ou Maturité pour ETH Zurich et l’EPFL : matières, langues et choix d’école</a></li><li><a href="/fr/insights/luxembourg-school-support-lep/">École secondaire et famille d’accueil au Luxembourg : faire appel à LEP</a></li></ul>
 

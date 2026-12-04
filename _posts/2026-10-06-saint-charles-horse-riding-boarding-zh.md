@@ -30,7 +30,7 @@ image_alt: "Saint-Charles访校期间参观的室内马术场。LEP实拍。"
 <p>Saint-Charles International School位于瑞士法语区的Porrentruy。对家庭来说，它首先是一所提供中学课程与寄宿生活的学校；马术则让有骑乘兴趣的孩子，多了一个继续发展的方向。学校现行体育活动介绍明确列有Horse-Riding。</p><figure class="article-photo"><img src="/assets/swiss/sc-fold-riding.jpg" width="1200" height="1600" alt="Saint-Charles访校期间参观的室内马术场。LEP实拍。" loading="lazy" decoding="async"><figcaption>Saint-Charles访校期间参观的室内马术场。LEP实拍。</figcaption></figure><p>我到访时参观过室内马术场。真正的训练空间与校园、住宿一起看，家长更容易理解孩子以后过怎样的生活。但一张马术场照片，不能说明每个学生都能获得同样的教练、训练时间和参赛机会。</p>
 
 <h2 id="section-2">已有训练基础，与刚开始骑马，关注点不同</h2>
-<p class="meta">小屏幕可左右滑动查看完整表格。</p><div class="table-scroll" tabindex="0" role="region" aria-label="孩子情况 / 应先明确的安排"><table><thead><tr><th scope="col">孩子情况</th><th scope="col">应先明确的安排</th></tr></thead><tbody><tr><td>刚接触或以兴趣为主</td><td>是否有适合的课程、马匹与指导，能否融入现有活动时间。</td></tr><tr><td>每周稳定训练</td><td>学期内可持续的频次、每次骑乘时长、教练与交通，而不只是临时活动。</td></tr><tr><td>已有比赛目标</td><td>由相关教练评估；训练、马匹、赛事选择、陪同与课业协调要有具体方案。</td></tr></tbody></table></div><p>关于更密集训练、自带马匹、固定比赛季等内容，我们会在学校匹配后按孩子向校方确认。目前不把未经个案落实的安排写成统一提供、统一收费的套餐。家庭可以先表达需要，不必为了申请把骑乘水平包装成“专业”。</p>
+<p class="meta">小屏幕可左右滑动查看完整表格。</p><div class="table-scroll" tabindex="0" role="region" aria-label="孩子情况 / 应先明确的安排"><table><thead><tr><th scope="col">孩子情况</th><th scope="col">应先明确的安排</th></tr></thead><tbody><tr><td>刚接触或以兴趣为主</td><td>是否有适合的课程、马匹与指导，能否融入现有活动时间。</td></tr><tr><td>每周稳定训练</td><td>学期内可持续的频次、每次骑乘时长、教练与交通，而不只是临时活动。</td></tr><tr><td>已有比赛目标</td><td>由相关教练评估；训练、马匹、赛事选择、陪同与课业协调要有具体方案。</td></tr></tbody></table></div><p>关于更密集训练、自带马匹、固定比赛季等内容，学校匹配后直接找我们咨询，我们按孩子的情况推进。目前不把未经个案落实的安排写成统一提供、统一收费的套餐。家庭可以先表达需要，不必为了申请把骑乘水平包装成“专业”。</p>
 
 <h2 id="section-3">英文IB与瑞士课程，先选对学习方向</h2>
 <p>Saint-Charles有英文IB方向，也有瑞士课程。两个方向的语言与课程衔接不同。马术资源对孩子有吸引力，也不应取代对英语、法语、当前学科基础与毕业时间的判断。</p><p>对希望保留国际大学选择的学生，可以先讨论IB；偏向瑞士本国课程的家庭，需要另看语言和入读阶段。已有较高训练量的孩子，更应提前核对作业、考试与外出训练能否共存。<a href="/zh/insights/equestrian-training-ib-university/">阅读马术训练与IB升学规划</a>。</p><figure class="article-photo"><img src="/assets/swiss/sc16.jpg" width="1600" height="1067" alt="Saint-Charles的校舍与花园环境。LEP实拍。" loading="lazy" decoding="async"><figcaption>Saint-Charles的校舍与花园环境。LEP实拍。</figcaption></figure>
@@ -42,7 +42,7 @@ image_alt: "Saint-Charles访校期间参观的室内马术场。LEP实拍。"
 <p>2026/27七天寄宿收费表列明，IB DP学费与基础食宿为每学年CHF 92,500。校外体育和可选活动通过个人账户等项目另计，不能把这一基础价当成马术全包价。一次性费用、保险、押金和账户预存也要区分。<a href="/zh/insights/equestrian-boarding-school-costs/">查看完整预算组成</a>。</p>
 
 <h2 id="section-6">LEP能帮助家长把哪几件事接起来？</h2>
-<p>我们与Saint-Charles保持直接合作，能把孩子的教育目标、寄宿需要和骑乘经历集中向校方说明。先判断课程是否适合，再推进训练方面的具体回复和访校安排，避免家长在“学校很好”与“实际能练什么”之间留下空白。</p><p>请把年龄、年级、英语或法语情况、最近一年的训练与比赛经历发给LEP。学校确定录取，骑乘水平由相关教练评估，我们协助把它们连接成家庭能理解的选择。<a href="/zh/insights/saint-charles-switzerland-boarding-school/">学校完整介绍与访校记录</a>也可一并阅读。</p>
+<p>我们与Saint-Charles保持直接合作，能把孩子的教育目标、寄宿需要和骑乘经历集中向校方说明。先判断课程是否适合，再推进训练方面的具体回复和访校安排，避免家长在“学校很好”与“实际能练什么”之间留下空白。</p><p>请把年龄、年级、英语或法语情况、最近一年的训练与比赛经历发给LEP。我们协助把学校与教练的判断连接成家庭能理解的选择。<a href="/zh/insights/saint-charles-switzerland-boarding-school/">学校完整介绍与访校记录</a>也可一并阅读。</p>
 
 <section class="eerde-contact" id="equestrian-contact"><h2>联系LEP，讨论孩子的学校与马术安排</h2><p>请说明孩子的年龄、年级、语言、训练经历、是否自带马和全年预算。LEP先协助判断学校与课程匹配，再与校方核对具体安排。</p><p><a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a> · <span>微信：<strong>xiuyinxiansheng</strong></span></p></section>
 

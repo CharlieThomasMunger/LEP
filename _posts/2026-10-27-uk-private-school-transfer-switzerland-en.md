@@ -32,7 +32,7 @@
     },
     {
       "q": "Does seven-day boarding cover all holidays?",
-      "a": "Check the school’s actual residence opening dates."
+      "a": "Ask us for the school’s actual residence opening dates."
     }
   ],
   "education_key": "schools"
@@ -76,7 +76,7 @@
 
 <h2>The international environment happens every day</h2>
 <p>During this trip, I was struck by the small Chinese presence in several schools and by daily interaction across languages and backgrounds. What matters is whom the child works with in lessons, residences, activities and projects, not simply a total of nationalities in a brochure.</p>
-<p>LEP can ask about the actual target year, programme, language use, group work and boarding arrangements. UK schools also vary; compare with the student’s current school. Wikon’s refreshed space and value, ENSR’s orderly boarding and Lémania’s city setting offer different benefits.</p>
+<p>Ask us directly about the actual target year, programme, language use, group work and boarding arrangements. UK schools also vary; compare with the student’s current school. Wikon’s refreshed space and value, ENSR’s orderly boarding and Lémania’s city setting offer different benefits.</p>
 <p>Families who also want to examine European establishment and residence planning can explore <a href="https://www.sbmg.lu/">SBMG</a>. LEP focuses on education and applications; wider arrangements are assessed against the family’s circumstances.</p>
 
 <section class="lep-intent-contact"><h2>Discuss a plan with LEP</h2>
@@ -86,7 +86,7 @@
 
 </section><section class="source-note"><h2>Sources</h2>
 <p>Checked 27 October 2026. School schedules retain their stated academic year; visit observations are by James Liu.</p>
-<p><a href="https://chantemerle.ch/en/fees/">Chantemerle — fees</a>; <a href="https://cdn.prod.website-files.com/6964c7b4ab6723b37f5f5366/6a2661fcec1827f781eaa6f1_annual_fees_2026-2027_boarding.pdf">ENSR — fees</a>; <a href="https://ibexperience.lemania.ch/admissions/">Lémania — fees</a>; <a href="https://saintcharles.static.amais.com/Fees_20262027__7_Days_Boarding_15_-787.pdf?version=639107519398470000">Saint-Charles — fees</a>; <a href="https://www.gov.uk/graduate-visa">GOV.UK — Graduate visa</a>; <a href="https://www.gov.uk/skilled-worker-visa">GOV.UK — Skilled Worker visa</a>; <a href="https://www.haileybury.com/admissions/school-fees">Haileybury — 2026/27 fees</a>; <a href="https://www.manchester.ac.uk/study/undergraduate/courses/2027/00560/bsc-computer-science/">Manchester — 2027 Computer Science BSc</a>; <a href="https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/">EPFL — tuition and other fees</a>; <a href="https://www.epfl.ch/education/studies/en/financing-study/">EPFL — living budget</a>; <a href="https://study-uk.britishcouncil.org/moving-uk/cost-studying">British Council — study costs</a>; <a href="https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/overview_d93131c3.html">OECD — Taxing Wages 2026, 2025 data</a>; <a href="https://ethz.ch/en/news-and-events/eth-news/news/2026/06/global-qs-ranking.html">ETH — QS World University Rankings 2027</a></p>
+<p><a href="https://www.gov.uk/graduate-visa">GOV.UK — Graduate visa</a>; <a href="https://www.gov.uk/skilled-worker-visa">GOV.UK — Skilled Worker visa</a>; <a href="https://study-uk.britishcouncil.org/moving-uk/cost-studying">British Council — study costs</a>; <a href="https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/overview_d93131c3.html">OECD — Taxing Wages 2026, 2025 data</a></p>
 
 </section><nav class="related"><h2>Continue comparing</h2>
 <ul><li><a href="/en/insights/swiss-maturite-ib-eth-epfl/">IB or Swiss Maturité for ETH Zurich and EPFL: subjects, language and school choice</a></li><li><a href="/en/insights/chantemerle-switzerland-a-level-boarding-school/">Is Chantemerle right for your child? A Levels, boarding life and annual fees</a></li><li><a href="/en/insights/ensr-lausanne-ib-swiss-maturity-boarding/">ENSR Lausanne: refurbished boarding, sport, IB and Swiss Maturité after our visit</a></li><li><a href="/en/insights/boarding-school-or-host-family/">Luxembourg host family or Swiss boarding school: daily life and full costs</a></li></ul>

@@ -27,7 +27,7 @@ last_modified_at: "2026-10-28T06:09:08+00:00"
 <p>Nous pourrons ensuite évaluer la direction, échanger avec Eerde sur les études et l’internat, puis expliquer la préparation nécessaire. La famille fournit ses documents et participe aux évaluations ou entretiens demandés par l’école.</p>
 <figure class="article-photo"><img src="/assets/eerde/n5-3.webp" width="1600" height="1066" alt="Eerde · Locaux d’enseignement" loading="lazy"><figcaption>Eerde · Locaux d’enseignement</figcaption></figure><h2>Un accompagnement qui relie les étapes</h2>
 <p>LEP a visité Eerde et travaille directement avec l’établissement. Nous aidons à organiser les informations sur l’élève, coordonner les échanges, suivre la candidature et préciser le cursus, l’hébergement et l’arrivée.</p>
-<p>Lorsqu’un visa ou un titre de séjour est nécessaire, nous aidons à préparer les documents et faisons le lien avec l’école pour les démarches qui lui reviennent. La décision d’admission appartient à l’école, et les décisions de séjour à l’autorité compétente.</p>
+<p>Lorsqu’un visa ou un titre de séjour est nécessaire, nous aidons à préparer les documents et faisons le lien avec l’école pour les démarches qui lui reviennent.</p>
 <p>Prévoyez suffisamment de temps. Dès qu’une date d’entrée approximative se dessine, il est possible de commencer à échanger avec LEP, sans attendre que tout soit fixé.</p>
 <p>LEP organise des visites d’écoles aux Pays-Bas chaque trimestre. Nous pouvons aider à préparer les questions sur les cours, l’internat et les habitudes de vie, tout en évoquant les perspectives d’études ultérieures en Europe.</p>
 <h2>Pourquoi préparer cette candidature avec LEP ?</h2>

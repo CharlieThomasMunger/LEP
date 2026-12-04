@@ -104,7 +104,7 @@ These amounts, in Swiss francs, come from the school’s 2027 schedule and cover
 | Infrastructure and services | 39,900 | 14,400 |
 | **Total school charges (CHF)** | **169,300** | **63,700** |
 
-A **CHF 2,000 deposit** is separate, and individual scholarships have not been deducted. LEP obtains a programme-specific quote for Applied AI rather than assuming the same price.
+A **CHF 2,000 deposit** is separate, and individual scholarships have not been deducted. Applied AI does not simply carry the same price; contact us directly for the latest programme fees.
 
 The schedule includes a deluxe single room and **weekday lunch and dinner** during the specified campus terms. Kitchens are available for weekend use. Christmas and inter-term accommodation is additional, with a listed booking price of **CHF 430 per week**. Housing and meals during internships or other off-campus periods, travel and personal expenses belong in the remaining budget.
 

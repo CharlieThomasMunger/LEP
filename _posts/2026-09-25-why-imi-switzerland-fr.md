@@ -61,7 +61,7 @@ La présentation partenaires IMI 2026 donne cet exemple pour une année de factu
 | Avantage partenaire illustratif | −6 000 |
 | Total de ces postes | **34 950** |
 
-Il s’agit d’une illustration de l’école, pas du coût des trois années ni d’une offre individuelle. LEP vérifie avec IMI les avantages et bourses applicables au programme et à la rentrée de chaque candidat.
+Il s’agit d’une illustration de l’école, pas du coût des trois années ni d’une offre individuelle. LEP établit avec IMI les avantages et bourses applicables au programme et à la rentrée de chaque candidat.
 
 L’exemple utilise ensuite six mois de salaire brut à 2 390 CHF, soit 14 340 CHF. La différence est de 20 610 CHF, **avant prise en compte des dépenses de vie pendant le stage et des retenues sur salaire**. Notre budget familial intègre ces postes ainsi que le calendrier des paiements.
 

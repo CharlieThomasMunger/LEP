@@ -30,10 +30,6 @@ sources:
     url: https://moe.gov.sa/ar/education/study-abroad/scholarship
   - name: "Saudi Ministry of Education — additional recognised universities"
     url: https://www.moe.gov.sa/ar/education/higher-education/additional-unis
-  - name: "Glion — bachelor admission locations and requirements"
-    url: https://www.glion.edu/apply-to-glion/application-process/admission-requirements/
-  - name: "Les Roches — Global Hospitality Management bachelor and campus options"
-    url: https://lesroches.edu/programs/bachelor-of-science-in-global-hospitality-management/
 ---
 
 **A school name is not the whole scholarship story. The degree and the country in which you will study matter too.**
