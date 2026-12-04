@@ -51,7 +51,7 @@ consultation: "swiss"
 <p>比较瑞士学校时，Chantemerle 可以进入重视预算的家庭名单，但是否划算，需要同时看孩子能获得的课程、生活安排和所需语言支持。LEP会按同一口径做比较，而不是拿一所学校的走读价去对比另一所的全寄宿价。</p>
 <h2 id="section-6">读完能升瑞士大学吗？两条路线要讲清楚</h2>
 <p><strong>可以规划瑞士大学，但 A Level 与瑞士 Maturité 的条件不同。</strong> “在瑞士读高中”是学习地点，“拿什么毕业资格”才是大学审核时的重要依据。</p>
-<p><strong>英文 A Level 路线</strong>可以围绕英国、美国、荷兰及其他认可该资格的大学规划。若把瑞士大学作为重点目标，必须逐校核对证书类型、选科、成绩和授课语言要求，不能笼统承诺拿到 A Level 就能直接进入所有瑞士大学。</p>
+<p><strong>英文 A Level 路线</strong>可以围绕英国、美国、荷兰及其他认可该资格的大学规划。若把瑞士大学作为重点目标，必须逐校核对证书类型、选科、成绩和授课语言要求，不能笼统承诺拿到 A Level 就能直接进入所有瑞士大学。<a href="https://help.cambridgeinternational.org/hc/en-gb/articles/115004302785-Where-are-Cambridge-International-AS-A-Levels-accepted-and-recognised" target="_blank" rel="noopener">Cambridge International：A Level 的大学认可范围</a>。</p>
 <p>一个特别需要提前注意的例子是 EPFL：它目前明确说明，International Advanced Levels 这类资格不作为其本科或 CMS 的入学资格。因此，如果孩子明确以 EPFL 为目标，不能等 A Level 快读完时才来核对路线。</p>
 <p><strong>瑞士 Maturité 路线</strong>则可以认真讨论本国大学衔接。Chantemerle 的联邦 Matura 准备课程为三年，以法语为主，也有法英双语形式；教学安排在 Vevey 的 LémanMaturité，寄宿安排在 Blonay。它需要多学科和多语言投入，不只是加学一门法语。</p>
 <p>EPFL 目前明确接受瑞士普通高中 Maturité 进入其本科课程。这正是这条路线值得了解的实际价值。但其他大学的具体专业、语言要求，以及医学等特殊条件，需要分别核对，不能从中推导出“瑞士所有大学和专业都无条件直升”。</p>

@@ -52,7 +52,7 @@ consultation: "swiss"
 <p>因此，TASIS更适合预算充足、认可其课程与寄宿安排的家庭。如果家庭总预算接近人民币30万元，应先讨论其他方案，不宜把它作为这一预算下的主选。</p>
 <h2 id="section-7">毕业后只能去美国吗？能不能申请瑞士大学？</h2>
 <p>不只能去美国。学校介绍毕业生主要去向包括美国、英国及欧洲其他地区；是否适合某一所大学，仍取决于毕业资格、课程组合与成绩。</p>
-<p><strong>在瑞士读高中，不等于自动取得瑞士大学录取资格。</strong>例如瑞士大学对IB有具体科目、HL/SL及分数条件，语言要求也可能单独适用；不能只看孩子是否会法语或德语。</p>
+<p><strong>在瑞士读高中，不等于自动取得瑞士大学录取资格。</strong>例如瑞士大学对IB有具体科目、HL/SL及分数条件，语言要求也可能单独适用；不能只看孩子是否会法语或德语。<a href="https://www.swissuniversities.ch/en/themen/zulassung/zulassung-universitaere-hochschulen/international-baccalaureate" target="_blank" rel="noopener">swissuniversities：瑞士大学的 IB 入学要求</a>。</p>
 <p>AP路线则要按“美国高中毕业文凭＋AP等成绩”去核对目标大学规则，不能拿另一条IB路线的条件套用。若瑞士公立大学是明确目标，建议在选高中课程之前就请LEP协助核对，而不是毕业时再补。</p>
 <p>还在比较路线，可以继续看<a href="/zh/insights/saint-charles-switzerland-boarding-school/">Saint-Charles的IB与瑞士Maturité</a>，以及<a href="/zh/insights/chantemerle-switzerland-a-level-boarding-school/">Chantemerle的A Level与Matura</a>。比较时看具体课程、生活安排和完整预算。</p>
 <h2 id="section-8">什么家庭适合？通过LEP能得到哪些帮助？</h2>

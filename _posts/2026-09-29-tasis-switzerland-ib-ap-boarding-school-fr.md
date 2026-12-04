@@ -48,7 +48,7 @@ last_modified_at: "2026-10-28T06:09:08+00:00"
 <p>Il s’agit donc d’un engagement familial important, à envisager sur toute la durée prévue de la scolarité.</p>
 <h2 id="section-7">Les diplômés doivent-ils partir aux États-Unis ?</h2>
 <p>Non. TASIS cite notamment les États-Unis, le Royaume-Uni et d’autres destinations européennes. L’admission dépend toujours de la qualification obtenue, des matières et des résultats.</p>
-<p>Étudier en Suisse ne donne pas automatiquement accès à une université suisse. Pour l’IB, les établissements imposent des exigences de matières, de niveaux et de notes ; les conditions linguistiques peuvent s’y ajouter. Parler la langue locale ne suffit donc pas.</p>
+<p>Étudier en Suisse ne donne pas automatiquement accès à une université suisse. Pour l’IB, les établissements imposent des exigences de matières, de niveaux et de notes ; les conditions linguistiques peuvent s’y ajouter. Parler la langue locale ne suffit donc pas. <a href="https://www.swissuniversities.ch/en/themen/zulassung/zulassung-universitaere-hochschulen/international-baccalaureate" target="_blank" rel="noopener">swissuniversities publie les conditions d’admission avec l’IB</a>.</p>
 <p>Un candidat présentant un diplôme américain et des AP doit vérifier les règles propres à cette qualification. LEP peut aider à identifier ces points avant le choix définitif des matières.</p>
 <p>Pour comparer les parcours, consultez aussi <a href="/fr/insights/saint-charles-switzerland-boarding-school/">Saint-Charles : IB et maturité suisse</a> et <a href="/fr/insights/chantemerle-switzerland-a-level-boarding-school/">Chantemerle : A Levels et maturité</a>.</p>
 <h2 id="section-8">À quelles familles s’adresse cette option ? Que peut apporter LEP ?</h2>

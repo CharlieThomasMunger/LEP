@@ -50,8 +50,8 @@ consultation: "swiss"
 <p>以 IB DP 新生、按上述保险档计算：基础学费寄宿、申请注册与保险合计 <strong>CHF 98,300</strong>；加押金和个人账户预存，需要准备 <strong>CHF 110,300</strong> 的资金。如需上述语言课程，则再加 CHF 12,000。这是按公开项目计算的示例，不是所有个人消费都包完的总价；个人账户按实际项目结算，机票等还要另算。</p>
 <p>预算比较时，LEP会把课程、语言支持、首年费用和寄宿安排放在同一份清单中，避免用一个起价代替实际投入。</p>
 <h2 id="section-6">毕业后能去哪些国家？想去瑞士大学，怎么选？</h2>
-<p>英文 IB 路线可以用于申请英国、美国、荷兰、瑞士等国家的大学，最终要看大学认可、分数、选科和语言条件。<strong>在瑞士读了 IB，并不意味着自然获得瑞士 Maturité 的录取待遇。</strong></p>
-<p>以 EPFL 为例，目前 IB 录取有明确的高级科目组合、成绩和名额限制。选择数学或理科时，如果没有提前对照大学条件，即使总分不错，也可能不符合资格。</p>
+<p>英文 IB 路线可以用于申请英国、美国、荷兰、瑞士等国家的大学，最终要看大学认可、分数、选科和语言条件。<strong>在瑞士读了 IB，并不意味着自然获得瑞士 Maturité 的录取待遇。</strong><a href="https://ibo.org/university-admission/find-countries-and-universities-that-recognize-the-ib/" target="_blank" rel="noopener">IB 组织：认可 IB 的国家与大学</a>。</p>
+<p>以 EPFL 为例，目前 IB 录取有明确的高级科目组合、成绩和名额限制。选择数学或理科时，如果没有提前对照大学条件，即使总分不错，也可能不符合资格。<a href="https://www.swissuniversities.ch/en/themen/zulassung/zulassung-universitaere-hochschulen/international-baccalaureate" target="_blank" rel="noopener">swissuniversities：瑞士大学的 IB 入学要求</a>。</p>
 <p>瑞士 Maturité 则是另一条本国大学衔接路线。EPFL 目前明确承认瑞士普通高中 Maturité 的本科入学资格。因此，长期目标偏向瑞士大学、愿意投入法语和多学科学习的家庭，值得提前比较这条路。但这不代表任何大学的所有专业都无条件录取。</p>
 <p><strong>先确定可能的国家和专业，再倒推课程与语言，选校才更有意义。</strong> 两条路线都可以有价值，关键是孩子准备走哪一条。</p>
 <h2 id="section-7">什么样的家庭，值得把圣查尔斯列入名单？</h2>

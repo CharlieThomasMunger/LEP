@@ -48,7 +48,7 @@ school_key: "tasis"
 <p>This is a substantial family commitment. The relevant comparison is the full cost of an appropriate course and boarding arrangement, sustained over the expected years of study.</p>
 <h2 id="section-7">Must graduates go to the US? What about Swiss universities?</h2>
 <p>No. TASIS describes major graduate destinations in the US, UK and elsewhere in Europe. Admission still depends on the student’s actual qualification, subjects and results.</p>
-<p>Studying in Switzerland does not itself grant admission to a Swiss university. IB applicants face institution-specific subject, level and score conditions, with language requirements potentially additional. Speaking the local language alone is not enough.</p>
+<p>Studying in Switzerland does not itself grant admission to a Swiss university. IB applicants face institution-specific subject, level and score conditions, with language requirements potentially additional. Speaking the local language alone is not enough. <a href="https://www.swissuniversities.ch/en/themen/zulassung/zulassung-universitaere-hochschulen/international-baccalaureate" target="_blank" rel="noopener">swissuniversities publishes Swiss university IB admission requirements</a>.</p>
 <p>For an American-diploma/AP applicant, check that qualification’s rules rather than borrowing IB conditions. LEP can help families identify these issues before finalising school subjects.</p>
 <p>For a wider comparison, see <a href="/en/insights/saint-charles-switzerland-boarding-school/">Saint-Charles: IB and Swiss Maturité</a> and <a href="/en/insights/chantemerle-switzerland-a-level-boarding-school/">Chantemerle: A Levels and Matura</a>.</p>
 <h2 id="section-8">Who does it suit, and how can LEP help?</h2>
