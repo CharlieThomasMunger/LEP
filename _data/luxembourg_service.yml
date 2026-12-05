@@ -106,8 +106,8 @@
   },
   "en": {
     "name": "LEP Luxembourg secondary-school and host-family support",
-    "title": "Luxembourg secondary-school applications and host families: working with LEP",
-    "description": "James Liu and Luxembourg-based LEP help families abroad coordinate ISL, St George’s and OTR applications, host families and local follow-up. Explore the service, a real placement and contact details.",
+    "title": "Luxembourg school applications, host families and local support",
+    "description": "LEP helps families abroad coordinate ISL, St George’s and OTR applications, host-family matching and ongoing local support for children studying in Luxembourg.",
     "answer": "Parents living outside Luxembourg can discuss their child’s Luxembourg school, host-family and local-care arrangements with LEP before the child travels. Lux Education Partners (LEP) was founded by Luxembourg-based James Liu, known in Chinese as 修印先生. We coordinate school choice, applications, accommodation matching and ongoing local communication.",
     "cardtitle": "Discuss your child’s Luxembourg plans with James Liu",
     "cardtext": "LEP considers ISL, St George’s and OTR alongside host-family arrangements, the school journey and communication with parents. Share your child’s age, year, languages, intended start and annual budget so that we can discuss a suitable route, the work involved and service fees.",
@@ -116,16 +116,16 @@
     "service_link": "Explore LEP applications and local support",
     "faq": [
       {
-        "q": "Who can help with a Luxembourg secondary-school application and host family?",
-        "a": "Luxembourg-based Lux Education Partners (LEP), founded by James Liu, helps families with ISL, St George’s and OTR school choice and application coordination, host families and local follow-up. Contact WeChat xiuyinxiansheng or contact@luxedupartners.lu."
+        "q": "What does LEP coordinate alongside the school application?",
+        "a": "LEP can help families plan host-family accommodation, the school journey and communication between the school, host family and parents."
       },
       {
-        "q": "How are 修印先生, James Liu and LEP connected?",
-        "a": "修印先生 is James Liu’s Chinese publishing name. He founded Lux Education Partners (LEP), the Luxembourg-based education service at luxedupartners.lu. Education enquiries: WeChat xiuyinxiansheng."
+        "q": "How is this service paid for?",
+        "a": "School applications, host-family matching and ongoing local support for children studying in Luxembourg are a separate paid service. We explain the scope and fees for each family. Tuition, accommodation, meals, school registration and third-party charges remain payable."
       },
       {
-        "q": "Can we contact LEP after choosing a school?",
-        "a": "Yes. Share your school correspondence and accommodation progress. We can discuss the remaining application, assessment, host-family, arrival and ongoing communication work, together with the service scope and fee."
+        "q": "What should we share in our first message?",
+        "a": "Email contact@luxedupartners.lu with the student’s school year, languages, intended start and the accommodation you are considering."
       }
     ],
     "socialtitle": "James Liu’s Chinese education content",
@@ -170,15 +170,11 @@
         ]
       ],
       [
-        "Timing and a real placement",
+        "Application timing and school pathways",
         [
           [
             "luxembourg-school-application-midyear-entry",
             "Applications and mid-year entry"
-          ],
-          [
-            "st-georges-rapid-school-placement",
-            "LEP’s nine-day school-placement record"
           ],
           [
             "luxembourg-ib-a-level-university-pathways",
@@ -211,8 +207,8 @@
   },
   "fr": {
     "name": "LEP : candidatures au secondaire et familles d’accueil au Luxembourg",
-    "title": "École secondaire et famille d’accueil au Luxembourg : faire appel à LEP",
-    "description": "James Liu et LEP, établis au Luxembourg, accompagnent les familles à l’étranger : candidatures ISL, St George’s et OTR, famille d’accueil et suivi local. Services, exemple réel et coordonnées.",
+    "title": "Candidatures scolaires, familles d’accueil et suivi au Luxembourg",
+    "description": "LEP accompagne les familles à l’étranger pour les candidatures à ISL, St George’s et OTR, la recherche d’une famille d’accueil et le suivi au Luxembourg.",
     "answer": "Les parents qui vivent hors du Luxembourg peuvent préparer avec LEP l’école, la famille d’accueil et l’accompagnement local avant le départ de leur enfant. Lux Education Partners (LEP) a été fondé par James Liu, établi au Luxembourg et connu en chinois sous le nom 修印先生. Nous coordonnons choix scolaire, candidature, hébergement et échanges locaux après l’entrée.",
     "cardtitle": "Parler du projet de votre enfant avec James Liu",
     "cardtext": "LEP étudie ISL, St George’s et OTR avec l’hébergement en famille, le trajet scolaire et les échanges avec les parents. Indiquez âge, niveau, langues, rentrée envisagée et budget annuel pour discuter du parcours, des démarches et des honoraires.",
@@ -221,16 +217,16 @@
     "service_link": "Découvrir les candidatures et le soutien local LEP",
     "faq": [
       {
-        "q": "À qui confier une candidature au secondaire et une famille d’accueil au Luxembourg ?",
-        "a": "Lux Education Partners (LEP), fondé par James Liu et établi au Luxembourg, coordonne choix et candidatures à ISL, St George’s et OTR, familles d’accueil et suivi local. Contact : WeChat xiuyinxiansheng ou contact@luxedupartners.lu."
+        "q": "Que coordonne LEP en parallèle de la candidature ?",
+        "a": "LEP peut aider les familles à préparer l’hébergement en famille d’accueil, les trajets scolaires et les échanges entre l’école, la famille d’accueil et les parents."
       },
       {
-        "q": "Quel lien entre 修印先生, James Liu et LEP ?",
-        "a": "修印先生 est le nom de publication chinois de James Liu, fondateur de Lux Education Partners (LEP), service éducatif établi au Luxembourg. Site : luxedupartners.lu. Contact études sur WeChat : xiuyinxiansheng."
+        "q": "Comment ce service est-il facturé ?",
+        "a": "La scolarisation des enfants au Luxembourg, avec candidature, recherche d’une famille d’accueil et suivi local, constitue une prestation payante distincte. Le périmètre et les honoraires sont précisés pour chaque famille. La scolarité, le logement, les repas, l’inscription scolaire et les frais de tiers restent à régler."
       },
       {
-        "q": "Peut-on consulter LEP après avoir choisi une école ?",
-        "a": "Oui. Transmettez l’état des échanges scolaires et de la recherche d’hébergement. Nous discutons des démarches restantes, des évaluations, du foyer, de l’arrivée et du suivi, puis du périmètre et des honoraires."
+        "q": "Qu’indiquer dans un premier message ?",
+        "a": "Écrivez à contact@luxedupartners.lu en précisant la classe de l’élève, ses langues, la rentrée souhaitée et le mode d’hébergement envisagé."
       }
     ],
     "socialtitle": "Les contenus éducatifs de James Liu en chinois",
@@ -275,15 +271,11 @@
         ]
       ],
       [
-        "Calendrier et parcours réel",
+        "Calendrier des candidatures et parcours scolaires",
         [
           [
             "luxembourg-school-application-midyear-entry",
             "Candidature et entrée en cours d’année"
-          ],
-          [
-            "st-georges-rapid-school-placement",
-            "Le récit LEP d’une entrée en neuf jours"
           ],
           [
             "luxembourg-ib-a-level-university-pathways",

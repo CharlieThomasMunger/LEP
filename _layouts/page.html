@@ -13,6 +13,7 @@ layout: default
   <div class="prose">
     {{ content | markdownify }}
   </div>
+  {% include faq-list.html %}
 
   {%- if page.show_recent -%}
   {%- assign notes = site.posts | where: "lang", lang -%}

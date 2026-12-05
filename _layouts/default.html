@@ -13,7 +13,7 @@
 <meta charset="utf-8">
 <meta name="baidu-site-verification" content="codeva-BCtGwOFdC6" />
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{% if lang == 'zh' %}{% if doc_title %}{{ doc_title | escape }}{% else %}{{ site.title | escape }}{% endif %}{% elsif doc_title %}{{ doc_title | escape }} | {{ site.title | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
+<title>{% if lang == 'zh' or page.title_exact %}{% if doc_title %}{{ doc_title | escape }}{% else %}{{ site.title | escape }}{% endif %}{% elsif doc_title %}{{ doc_title | escape }} | {{ site.title | escape }}{% else %}{{ site.title | escape }}{% endif %}</title>
 <meta name="description" content="{{ meta_desc | escape }}">
 <link rel="canonical" href="{% if page.canonical %}{{ page.canonical | absolute_url }}{% else %}{{ page.url | absolute_url }}{% endif %}">
 {%- if page.noindex -%}
@@ -95,9 +95,7 @@
   {%- if page.sources %},"citation":[{% for s in page.sources %}{"@type":"CreativeWork","name":{{ s.name | jsonify }},"url":{{ s.url | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]{% endif -%}
  }
  {%- if page.faq %},
- {"@type":"FAQPage","@id":"{{ page.url | absolute_url }}#faq","mainEntity":[
- {%- for f in page.faq %}{"@type":"Question","name":{{ f.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ f.a | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor -%}
- ]}
+ {% include faq-jsonld.html %}
  {%- endif -%}
  {%- include breadcrumb-path.html -%}
 {%- assign crumb_name = breadcrumb_label | default: t.nav_insights -%},
@@ -117,6 +115,13 @@
 {% if page.layout == 'destination' or page.home_refresh %}<link rel="stylesheet" href="{{ '/assets/destinations.css?v=20261027-public-visits' | relative_url }}">{% endif %}
 <link rel="stylesheet" href="{{ '/assets/education.css?v=20261026-covers2' | relative_url }}">
 <script src="{{ '/assets/education.js?v=20261026-education1' | relative_url }}" defer></script>
+{%- if page.faq and page.ref == nil -%}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{% include faq-jsonld.html %}
+]}
+</script>
+{%- endif -%}
 {%- unless page.ref or page.noindex or page.url == '/' or page.url == '/zh/' or page.url == '/en/' or page.url == '/fr/' -%}
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[

@@ -4,13 +4,29 @@
   "lang": "en",
   "permalink": "/en/destinations/luxembourg/",
   "translation_key": "destination-luxembourg",
-  "title": "Public and private international schools in Luxembourg | LEP school visits",
-  "heading": "Luxembourg",
-  "description": "See James Liu’s visits to Gaston Thorn, Differdange & Esch and Lënster Lycée, alongside ISL, St George’s and OTR. Explore schools through original campus photographs and LEP’s local knowledge.",
+  "title": "Study in Luxembourg: schools, applications and host families",
+  "heading": "Study in Luxembourg: schools, applications and host families",
+  "title_exact": true,
+  "seo_title": "Study in Luxembourg: schools, applications and host families",
+  "description": "Explore ISL, St George’s, OTR and public lycées through LEP’s school visits, with local help for applications to international schools and host-family plans.",
   "standfirst": "James Liu and Lux Education Partners (LEP) are based in Luxembourg and visit both public and private international schools. We help resident and relocating families compare education options, and support children coming independently through private-school applications, host-family arrangements and local coordination.",
   "last_modified_at": "2026-10-27",
   "destination_key": "luxembourg",
-  "image": "/assets/fieldwork/st-georges-principal-school-sign.jpg"
+  "image": "/assets/fieldwork/st-georges-principal-school-sign.jpg",
+  "faq": [
+    {
+      "q": "Can LEP help with international school applications in Luxembourg?",
+      "a": "Yes. LEP is based in Luxembourg and helps families considering ISL, St George’s or OTR with application documents and communication with the school."
+    },
+    {
+      "q": "Do ISL, St George’s and OTR offer boarding?",
+      "a": "They are day schools. If parents stay abroad, families can plan accommodation alongside the school application. LEP can help with [host-family matching](/en/insights/luxembourg-student-host-family/), the school journey and communication after arrival."
+    },
+    {
+      "q": "How is local school-age support paid for?",
+      "fee": "local"
+    }
+  ]
 }
 ---
 
@@ -36,10 +52,9 @@
 - [Host families, the school journey and daily communication](/en/insights/luxembourg-student-host-family/)
 - [Connecting school and accommodation without accompanying parents](/en/insights/study-without-parents/)
 
-## Timing and a real placement
+## Application timing and school pathways
 
 - [Applications and mid-year entry](/en/insights/luxembourg-school-application-midyear-entry/)
-- [LEP’s nine-day school-placement record](/en/insights/st-georges-rapid-school-placement/)
 - [IB and A Levels for the next university stage](/en/insights/luxembourg-ib-a-level-university-pathways/)
 - [Which families should consider Luxembourg secondary school?](/en/insights/why-study-luxembourg-secondary-school/)
 

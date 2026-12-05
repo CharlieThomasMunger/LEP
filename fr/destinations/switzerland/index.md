@@ -5,12 +5,28 @@
   "permalink": "/fr/destinations/switzerland/",
   "translation_key": "destination-switzerland",
   "last_modified_at": "2026-10-26T00:21:08+00:00",
-  "title": "Étudier en Suisse : internats et études hôtelières",
+  "title": "Internats et études hôtelières en Suisse",
   "heading": "Internats et études hôtelières en Suisse",
-  "description": "Comparez les écoles suisses et les études hôtelières grâce aux visites, rencontres et photographies de James Liu : cursus, internat, frais, revenus de stage et accompagnement LEP.",
+  "title_exact": true,
+  "seo_title": "Internats suisses et études hôtelières : candidatures",
+  "description": "Comparez les internats et les formations hôtelières en Suisse avec LEP, établi au Luxembourg : cursus, hébergement, budget et accompagnement pour IMI.",
   "standfirst": "Étudier en Suisse dès le plus jeune âge, dans le primaire et le secondaire international, avec des possibilités d’internat, puis en management hôtelier au niveau bachelor et postgrade.",
   "destination_key": "switzerland",
-  "image": "/assets/fieldwork/glion-james-students-teacher-20261021.jpg"
+  "image": "/assets/fieldwork/glion-james-students-teacher-20261021.jpg",
+  "faq": [
+    {
+      "q": "Qui peut accompagner une candidature dans un internat suisse ?",
+      "a": "Établi au Luxembourg, LEP conseille les familles sur les internats suisses. Nous examinons le cursus, la vie à l’internat et le budget global, et comparons ces options avec des établissements au Luxembourg et aux Pays-Bas."
+    },
+    {
+      "q": "LEP peut-il accompagner une candidature à [IMI en Suisse](/fr/insights/apply-to-imi-with-lep/) ?",
+      "a": "Oui. Nous aidons à choisir le programme, à examiner les possibilités de bourse, à préparer la candidature et à réserver une visite."
+    },
+    {
+      "q": "Comment l’accompagnement auprès des écoles partenaires est-il rémunéré ?",
+      "fee": "partner"
+    }
+  ]
 }
 ---
 

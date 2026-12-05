@@ -50,6 +50,7 @@ en:
   evidence_C: "Basis: multiple observed cases in practice"
   evidence_D: "Basis: my own professional judgment"
   cta: "If you are facing this decision, let's talk."
+  not_found_title: "Page not found | Lux Education Partners"
 fr:
   nav_why: "Pourquoi LEP"
   date_format: "%-d %B %Y"
@@ -76,3 +77,4 @@ fr:
   evidence_C: "Base : plusieurs cas observés en pratique"
   evidence_D: "Base : mon analyse professionnelle"
   cta: "Si vous êtes face à cette décision, parlons-en."
+  not_found_title: "Page introuvable | Lux Education Partners"

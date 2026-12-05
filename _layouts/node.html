@@ -123,14 +123,7 @@ articles already have their own lead photograph in front matter.
     <ul class="plain">{% for a in page.assessment %}<li>{{ a }}</li>{% endfor %}</ul>
     {%- endif %}
 
-    {%- if page.faq %}
-    <h2>{{ t.faq_label }}</h2>
-    <dl class="faq">
-      {%- for f in page.faq %}
-      <dt>{{ f.q }}</dt><dd>{{ f.a }}</dd>
-      {%- endfor %}
-    </dl>
-    {%- endif %}
+    {% include faq-list.html %}
 
     {%- if page.sources %}
     <h2>{{ t.sources_label }}</h2>

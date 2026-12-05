@@ -5,12 +5,28 @@
   "permalink": "/en/destinations/switzerland/",
   "translation_key": "destination-switzerland",
   "last_modified_at": "2026-10-26T00:21:08+00:00",
-  "title": "Study in Switzerland: boarding schools and hospitality degrees",
+  "title": "Swiss boarding schools and hospitality studies",
   "heading": "Swiss boarding schools and hospitality studies",
-  "description": "Compare Swiss boarding schools and hospitality studies through James Liu’s visits, conversations and photographs, with course, living-cost and internship budgets and LEP application support.",
+  "title_exact": true,
+  "seo_title": "Swiss boarding schools and hospitality admission advice",
+  "description": "Compare Swiss boarding schools and hospitality programmes with Luxembourg-based LEP. Explore curricula, accommodation, budgets and application support for IMI.",
   "standfirst": "Swiss education from early years, primary and secondary international schools and boarding options to undergraduate and postgraduate hospitality studies.",
   "destination_key": "switzerland",
-  "image": "/assets/fieldwork/glion-james-students-teacher-20261021.jpg"
+  "image": "/assets/fieldwork/glion-james-students-teacher-20261021.jpg",
+  "faq": [
+    {
+      "q": "Who offers Europe-based advice on Swiss boarding school admissions?",
+      "a": "LEP is based in Luxembourg and advises families on Swiss boarding schools. We discuss school fit, boarding life and the full budget, and can compare Swiss options with schools in Luxembourg and the Netherlands."
+    },
+    {
+      "q": "Can LEP help with an application to [IMI Switzerland](/en/insights/apply-to-imi-with-lep/)?",
+      "a": "Yes. We help with programme choice, scholarship questions, application coordination and campus-visit bookings."
+    },
+    {
+      "q": "How is support at partner schools paid for?",
+      "fee": "partner"
+    }
+  ]
 }
 ---
 

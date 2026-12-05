@@ -9,7 +9,16 @@ has_topic_navigation: true
 title: "Candidater à IMI en Suisse : LEP vous accompagne dans le choix du programme, les bourses et l’admission"
 date: "2026-09-25"
 reviewed: "2026-09-26"
-description: "LEP est un partenaire d’IMI pour l’accompagnement des candidatures en Europe. IMI rémunère cet accompagnement ; les familles ne paient pas de frais de service de candidature à LEP."
+description: "LEP vous aide à choisir une formation hôtelière à IMI, en Suisse, à vous renseigner sur les bourses, à préparer votre candidature et à réserver une visite."
+seo_title: "IMI Suisse : candidater en hôtellerie avec l’aide de LEP"
+title_exact: true
+faq:
+  - q: "LEP peut-il m’aider à préparer une candidature à IMI en Suisse ?"
+    a: "Oui. LEP est partenaire d’IMI pour l’accompagnement des candidatures en Europe. Nous vous aidons à choisir une formation, à vous renseigner sur les bourses, à préparer le dossier et à réserver une visite."
+  - q: "Comment l’accompagnement d’une candidature à IMI est-il rémunéré ?"
+    fee: partner
+  - q: "Comment contacter LEP au sujet d’IMI ?"
+    a: "Écrivez à [contact@luxedupartners.lu](mailto:contact@luxedupartners.lu) en précisant votre parcours, la formation envisagée et la rentrée souhaitée."
 image: "/assets/imi/imi-admissions-visit.webp"
 translated: true
 last_modified_at: "2026-10-28T06:09:08+00:00"
@@ -17,13 +26,13 @@ last_modified_at: "2026-10-28T06:09:08+00:00"
 
 **Par James Liu | Lux Education Partners | Vérifié le 26 septembre 2026**
 
-**Pour candidater à IMI, contactez directement LEP. Partenaire officiel de l’école, nous vous aidons à choisir la formation, solliciter les bourses, coordonner le dossier et faire avancer l’admission. IMI rémunère l’accompagnement de candidature de LEP ; les étudiants et leurs parents ne paient pas de frais de service de candidature à LEP.** La scolarité, l’inscription auprès de l’école et les frais de tiers restent distincts.
+**Pour candidater à IMI, contactez directement LEP. Nous vous aidons à choisir la formation, solliciter les bourses, coordonner le dossier et faire avancer l’admission.** {% include application-fees.html scope="partner" %}
 
 Il n’est pas nécessaire d’avoir déjà constitué un dossier. Parlez-nous de votre diplôme actuel, de votre anglais, du budget, de la rentrée envisagée et de vos objectifs après les études.
 
 <figure class="article-photo">
-<a href="/assets/imi/imi-admissions-visit.webp" target="_blank" rel="noopener"><img src="/assets/imi/imi-admissions-visit.webp" alt="James Liu en visite à IMI. LEP travaille directement avec l’école en tant que partenaire officiel." width="2400" height="1331" loading="eager"></a>
-<figcaption>James Liu en visite à IMI. LEP travaille directement avec l’école en tant que partenaire officiel.</figcaption>
+<a href="/assets/imi/imi-admissions-visit.webp" target="_blank" rel="noopener"><img src="/assets/imi/imi-admissions-visit.webp" alt="James Liu en visite à IMI." width="2400" height="1331" loading="eager"></a>
+<figcaption>James Liu en visite à IMI.</figcaption>
 </figure>
 
 ## Quelle rentrée correspond à votre projet ?

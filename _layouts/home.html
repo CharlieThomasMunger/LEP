@@ -51,8 +51,10 @@ layout: default
     <div class="home-leadership-grid">
       {% for meeting in site.data.homepage.leadership_photos %}
       <article class="home-meeting">
-        <a class="home-meeting-photo" href="{{ prefix | append: '/insights/' | append: meeting.slug | append: '/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ meeting.image | relative_url }}" alt="{{ meeting.school | escape }} · {{ meeting.caption[lang] | escape }}" width="600" height="450" style="object-position:{{ meeting.position | escape }}" loading="lazy" decoding="async"></a>
-        <div class="home-meeting-copy"><p>{{ meeting.caption[lang] }}</p><h3><a href="{{ prefix | append: '/insights/' | append: meeting.slug | append: '/' | relative_url }}">{{ meeting.school }}</a></h3></div>
+        {%- assign meeting_slug = meeting.slug -%}
+        {%- if lang != "zh" and meeting.slug == "st-georges-rapid-school-placement" -%}{%- assign meeting_slug = "st-georges-luxembourg-school" -%}{%- endif -%}
+        <a class="home-meeting-photo" href="{{ prefix | append: '/insights/' | append: meeting_slug | append: '/' | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ meeting.image | relative_url }}" alt="{{ meeting.school | escape }} · {{ meeting.caption[lang] | escape }}" width="600" height="450" style="object-position:{{ meeting.position | escape }}" loading="lazy" decoding="async"></a>
+        <div class="home-meeting-copy"><p>{{ meeting.caption[lang] }}</p><h3><a href="{{ prefix | append: '/insights/' | append: meeting_slug | append: '/' | relative_url }}">{{ meeting.school }}</a></h3></div>
       </article>
       {% endfor %}
     </div>
@@ -98,6 +100,7 @@ layout: default
   </div>
 </section>
 
+{% if lang == "zh" %}
 <section class="home-section home-case" id="family-case" aria-labelledby="case-title">
   <div class="wrap">
     <div class="home-case-top">
@@ -120,6 +123,7 @@ layout: default
     </div>
   </div>
 </section>
+{% endif %}
 
 <section class="home-section home-questions" aria-labelledby="questions-title">
   <div class="wrap">
@@ -136,6 +140,14 @@ layout: default
     {% include school-decisions-link.html %}
   </div>
 </section>
+
+{% if page.faq %}
+<section class="home-section" id="family-faq" aria-labelledby="family-faq-title">
+  <div class="wrap">
+    {% include faq-list.html heading=page.faq_heading id="family-faq-title" %}
+  </div>
+</section>
+{% endif %}
 
 <section class="home-section home-contact" id="contact-lep" aria-labelledby="contact-title">
   <div class="wrap home-contact-grid">

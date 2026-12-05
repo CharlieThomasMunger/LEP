@@ -1,0 +1,9 @@
+{%- if page.faq -%}
+{"@type":"FAQPage","@id":"{{ page.url | absolute_url }}#faq","mainEntity":[
+{%- for f in page.faq -%}
+{%- if f.q contains "](" -%}{%- assign faq_q = f.q | markdownify | strip_html | strip -%}{%- else -%}{%- assign faq_q = f.q -%}{%- endif -%}
+{%- capture faq_answer_text -%}{% include faq-answer-text.html f=f lang=page.lang %}{%- endcapture -%}
+{"@type":"Question","name":{{ faq_q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ faq_answer_text | strip | jsonify }}}}{% unless forloop.last %},{% endunless %}
+{%- endfor -%}
+]}
+{%- endif -%}
