@@ -63,7 +63,7 @@ Quand j’évalue une formation culinaire, j’examine autant la technique que l
 | Swiss Diploma / Grand Diploma | Approfondissement professionnel concentré | Diplôme professionnel modulaire ; stages selon le parcours |
 | MA in Culinary Business Management | Approfondir la gestion après un diplôme ou une expérience de management pertinente | Deux périodes de cours de 11 semaines et six mois de stage ; 240 heures en cuisine |
 
-Le diplôme professionnel est distinct du bachelor. Les intitulés des bachelors propres à CAA diffèrent selon le parcours ; celui de Derby est présenté comme BA (Hons) Culinary Arts dans les deux cas. LEP confirme diplôme et admission pour la promotion concernée.
+Le diplôme professionnel est distinct du bachelor. Les intitulés des bachelors propres à CAA diffèrent selon le parcours ; celui de Derby est présenté comme BA (Hons) Culinary Arts dans les deux cas. Contactez-nous directement pour connaître le diplôme et la voie d’admission à jour pour votre promotion.
 
 Le MA couvre culture gastronomique, gestion des équipes, performance économique, développement durable, marketing, recherche et entrepreneuriat. Il prépare à la gestion de la restauration ; ce n’est pas un raccourci pour devenir chef expérimenté en partant de zéro.
 
@@ -81,7 +81,7 @@ Les deux bachelors représentent **CHF 176 200**. Le MA est à **CHF 49 000** et
 <figcaption>Frais bachelor CAA 2027.</figcaption>
 </figure>
 
-Les stages rémunérés apportent expérience et revenus ; leur contribution au budget dépend des dépenses sur place. Les frais peuvent varier légèrement ; le montant confirmé par l’école lors de la candidature fait foi.
+Les stages rémunérés apportent expérience et revenus ; leur contribution au budget dépend des dépenses sur place. Les frais peuvent varier légèrement ; contactez-nous directement pour obtenir les tarifs à jour du programme.
 
 ## À qui conseillerais-je CAA ?
 

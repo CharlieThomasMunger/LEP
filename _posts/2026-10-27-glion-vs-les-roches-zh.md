@@ -60,7 +60,7 @@
 
 <h2>瑞士以外还有哪些校区？西班牙属于哪一所？</h2>
 <div class="table-scroll"><table><thead><tr><th scope="col">学校</th><th scope="col">公开列出的校区</th><th scope="col">比较时要落实什么</th></tr></thead><tbody><tr><td>Glion格里昂</td><td>瑞士Glion、Bulle；英国伦敦。</td><td>瑞士与英国的课程安排、住宿及工作环境不同，瑞士费表不能直接用于伦敦。</td></tr><tr><td>Les Roches理诺士</td><td>瑞士Crans-Montana、西班牙Marbella、阿联酋Abu Dhabi。</td><td>先确认目标校区实际开设的课程、可读方向与入学期，再取得当地收费。</td></tr></tbody></table></div>
-<p>理诺士官网也列有印度Gurugram的合作院校Indian School of Hospitality，应与其直接校区分开理解。想去西班牙的家庭，重点研究的是理诺士Marbella，并不是格里昂的西班牙校区。</p>
+<p>理诺士也列有印度Gurugram的合作院校Indian School of Hospitality，应与其直接校区分开理解。想去西班牙的家庭，重点研究的是理诺士Marbella，并不是格里昂的西班牙校区。</p>
 <p>对同一个学生，瑞士、西班牙、英国或阿联酋的选择，会改变留学总账、生活语言和接触的雇主。LEP会以实际课程和职业方向做比较，不用瑞士的学费、工资或就业条件套到其他校区。</p>
 
 <h2>读了一段时间想转校，确实有机会</h2>
@@ -70,7 +70,5 @@
 <section class="lep-intent-contact"><h2>让LEP把比较落实到孩子的方案</h2><p>LEP 提供选校评估、校方沟通、申请协助和家庭访校预约。上述申请支持服务由学校支付，学生和家长无需向 LEP 支付服务费。</p>
 <p>告诉我们孩子更想做酒店经营、品牌、金融、会展还是创业，以及全程预算和校园偏好。LEP可以先做课程比较，再协调两校的申请与家庭访校。</p>
 <p>微信：<strong>xiuyinxiansheng</strong>；邮箱：<a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a>。</p>
-</section><section class="source-note"><h2>资料依据</h2><p>课程、校区与收费核验至2026年10月27日；校园判断来自修印先生实访。</p>
-<p><a href="https://www.glion.edu/programs/bachelors-in-international-hospitality-business/">格里昂：国际酒店商业管理本科课程</a>；<a href="https://www.glion.edu/programs/bachelors-in-luxury-business/">格里昂：奢侈品商业本科课程</a>；<a href="https://www.glion.edu/locations/switzerland/">格里昂：瑞士校区</a>；<a href="https://lesroches.edu/programs/bachelor-science-hospitality-management/">理诺士：全球酒店管理本科课程</a>；<a href="https://lesroches.edu/campuses/crans-montana/">理诺士：Crans-Montana校区</a>；<a href="https://app.papirfly.com/original/gallery/39472/files/original/8fcdc77c-6935-48d4-a352-e2e32d2ebf2d.pdf?cacheVersion=1788879550">格里昂：2027瑞士本科费用及条款</a>；<a href="https://sommet-education.papirfly.app/original/gallery/39472/files/original/1d9ea547-a93a-4cfb-b917-1e4dbaf02f9b.pdf?cacheVersion=1790234422">理诺士：2027瑞士校区国际学生费用及条款</a>；<a href="https://www.glion.edu/locations/">格里昂：瑞士与伦敦校区</a>；<a href="https://lesroches.edu/campuses/">理诺士：瑞士、西班牙与阿布扎比校区</a></p>
 </section><nav class="related" aria-label="继续比较与联系LEP"><h2>继续比较</h2><ul><li><a href="/zh/insights/swiss-hospitality-bachelor-total-cost/">瑞士酒店管理本科读完要多少钱？IMI、SEG、格里昂与理诺士全程比较</a></li><li><a href="/zh/insights/glion-switzerland-hospitality-luxury-business/">格里昂Glion怎么样？两校区实访、食宿体验与酒店和奢侈品商科选择</a></li><li><a href="/zh/insights/les-roches-switzerland-hospitality-study/">理诺士Les Roches怎么样？这次瑞士访校，我为什么对它印象最好</a></li><li><a href="/zh/insights/swiss-hospitality-graduate-work-switzerland/">瑞士酒店管理毕业后能留在瑞士工作吗？中国学生先看这三个条件</a></li></ul>
 </nav>

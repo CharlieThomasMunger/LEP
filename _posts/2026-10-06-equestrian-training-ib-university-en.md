@@ -18,7 +18,7 @@ faq:
 - q: Does riding guarantee university admission or a scholarship?
   a: No. Admission and scholarship criteria are assessed separately, and specific institutional requirements still apply.
 - q: Can IB examinations be moved for a competition?
-  a: Do not assume this. Plan events around the confirmed school and examination calendar and ask the school about applicable rules.
+  a: Do not assume this. Plan events around the confirmed school and examination calendar and ask us about the applicable rules.
 - q: Is this worthwhile if the student does not become a professional rider?
   a: It can be, if the education itself fits the student and the family values sustained riding without relying on a professional outcome to justify all expenditure.
 ---
@@ -36,7 +36,7 @@ faq:
 <p>Possible degree subjects influence school choices. Universities may specify levels and grades in mathematics, sciences or other subjects. An English-language school education also does not automatically meet every institution’s language-evidence requirements. Discuss likely directions with the school’s university adviser before committing to a subject combination.</p><p>If the student is undecided, preserving suitable academic breadth has value. Eerde and Saint-Charles offer IB starting points for that discussion; a Swiss national route requires a separate review of language, duration and progression.</p><figure class="article-photo"><img src="/assets/swiss/sc16.jpg" width="1600" height="1067" alt="Saint-Charles campus. Plan university options alongside the secondary curriculum. LEP visit photograph." loading="lazy" decoding="async"><figcaption>Saint-Charles campus. Plan university options alongside the secondary curriculum. LEP visit photograph.</figcaption></figure>
 
 <h2 id="section-5">Review the arrangement once the student has settled</h2>
-<p>Agree an early review of classwork, assignment completion, sleep and the student’s experience of training. If academic work is consistently squeezed, adjust the riding or event schedule. If the original training aim is not being met, identify whether timing, transport, horse availability or another issue is responsible.</p><p>A review does not guarantee results. It makes problems visible while there is still time to change the arrangement. Families abroad should know who reports on academic progress and who reports on riding.</p>
+<p>Agree an early review of classwork, assignment completion, sleep and the student’s experience of training. If academic work is consistently squeezed, adjust the riding or event schedule. If the original training aim is not being met, identify whether timing, transport, horse availability or another issue is responsible.</p><p>A review makes problems visible while there is still time to change the arrangement. Families abroad should know who reports on academic progress and who reports on riding.</p>
 
 <h2 id="section-6">Discuss the child’s starting point with LEP</h2>
 <p>We know our partner schools through direct relationships and visits. We help families consider academic placement, language, boarding and riding goals together, while the school and training provider retain their respective assessment roles.</p><p>Send your child’s age, grade, recent school performance, language profile, training routine, competition experience and possible university interests. You do not need a fixed professional sporting ambition before discussing a balanced route.</p>

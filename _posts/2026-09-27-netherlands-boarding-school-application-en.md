@@ -27,7 +27,7 @@ last_modified_at: "2026-10-28T06:09:08+00:00"
 <p>We can then help assess the direction, discuss the course and boarding arrangements with Eerde, and explain the next preparations. Families provide their own records and take part in the assessments or meetings requested by the school.</p>
 <figure class="article-photo"><img src="/assets/eerde/n5-3.webp" width="1600" height="1066" alt="Eerde · Teaching facilities" loading="lazy"><figcaption>Eerde · Teaching facilities</figcaption></figure><h2>Application support that connects the stages</h2>
 <p>LEP has visited Eerde and works directly with the school. Our role is to help organise the background information, coordinate school communication, follow up on the application and clarify course, boarding and arrival arrangements.</p>
-<p>Where a visa or residence procedure applies, we support the preparation of documents and coordinate with the school on the steps it handles. The school makes its admissions decision, and the relevant authority handles immigration decisions.</p>
+<p>Where a visa or residence procedure applies, we support the preparation of documents and coordinate with the school on the steps it handles.</p>
 <p>Allow sufficient time for the application. Once you have an approximate starting date in mind, you can begin the conversation with LEP rather than wait until every detail is settled.</p>
 <p>LEP organises school visits in the Netherlands each quarter. We can help families bring the right questions about lessons, boarding and daily routines to a visit, while also discussing possible later study in Europe.</p>
 <h2>Why work with LEP on this application?</h2>

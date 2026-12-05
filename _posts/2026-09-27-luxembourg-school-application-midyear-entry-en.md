@@ -19,7 +19,7 @@ image_alt: "James Liu reading beside the bookshelves."
 
 <h2>The start of term is not necessarily the end of admissions</h2>
 
-<p>Families often ask whether missing the start of the school year means waiting another year. It is usually still worth making an enquiry. International schools regularly encounter relocations and pupils arriving from another country.</p>
+<p>Families often ask whether missing the start of the school year means waiting another year. There is usually still a chance: contact LEP directly. International schools regularly encounter relocations and pupils arriving from another country.</p>
 
 <p>St George’s explicitly accepts applications during the academic year, subject to space. ISL is also taking applications for the current school year. At OTR, we need to check the particular year, course progression and available places.</p>
 

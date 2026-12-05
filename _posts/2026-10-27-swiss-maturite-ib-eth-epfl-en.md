@@ -67,7 +67,7 @@
 
 </section><section class="source-note"><h2>Sources</h2>
 <p>Checked 27 October 2026. School schedules retain their stated academic year; visit observations are by James Liu.</p>
-<p><a href="https://ethz.ch/en/studies/bachelor/application/swiss-matriculation-certificate.html">ETH — Swiss matriculation qualification</a>; <a href="https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/admission-prerequisites.html">ETH — foreign qualifications</a>; <a href="https://www.swissuniversities.ch/en/themen/zulassung/zulassung-universitaere-hochschulen/international-baccalaureate">swissuniversities — IB admission requirements</a>; <a href="https://www.epfl.ch/education/admission/admission-2/bachelor-admission-criteria-and-application/">EPFL — bachelor admission</a></p>
+<p><a href="https://www.swissuniversities.ch/en/themen/zulassung/zulassung-universitaere-hochschulen/international-baccalaureate">swissuniversities — IB admission requirements</a></p>
 
 </section><nav class="related"><h2>Continue comparing</h2>
 <ul><li><a href="/en/insights/uk-private-school-transfer-switzerland/">Moving from a UK private school to Switzerland: year placement, total costs and future choices</a></li><li><a href="/en/insights/ensr-lausanne-ib-swiss-maturity-boarding/">ENSR Lausanne: refurbished boarding, sport, IB and Swiss Maturité after our visit</a></li><li><a href="/en/insights/saint-charles-switzerland-boarding-school/">Is Saint-Charles the right Swiss boarding school? IB, fees and university pathways</a></li><li><a href="/en/insights/international-school-altdorf-boarding-ib/">Is Lucerne International Academy Wikon a good fit? IB, campus life and the annual budget</a></li></ul>

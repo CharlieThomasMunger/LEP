@@ -62,7 +62,7 @@
 <p>为了让不同学校可比较，我们设置一个明确的规划情景：格里昂另补两期住宿12,600、理诺士另补12,640；参考的每期房价来自各自2027费表，后期实际住房价格再核对。再为在校个人消费、假期、机票及未列保险等设置每年5,000—10,000瑞郎的自选余量。它是预算输入，不是学校报价。</p>
 <p>下面统一暂扣十二个月实习的7,248瑞郎留存。较长路线或额外职业实践期的实际工资、生活开支，还应按真实月份补入；已在实习中扣过的生活费，不再放进上述余量。</p>
 <div class="table-scroll"><table><thead><tr><th scope="col">学校</th><th scope="col">补入后续教学期住宿</th><th scope="col">全程额外预算余量</th><th scope="col">情景下家庭净投入 CHF</th></tr></thead><tbody><tr><td>IMI</td><td>0</td><td>15,000—30,000</td><td>约13.1万—14.6万</td></tr><tr><td>HIM Business School</td><td>0</td><td>15,000—30,000</td><td>约14.0万—15.5万</td></tr><tr><td>César Ritz凯撒里兹</td><td>0</td><td>20,000—40,000</td><td>约18.2万—20.2万</td></tr><tr><td>SHMS瑞士酒店管理大学</td><td>0</td><td>15,000—30,000</td><td>约19.4万—20.9万</td></tr><tr><td>Glion格里昂</td><td>12,600</td><td>20,000—40,000</td><td>约25.8万—27.8万</td></tr><tr><td>Les Roches理诺士</td><td>12,640</td><td>20,000—40,000</td><td>约25.2万—27.2万</td></tr></tbody></table></div>
-<p><strong>家庭净投入＝学校收费＋未列住宿与生活开支－获批奖学金－实习净留存。</strong>把学生的房型、假期回国次数和实习地点代入，才是属于这个家庭的数字。想把预算做窄一些，LEP可以先向学校确认实际录取起点与奖学金，再逐项压缩不确定项。</p>
+<p><strong>家庭净投入＝学校收费＋未列住宿与生活开支－获批奖学金－实习净留存。</strong>把学生的房型、假期回国次数和实习地点代入，才是属于这个家庭的数字。想把预算做窄一些，直接找我们咨询实际录取起点与最新奖学金信息，再逐项压缩不确定项。</p>
 
 <h2>第一笔钱，不能等实习工资来支付</h2>
 <p>以2027起始阶段为例，格里昂已列项目与申请费约55,875瑞郎，另备1,250可退押金；理诺士按分项复算约50,450瑞郎，另备1,000可退押金。押金占用现金，但符合退还条件时不是最终消费。实习收入则发生在入学之后，二者要按时间分开准备。</p>
@@ -72,6 +72,6 @@
 <p>请提供孩子的学历、拟入学时间、是否接受双人房、全程预算和职业目标。LEP会按实际课程给出学校收费、额外生活费、实习收支与缴费时间的对照。</p>
 <p>微信：<strong>xiuyinxiansheng</strong>；邮箱：<a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a>。</p>
 </section><section class="source-note"><h2>资料依据</h2><p>SEG数据来自校方提供的2027 CRCS、SHMS、HIM及CAA收费表；其他收费按所链接原件核算。表中全程情景为LEP预算演算，奖学金尚未预先扣除。核验：2026年10月27日。</p>
-<p><a href="https://imi-luzern.com/fees/">IMI：当前公开收费</a>；<a href="https://app.papirfly.com/original/gallery/39472/files/original/8fcdc77c-6935-48d4-a352-e2e32d2ebf2d.pdf?cacheVersion=1788879550">格里昂：2027瑞士本科费用及条款</a>；<a href="https://sommet-education.papirfly.app/original/gallery/39472/files/original/1d9ea547-a93a-4cfb-b917-1e4dbaf02f9b.pdf?cacheVersion=1790234422">理诺士：2027瑞士校区国际学生费用及条款</a>；<a href="https://l-gav.ch/fr/convention-actuelle/iii-salaire/art-11-salaire-minimum-pour-les-stagiaires">瑞士酒店餐饮业集体合同第11条：实习最低工资</a>；<a href="https://l-gav.ch/fr/convention-actuelle/iii-salaire/art-12-13e-salaire">瑞士酒店餐饮业集体合同第12条：第十三薪</a></p>
+<p><a href="https://l-gav.ch/fr/convention-actuelle/iii-salaire/art-11-salaire-minimum-pour-les-stagiaires">瑞士酒店餐饮业集体合同第11条：实习最低工资</a>；<a href="https://l-gav.ch/fr/convention-actuelle/iii-salaire/art-12-13e-salaire">瑞士酒店餐饮业集体合同第12条：第十三薪</a></p>
 </section><nav class="related" aria-label="继续比较与联系LEP"><h2>继续比较</h2><ul><li><a href="/zh/insights/glion-vs-les-roches/">格里昂和理诺士怎么选？从全程费用、课程与两校实访看差别</a></li><li><a href="/zh/insights/imi-fees-scholarships/">IMI 留学到底花多少钱？把奖学金、食宿和实习工资算清楚</a></li><li><a href="/zh/insights/seg-fees-scholarships/">SEG 四校费用与奖学金：学校怎么选，预算怎样安排？</a></li><li><a href="/zh/insights/swiss-hospitality-graduate-work-switzerland/">瑞士酒店管理毕业后能留在瑞士工作吗？中国学生先看这三个条件</a></li></ul>
 </nav>

@@ -104,7 +104,7 @@ Ces montants en francs suisses correspondent aux **frais d’école indiqués po
 | Infrastructure et services | 39 900 | 14 400 |
 | **Total des frais d’école (CHF)** | **169 300** | **63 700** |
 
-Le **dépôt de CHF 2 000** est distinct et les bourses individuelles ne sont pas déduites. Pour l’IA appliquée, LEP demande un devis propre au programme.
+Le **dépôt de CHF 2 000** est distinct et les bourses individuelles ne sont pas déduites. Pour l’IA appliquée, le tarif est propre au programme : contactez-nous directement pour obtenir le prix à jour.
 
 Le barème comprend une chambre individuelle deluxe et **les déjeuners et dîners du lundi au vendredi** pendant les trimestres indiqués. Des cuisines sont disponibles le week-end. L’hébergement à Noël et entre les trimestres est supplémentaire, au tarif de réservation indiqué de **CHF 430 par semaine**. Logement et repas en stage ou dans d’autres périodes hors campus, voyages et dépenses personnelles complètent le budget.
 

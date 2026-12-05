@@ -33,7 +33,7 @@
     },
     {
       "q": "七天寄宿包含整个暑假吗？",
-      "a": "需要核对学校具体开放日期，不能仅凭七天寄宿名称判断。"
+      "a": "具体开放日期直接找我们咨询，不能仅凭七天寄宿名称判断。"
     },
     {
       "q": "在瑞士读完中学，只能留瑞士读大学吗？",
@@ -101,6 +101,6 @@
 <p>请提供英国在读年级、考试局与科目、最近成绩、希望转学时间和目前全年开支。LEP先判断课程能否接上，再比较学校与住宿。</p>
 <p>微信：<strong>xiuyinxiansheng</strong>；邮箱：<a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a>。</p>
 </section><section class="source-note"><h2>资料依据</h2><p>费用以标注学年与入学期为依据；就业收入使用OECD的2025年模型。金额演算及访校判断更新于2026年10月27日。</p>
-<p><a href="https://chantemerle.ch/en/fees/">Chantemerle：2026/27收费</a>；<a href="https://cdn.prod.website-files.com/6964c7b4ab6723b37f5f5366/6a2661fcec1827f781eaa6f1_annual_fees_2026-2027_boarding.pdf">ENSR：2026/27学费与寄宿费</a>；<a href="https://ibexperience.lemania.ch/admissions/">Lémania IB Experience：入学与收费</a>；<a href="https://saintcharles.static.amais.com/Fees_20262027__7_Days_Boarding_15_-787.pdf?version=639107519398470000">Saint-Charles：2026/27七天寄宿收费</a>；<a href="https://www.gov.uk/graduate-visa">英国政府：Graduate visa</a>；<a href="https://www.gov.uk/skilled-worker-visa">英国政府：Skilled Worker visa</a>；<a href="https://www.haileybury.com/admissions/school-fees">Haileybury：2026/27学费及寄宿费</a>；<a href="https://www.manchester.ac.uk/study/undergraduate/courses/2027/00560/bsc-computer-science/">曼彻斯特大学：2027计算机科学本科及收费</a>；<a href="https://www.epfl.ch/education/studies/en/rules-and-procedures/study-taxes/tuition-fee-other-fees/">EPFL：本科硕士学费与其他收费</a>；<a href="https://www.epfl.ch/education/studies/en/financing-study/">EPFL：完整学习期间的生活预算</a>；<a href="https://study-uk.britishcouncil.org/moving-uk/cost-studying">英国文化教育协会：留学费用与学制</a>；<a href="https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/overview_d93131c3.html">OECD Taxing Wages 2026：2025年平均工资与个人税负</a>；<a href="https://ethz.ch/en/news-and-events/eth-news/news/2026/06/global-qs-ranking.html">QS 2027瑞士大学排名：ETH官方说明</a></p>
+<p><a href="https://www.gov.uk/graduate-visa">英国政府：Graduate visa</a>；<a href="https://www.gov.uk/skilled-worker-visa">英国政府：Skilled Worker visa</a>；<a href="https://study-uk.britishcouncil.org/moving-uk/cost-studying">英国文化教育协会：留学费用与学制</a>；<a href="https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/overview_d93131c3.html">OECD Taxing Wages 2026：2025年平均工资与个人税负</a></p>
 </section><nav class="related" aria-label="继续比较与联系LEP"><h2>继续比较</h2><ul><li><a href="/zh/insights/swiss-maturite-ib-eth-epfl/">想申请ETH或EPFL，在瑞士读IB还是Maturité？课程、选科与语言怎么选</a></li><li><a href="/zh/insights/chantemerle-switzerland-a-level-boarding-school/">瑞士 Chantemerle 圣特美勒适合什么孩子？A Level、寄宿生活与一年费用</a></li><li><a href="/zh/insights/ensr-lausanne-ib-swiss-maturity-boarding/">ENSR洛桑学校怎么样？实访翻新寄宿、运动校园与泰国王室校史</a></li><li><a href="/zh/insights/boarding-school-or-host-family/">卢森堡寄宿家庭和瑞士寄宿学校怎么选？父母不陪读的生活与费用比较</a></li></ul>
 </nav>

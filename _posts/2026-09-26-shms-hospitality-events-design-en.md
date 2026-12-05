@@ -106,7 +106,7 @@ These figures are before scholarships. Accommodation and meals cover the study p
 
 SHMS has a higher listed undergraduate cost within the four SEG schools. For a student committed to hotel operations, events or hospitality design, its setting, specialist pathways and practical training are worth comparing. I consider the student's direction and the family's budget, then work with the school on applicable scholarships.
 
-Postgraduate fees depend on the selected programme and intake. Fees may vary; the final amount is confirmed by the school during the application.
+Postgraduate fees depend on the selected programme and intake. Fees may vary; contact us directly for the latest programme fees.
 
 ## How does LEP help a student make use of these opportunities?
 

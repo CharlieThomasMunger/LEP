@@ -70,6 +70,6 @@
 <p>请提供孩子年龄、当前课程与数学成绩、英语/法语/德语水平、目标大学和专业。LEP可对接中学，核对选科、入学阶段和寄宿预算，并安排家庭访校。</p>
 <p>微信：<strong>xiuyinxiansheng</strong>；邮箱：<a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a>。</p>
 </section><section class="source-note"><h2>资料依据</h2><p>大学入学条件核验至2026年10月27日；表内比较一般IB申请条件，课程选择按目标申请学年复核。</p>
-<p><a href="https://ethz.ch/en/studies/bachelor/application/swiss-matriculation-certificate.html">ETH：瑞士高中毕业资格入学条件</a>；<a href="https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/admission-prerequisites.html">ETH：非瑞士高中毕业资格入学条件</a>；<a href="https://www.swissuniversities.ch/en/themen/zulassung/zulassung-universitaere-hochschulen/international-baccalaureate">swissuniversities：IB各大学入学条件</a>；<a href="https://www.epfl.ch/education/admission/admission-2/bachelor-admission-criteria-and-application/">EPFL：本科申请与录取条件</a></p>
+<p><a href="https://www.swissuniversities.ch/en/themen/zulassung/zulassung-universitaere-hochschulen/international-baccalaureate">swissuniversities：IB各大学入学条件</a></p>
 </section><nav class="related" aria-label="继续比较与联系LEP"><h2>继续比较</h2><ul><li><a href="/zh/insights/uk-private-school-transfer-switzerland/">英国私校转瑞士要降级吗？把中学、大学总费用和未来发展一起算</a></li><li><a href="/zh/insights/ensr-lausanne-ib-swiss-maturity-boarding/">ENSR洛桑学校怎么样？实访翻新寄宿、运动校园与泰国王室校史</a></li><li><a href="/zh/insights/saint-charles-switzerland-boarding-school/">圣查尔斯 Saint-Charles 适合中国孩子吗？英文 IB、寄宿费用与瑞士升学路线</a></li><li><a href="/zh/insights/international-school-altdorf-boarding-ib/">琉森国际学院Wikon怎么样？IB、实访校园与一年5.5万—6万瑞郎预算</a></li></ul>
 </nav>

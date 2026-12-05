@@ -67,7 +67,7 @@
 
 </section><section class="source-note"><h2>Sources</h2>
 <p>Vérifié le 27 octobre 2026. Chaque barème conserve son année indiquée ; les observations de visite sont celles de James Liu.</p>
-<p><a href="https://ethz.ch/en/studies/bachelor/application/swiss-matriculation-certificate.html">ETH — Swiss matriculation qualification</a>; <a href="https://ethz.ch/en/studies/bachelor/application/non-swiss-matriculation-certificate/admission-prerequisites.html">ETH — foreign qualifications</a>; <a href="https://www.swissuniversities.ch/en/themen/zulassung/zulassung-universitaere-hochschulen/international-baccalaureate">swissuniversities — IB admission requirements</a>; <a href="https://www.epfl.ch/education/admission/admission-2/bachelor-admission-criteria-and-application/">EPFL — bachelor admission</a></p>
+<p><a href="https://www.swissuniversities.ch/en/themen/zulassung/zulassung-universitaere-hochschulen/international-baccalaureate">swissuniversities — IB admission requirements</a></p>
 
 </section><nav class="related"><h2>Poursuivre la comparaison</h2>
 <ul><li><a href="/fr/insights/uk-private-school-transfer-switzerland/">Passer d’une école privée britannique à la Suisse : classe, budget global et perspectives</a></li><li><a href="/fr/insights/ensr-lausanne-ib-swiss-maturity-boarding/">ENSR Lausanne : internat rénové, sport, IB et Maturité après notre visite</a></li><li><a href="/fr/insights/saint-charles-switzerland-boarding-school/">Saint-Charles convient-il à votre enfant ? IB, internat et études en Suisse</a></li><li><a href="/fr/insights/international-school-altdorf-boarding-ib/">Lucerne International Academy Wikon : IB, campus et budget annuel, pour quel élève ?</a></li></ul>

@@ -81,7 +81,7 @@ The published IB admissions schedule lists standard twin-room seven-day board at
 
 These figures relate to **one school year**. The school describes tuition and textbooks, the selected room, full board, laundry, cleaning, homework assistance and some weekend activities within its listed provision. The year group and eligibility for boarding must fit the individual application.
 
-Room choices can materially change the amount. Insurance, examinations, additional learning support, holidays and personal spending should be entered in the student-specific budget. LEP obtains the relevant breakdown and compares the commitment needed to complete the planned studies.
+Room choices can materially change the amount. Insurance, examinations, additional learning support, holidays and personal spending should be entered in the student-specific budget. Contact us directly for the latest breakdown; we then compare the commitment needed to complete the planned studies.
 
 ## Connect IB subjects with future university choices
 

@@ -18,7 +18,7 @@ faq:
 - q: L’équitation garantit-elle une admission ou une bourse universitaire ?
   a: Non. L’admission et les bourses suivent leurs propres critères et les exigences de l’établissement restent applicables.
 - q: Peut-on déplacer un examen IB pour un concours ?
-  a: Ne le supposez pas. Préparez la saison sportive à partir du calendrier scolaire et des examens, et vérifiez les règles auprès de l’école.
+  a: Ne le supposez pas. Préparez la saison sportive à partir du calendrier scolaire et des examens, et demandez-nous les règles applicables.
 - q: Le projet garde-t-il une valeur sans carrière sportive ?
   a: Oui si l’éducation convient à l’élève et si la famille valorise la pratique durable, sans faire dépendre tout l’investissement d’un résultat professionnel.
 ---
@@ -36,7 +36,7 @@ faq:
 <p>Les disciplines envisagées à l’université orientent les choix au lycée. Certains établissements exigent un niveau et des notes dans des matières précises. Une scolarité en anglais ne remplace pas automatiquement toute preuve linguistique demandée. Discutez des orientations avec le conseiller d’études de l’école avant d’arrêter les matières.</p><p>Si le projet reste ouvert, conserver une largeur de formation adaptée est utile. Les voies IB d’Eerde et de Saint-Charles offrent un point de départ ; le cursus suisse nécessite une analyse distincte des langues, de la durée et des débouchés scolaires.</p><figure class="article-photo"><img src="/assets/swiss/sc16.jpg" width="1600" height="1067" alt="Campus de Saint-Charles. Le projet universitaire se prépare avec le cursus secondaire. Photo LEP." loading="lazy" decoding="async"><figcaption>Campus de Saint-Charles. Le projet universitaire se prépare avec le cursus secondaire. Photo LEP.</figcaption></figure>
 
 <h2 id="section-5">Faire le point après l’installation</h2>
-<p>Convenez d’un premier bilan portant sur le travail en classe, les devoirs, le sommeil et le ressenti de l’entraînement. Si les études sont régulièrement comprimées, ajustez le programme sportif. Si l’entraînement ne répond pas au projet initial, identifiez la cause : horaires, transport, cheval ou autre difficulté.</p><p>Un bilan ne garantit pas les résultats. Il permet de repérer les problèmes lorsqu’une adaptation est encore possible. Les parents à l’étranger doivent savoir qui les informe sur les études et qui les informe sur la pratique équestre.</p>
+<p>Convenez d’un premier bilan portant sur le travail en classe, les devoirs, le sommeil et le ressenti de l’entraînement. Si les études sont régulièrement comprimées, ajustez le programme sportif. Si l’entraînement ne répond pas au projet initial, identifiez la cause : horaires, transport, cheval ou autre difficulté.</p><p>Un bilan permet de repérer les problèmes lorsqu’une adaptation est encore possible. Les parents à l’étranger doivent savoir qui les informe sur les études et qui les informe sur la pratique équestre.</p>
 
 <h2 id="section-6">Partir de la situation réelle avec LEP</h2>
 <p>Nos relations directes et nos visites nous permettent de discuter ensemble du cursus, des langues, de l’internat et des objectifs équestres. L’école et le prestataire sportif conservent chacun leur responsabilité d’évaluation ; LEP aide la famille à comprendre les réponses et les étapes suivantes.</p><p>Envoyez l’âge, la classe, les bulletins récents, les langues, la fréquence d’entraînement, l’expérience en concours et les intérêts universitaires possibles. Une ambition professionnelle déjà arrêtée n’est pas nécessaire pour préparer une voie équilibrée.</p>

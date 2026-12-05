@@ -17,7 +17,7 @@
   "faq": [
     {
       "q": "Which Swiss campuses does Glion have, and can students choose?",
-      "a": "Glion and Bulle are in different locations. Arrangements depend on the programme and stage. LEP asks which choices are available for the applicant’s route."
+      "a": "Glion and Bulle are in different locations. Arrangements depend on the programme and stage. Contact us directly for the options open on the applicant’s route."
     },
     {
       "q": "How long is the full undergraduate route?",

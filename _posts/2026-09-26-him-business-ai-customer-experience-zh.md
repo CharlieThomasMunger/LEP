@@ -54,7 +54,7 @@ HIM 在 QS 2026 Hospitality & Leisure Management 学科排名中列世界第 8�
 
 ## 学位由谁颁发？ES 要看当前批准状态
 
-本科 BBA 学位由美国 **Northwood University（诺斯伍德大学）** 颁发。瑞士 ES 高等专业文凭路线计划于 2026 年 10 月完成审批，是否适用由 LEP 按入学届别向校方确认。
+本科 BBA 学位由美国 **Northwood University（诺斯伍德大学）** 颁发。瑞士 ES 高等专业文凭路线计划于 2026 年 10 月完成审批，对应入学届别的最新情况，直接找我们咨询。
 
 
 ## AI 与客户体验硕士：线上、澳门、蒙特勒分阶段学习
@@ -94,7 +94,7 @@ HIM 这条 AI 课程引起我的兴趣，就在这个交叉点：AI 用来做客
 <figcaption>HIM 2027 本科费用。</figcaption>
 </figure>
 
-AI 硕士预算参考为 **CHF 38,000**。课程采用线上、澳门和瑞士分阶段学习。费用为申请预算参考，可能略有变化，以最终学校申请确认的金额为准。
+AI 硕士预算参考为 **CHF 38,000**。课程采用线上、澳门和瑞士分阶段学习。费用为申请预算参考，可能略有变化，最新项目价格直接找我们咨询。
 
 <div class="visit-gallery"><figure class="article-photo"><a href="/assets/fieldwork/him-lounge.jpg" target="_blank" rel="noopener"><img src="/assets/fieldwork/him-lounge.jpg" alt="HIM校园休息区。LEP实地拍摄。" loading="lazy" style="width:100%;height:auto;max-height:680px;object-fit:contain" width="464" height="802" decoding="async"></a><figcaption>HIM校园休息区。LEP实地拍摄。</figcaption></figure><figure class="article-photo"><a href="/assets/fieldwork/him-james-alumni-wall.jpg" target="_blank" rel="noopener"><img src="/assets/fieldwork/him-james-alumni-wall.jpg" alt="修印先生在HIM参观历届学生合影墙。LEP实地拍摄。" loading="lazy" style="width:100%;height:auto;max-height:680px;object-fit:contain" width="458" height="784" decoding="async"></a><figcaption>修印先生在HIM参观历届学生合影墙。LEP实地拍摄。</figcaption></figure><figure class="article-photo"><a href="/assets/fieldwork/him-alumni-corridor.jpg" target="_blank" rel="noopener"><img src="/assets/fieldwork/him-alumni-corridor.jpg" alt="HIM历届学生合影与交流空间。LEP实地拍摄。" loading="lazy" style="width:100%;height:auto;max-height:680px;object-fit:contain" width="464" height="802" decoding="async"></a><figcaption>HIM历届学生合影与交流空间。LEP实地拍摄。</figcaption></figure></div>
 

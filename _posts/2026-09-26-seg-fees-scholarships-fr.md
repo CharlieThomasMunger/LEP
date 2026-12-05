@@ -30,7 +30,7 @@ Par James Liu | Lux Education Partners | 26 septembre 2026
 | Culinary Arts Academy Switzerland | 3 ans, 2 stages | 176 200 | 1 100 heures en cuisine et gestion de la restauration |
 | Swiss Hotel Management School | Environ 3 ans, 2 stages | 186 500 | Hôtellerie, événementiel et design ; deux campus dans des palaces |
 
-Ces montants comprennent enseignement, hébergement, repas et services pour les périodes prévues sur campus, avant bourses. Il faut ajouter une caution de CHF 2 000 et les dépenses hors périodes couvertes. Les frais peuvent varier légèrement ; le montant confirmé par l’école lors de la candidature fait foi.
+Ces montants comprennent enseignement, hébergement, repas et services pour les périodes prévues sur campus, avant bourses. Il faut ajouter une caution de CHF 2 000 et les dépenses hors périodes couvertes. Les frais peuvent varier légèrement ; contactez-nous directement pour obtenir les tarifs à jour du programme.
 
 ## Budgets master
 

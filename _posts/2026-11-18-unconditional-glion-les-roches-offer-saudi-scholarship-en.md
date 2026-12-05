@@ -28,12 +28,6 @@ faq:
 sources:
   - name: "Saudi Ministry of Education — Excellence Track and required admission letter"
     url: https://moe.gov.sa/ar/education/study-abroad/scholarship
-  - name: "Glion — application process"
-    url: https://www.glion.edu/apply-to-glion/application-process/
-  - name: "Glion — entry and English requirements"
-    url: https://www.glion.edu/apply-to-glion/application-process/admission-requirements/
-  - name: "Les Roches — admissions requirements"
-    url: https://lesroches.edu/apply/admission-requirements/
 ---
 
 **An unconditional offer is often the document that makes the difference between having a plan to study abroad and being ready to submit a Saudi scholarship application.**
@@ -50,7 +44,7 @@ That makes the distinction between types of offers important:
 
 | Document or situation | Your next useful action |
 |---|---|
-| Initial admissions enquiry | Ask the school to assess your intended degree and entry qualifications. |
+| Initial admissions enquiry | Send LEP your intended degree and entry qualifications for assessment. |
 | Application submitted but documents outstanding | Obtain the exact missing-document list and an orderly submission sequence. |
 | Conditional offer | Identify each remaining condition, its evidence and the expected review timing. |
 | Formal unconditional offer | Review the degree, campus and intake details against the scholarship requirements. |

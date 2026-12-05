@@ -17,7 +17,7 @@
   "faq": [
     {
       "q": "Quels sont les campus suisses et peut-on choisir ?",
-      "a": "Glion et Bulle sont deux sites distincts. L’affectation dépend du programme et de l’étape. LEP vérifie les options accessibles sur le parcours envisagé."
+      "a": "Glion et Bulle sont deux sites distincts. L’affectation dépend du programme et de l’étape. Contactez-nous directement pour connaître les options ouvertes sur le parcours envisagé."
     },
     {
       "q": "Combien dure la route bachelor complète ?",

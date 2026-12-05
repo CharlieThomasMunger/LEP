@@ -106,7 +106,7 @@ Ces montants sont indiqués avant bourse. L’hébergement et les repas couvrent
 
 Le coût affiché du bachelor SHMS est relativement élevé parmi les quatre écoles du SEG. Pour un étudiant déterminé à travailler dans la gestion hôtelière, l’événementiel ou le design hôtelier, son environnement, ses spécialisations et sa pratique méritent une comparaison. Je rapproche le projet du jeune du budget familial, puis nous discutons avec l’école des bourses applicables.
 
-Les frais de master dépendent de la formation et de la rentrée choisies. Ils peuvent varier ; le montant définitif est confirmé par l’école lors de la candidature.
+Les frais de master dépendent de la formation et de la rentrée choisies. Ils peuvent varier ; contactez-nous directement pour obtenir les tarifs à jour du programme.
 
 ## Comment LEP aide-t-il à utiliser les ressources de l’école ?
 

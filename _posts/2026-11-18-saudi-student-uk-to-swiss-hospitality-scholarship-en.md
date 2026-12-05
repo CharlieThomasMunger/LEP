@@ -22,16 +22,10 @@ faq:
   - q: "Can my UK university credits shorten the Swiss bachelor?"
     a: "A credit-transfer assessment looks at the courses, results and experience already completed. LEP helps organise the documents for that review."
   - q: "Can I use an IELTS UKVI result for the Swiss campus?"
-    a: "Send the full score report, date and study history. LEP checks the intended Swiss programme's English-evidence requirements with admissions."
+    a: "Send the full score report, date and study history. LEP matches it against the intended Swiss programme's English-evidence requirements."
   - q: "How do I start from the UK?"
     a: "Send LEP your UK course, transcripts, expected completion date, English scores and preferred Swiss intake."
 sources:
-  - name: "Glion — admission requirements"
-    url: https://www.glion.edu/apply-to-glion/application-process/admission-requirements/
-  - name: "Glion — direct entry and transfers"
-    url: https://www.glion.edu/apply-to-glion/application-process/transfer-and-direct-entries/
-  - name: "Les Roches — admissions"
-    url: https://lesroches.edu/apply/admission-requirements/
   - name: "Saudi Ministry of Education — Excellence Track rules"
     url: https://moe.gov.sa/ar/education/study-abroad/scholarship
 ---
@@ -50,7 +44,7 @@ Three Saudi students may all say *“I study in the UK”* and need three differ
 | Taking a foundation course | How does the institution evaluate this foundation programme alongside my original school qualification? |
 | Already enrolled at university | Should I apply for a fresh bachelor's entry or request a review of possible direct entry or credit transfer? |
 
-Glion describes [direct-entry and transfer assessment](https://www.glion.edu/apply-to-glion/application-process/transfer-and-direct-entries/) for relevant previous study or experience. Les Roches can consider the applicant's educational record and proposed programme through its admission process. An individual review makes the distinction clearer than a generic transfer checklist.
+Glion describes direct-entry and transfer assessment for relevant previous study or experience. Les Roches can consider the applicant's educational record and proposed programme through its admission process. An individual review makes the distinction clearer than a generic transfer checklist.
 
 LEP helps assemble transcripts, course descriptions, credit information, current enrolment evidence and expected completion dates so the school can respond to your actual background.
 

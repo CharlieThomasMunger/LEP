@@ -30,7 +30,7 @@ By James Liu | Lux Education Partners | 26 September 2026
 | Culinary Arts Academy Switzerland | 3 years, 2 internships | 176,200 | 1,100 kitchen hours and food-business learning |
 | Swiss Hotel Management School | Around 3 years, 2 internships | 186,500 | Hospitality, events and design; two palace campuses |
 
-These figures include tuition, accommodation, meals and services for the scheduled on-campus periods, before scholarships. Allow for a CHF 2,000 deposit and living expenses outside covered periods. Fees may vary slightly; the school’s final confirmation for your application takes precedence.
+These figures include tuition, accommodation, meals and services for the scheduled on-campus periods, before scholarships. Allow for a CHF 2,000 deposit and living expenses outside covered periods. Fees may vary slightly; contact us directly for the latest programme fees.
 
 ## Master’s budgets
 

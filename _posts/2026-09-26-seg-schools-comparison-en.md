@@ -82,7 +82,7 @@ Those 1,100 hours are, in my view, an apprenticeship in mastery: developing reli
 | HIM | 131,800 |
 | CAA | 176,200 |
 
-These figures include scheduled on-campus accommodation, meals and associated services, before scholarships. Deposits and living expenses outside covered periods are additional. Fees may vary slightly; the amount confirmed by the school for your application takes precedence.
+These figures include scheduled on-campus accommodation, meals and associated services, before scholarships. Deposits and living expenses outside covered periods are additional. Fees may vary slightly; contact us directly for the latest programme fees.
 
 [Fees and scholarships](/en/insights/seg-fees-scholarships/) · [IMI compared with the four schools](/en/insights/imi-vs-seg-schools/)
 

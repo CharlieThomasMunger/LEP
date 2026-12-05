@@ -9,7 +9,7 @@ custom_lep_support: true
 has_topic_navigation: true
 title: "Glion or Les Roches in September 2027: when should Saudi scholarship applicants start?"
 description: "A practical September 2027 application timeline for Saudi students targeting Glion or Les Roches, from school assessment to an unconditional offer and Qubool scholarship filing."
-answer: "For Saudi students targeting a September 2027 start at Glion or Les Roches, November–December 2026 is a sensible time to begin school assessment and document planning. LEP can coordinate admissions, language and academic evidence, any conditional-offer follow-up and the formal letter needed for a Saudi Excellence Track application. The 2027 scholarship window and individual school deadlines should be checked against current official notices."
+answer: "For Saudi students targeting a September 2027 start at Glion or Les Roches, November–December 2026 is a sensible time to begin school assessment and document planning. LEP can coordinate admissions, language and academic evidence, any conditional-offer follow-up and the formal letter needed for a Saudi Excellence Track application. For the latest 2027 scholarship window and school deadlines, contact LEP directly."
 date: 2026-11-18T10:25:00+01:00
 reviewed: '2026-11-18'
 image: /assets/fieldwork/les-roches-james-career-team-lead-20261020.jpg
@@ -20,18 +20,12 @@ faq:
   - q: "When should I start a September 2027 Glion application?"
     a: "Start document assessment now, especially if you need Saudi scholarship funding and an unconditional offer. LEP can build a schedule around your records."
   - q: "Does Les Roches have the same application deadlines as Glion?"
-    a: "Course and campus arrangements are checked separately. LEP helps obtain a schedule relevant to your chosen programme."
+    a: "Course and campus arrangements differ. Contact LEP directly for the current schedule for your chosen programme."
   - q: "Where are new Saudi scholarship applications submitted?"
     a: "The Saudi Ministry of Education directs new scholarship applications to Qubool (منصة قبول); Safeer remains available for previous cases."
   - q: "I already have an offer. What can LEP do next?"
-    a: "LEP can help review outstanding conditions and check the offer's programme, campus and start-date details with the school."
+    a: "LEP can help review outstanding conditions and the offer's programme, campus and start-date details."
 sources:
-  - name: "Glion — published programme start dates"
-    url: https://www.glion.edu/apply-to-glion/application-process/program-start-dates/
-  - name: "Glion — admissions application process"
-    url: https://www.glion.edu/apply-to-glion/application-process/
-  - name: "Les Roches — Global Hospitality Management bachelor"
-    url: https://lesroches.edu/programs/bachelor-of-science-in-global-hospitality-management/
   - name: "Saudi Ministry of Education — scholarship application service and Qubool"
     url: https://moe.gov.sa/ar/services/unified-services-guide/ksp
   - name: "Saudi Ministry of Education — Excellence Track conditions"

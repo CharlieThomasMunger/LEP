@@ -67,7 +67,5 @@
 <section class="lep-intent-contact"><h2>让LEP把比较落实到孩子的方案</h2><p>瑞士学校支付 LEP 的申请协助与家庭访校预约服务，家长无需向 LEP 支付申请服务费。卢森堡低龄留学的学校申请、寄宿家庭匹配与本地跟进，按委托范围明确服务和费用。</p>
 <p>请告诉我们孩子年龄、课程、语言、是否喜欢集体生活、希望入学时间及全年预算。也请说出您最担心的两件事，我们据此比较两种生活。</p>
 <p>微信：<strong>xiuyinxiansheng</strong>；邮箱：<a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a>。</p>
-</section><section class="source-note"><h2>资料依据</h2><p>卢森堡金额采用已核验的2026/27私校高年级收费范围与寄宿食宿参考；LIA Wikon及现场判断来自修印先生访校交流。</p>
-<p><a href="https://chantemerle.ch/en/fees/">Chantemerle：2026/27收费</a>；<a href="https://cdn.prod.website-files.com/6964c7b4ab6723b37f5f5366/6a2661fcec1827f781eaa6f1_annual_fees_2026-2027_boarding.pdf">ENSR：2026/27学费与寄宿费</a>；<a href="https://ibexperience.lemania.ch/admissions/">Lémania IB Experience：入学与收费</a>；<a href="https://saintcharles.static.amais.com/Fees_20262027__7_Days_Boarding_15_-787.pdf?version=639107519398470000">Saint-Charles：2026/27七天寄宿收费</a></p>
 </section><nav class="related" aria-label="继续比较与联系LEP"><h2>继续比较</h2><ul><li><a href="/zh/insights/luxembourg-free-public-school-parents-in-china/">卢森堡公立学校免费，父母留在中国的孩子也能这样读吗？LEP能安排什么</a></li><li><a href="/zh/insights/uk-private-school-transfer-switzerland/">英国私校转瑞士要降级吗？把中学、大学总费用和未来发展一起算</a></li><li><a href="/zh/insights/swiss-maturite-ib-eth-epfl/">想申请ETH或EPFL，在瑞士读IB还是Maturité？课程、选科与语言怎么选</a></li><li><a href="/zh/insights/luxembourg-school-support-lep/">卢森堡中学申请与寄宿家庭：怎样委托 LEP？</a></li></ul>
 </nav>
