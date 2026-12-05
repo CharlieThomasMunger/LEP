@@ -57,8 +57,8 @@
 <p>Eerde高中阶段已列首次现金为68,000欧元，包含3,650注册费和2,750押金。圣查尔斯DP新生加表列申请、注册与未满18岁保险为98,300瑞郎，再加押金和个人账户预存后，首次现金为110,300瑞郎。</p>
 <p>这些例子说明，第一年缴费需要比重复支出准备更多现金。之后的年级变化、学费调整与支持需要，再纳入后续学年。家长预算是整段教育的资金安排，不能只看第一年够不够。</p>
 <h2>LEP如何把预算变成具体学校方案？</h2>
-<p>我们先看年龄、原课程、语言、父母是否同行和大学方向，筛出有申请意义的学校，再取得课程、寄宿与额外项目明细。对于卢森堡，将本地家庭和收费服务放在一起；对于合作寄宿学校，将学校申请与其他专项需要分别说明。</p>
-<p>LEP 是合作学校在欧洲的申请支持方。申请支持服务由学校支付，家长无需向 LEP 支付申请服务费。 卢森堡低龄留学属于单独收费的服务，涵盖学校申请、寄宿家庭匹配和本地持续支持，具体工作与费用按家庭需求说明。</p>
+<p>我们先看年龄、原课程、语言、父母是否同行和大学方向，筛出有申请意义的学校，再取得课程、寄宿与额外项目明细。对于卢森堡，学校申请不向家庭收费；来读初中或高中的非欧盟学生，寄宿家庭匹配与本地支持合并为一项费用，与寄宿家庭食宿分开看。合作寄宿学校的申请支持由学校支付。</p>
+<p>LEP 是合作学校在欧洲的申请支持方。申请支持服务由学校支付，家长无需向 LEP 支付申请服务费。 LEP 唯一向家庭收取的费用，是来卢森堡读初中或高中的非欧盟学生的寄宿家庭匹配与卢森堡本地支持，两项合并为一套服务。学校申请不包含在这套收费中。</p>
 <p>发来孩子年级、英语、计划入学时间和包含住宿的全年预算。可以先查看<a href="https://luxedupartners.lu/zh/insights/luxembourg-international-school-fees/">卢森堡费用</a>、<a href="https://luxedupartners.lu/zh/insights/eerde-boarding-school-fees/">Eerde费用</a>与<a href="https://luxedupartners.lu/zh/insights/chantemerle-switzerland-a-level-boarding-school/">Chantemerle</a>。LEP将比较接到孩子的申请上，家庭可以据此作决定。</p>
 
 <section class="lep-intent-contact"><h2>把孩子的实际情况交给LEP讨论</h2><p>请说明年龄或已有学历、现读课程、语言、入学时间和完整预算。微信：<strong>xiuyinxiansheng</strong>；邮箱：<a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a>。</p><p><a href="/zh/insights/why-lep/">了解LEP的学校申请与本地服务 →</a></p></section>

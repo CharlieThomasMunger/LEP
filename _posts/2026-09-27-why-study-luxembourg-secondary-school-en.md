@@ -71,7 +71,7 @@ translated: true
 
 <p>Contacting a school completes only part of that work. Accommodation must connect with the applicable visa and residence procedures. This is a central part of LEP’s local service.</p>
 
-<p>For initial budgeting, use <strong>approximately €25,000 a year for a host family, plus the selected school’s tuition</strong>. LEP service fees and any additional first-year school charges are itemised separately. Comparing tuition alone gives an incomplete picture.</p>
+<p>For initial budgeting, use <strong>approximately €25,000 a year for a host family, plus the selected school’s tuition</strong>. For non-EU students coming to Luxembourg for middle or high school, host-family matching and local support are charged together as LEP’s only family fee; school applications are not included. Additional first-year school charges are itemised separately. Comparing tuition alone gives an incomplete picture.</p>
 
 <p>Where parents already live and work in Luxembourg, school options and the family budget need a separate discussion.</p>
 

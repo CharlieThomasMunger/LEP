@@ -32,7 +32,7 @@
     },
     {
       "q": "Les services LEP sont-ils gratuits dans les deux cas ?",
-      "a": "Les écoles suisses rémunèrent l’accompagnement des candidatures et la réservation des visites familiales ; les familles ne paient pas de frais de service à LEP pour ces démarches. La scolarisation des enfants au Luxembourg et le suivi local restent payants."
+      "a": "Les écoles suisses rémunèrent l’accompagnement des candidatures et la réservation des visites familiales ; les familles ne paient pas de frais de service à LEP pour ces démarches. Pour les élèves hors UE venant au Luxembourg en collège ou en lycée, la recherche d’une famille d’accueil et le suivi local forment les seuls honoraires LEP ; la candidature scolaire n’en fait pas partie."
     }
   ],
   "education_key": "schools"
@@ -60,7 +60,7 @@
 <p>Après le premier échange, nous précisons les parcours, les discussions scolaires, le budget et l’accueil. L’objectif est une courte sélection de solutions que la famille peut réellement poursuivre.</p>
 
 <section class="lep-intent-contact"><h2>Construire le projet avec LEP</h2>
-<p>Les écoles suisses rémunèrent l’accompagnement des candidatures et la réservation des visites familiales ; les familles ne paient pas de frais de service à LEP pour ces démarches. La scolarisation des enfants au Luxembourg, l’accueil familial et le suivi local sont chiffrés selon le mandat.</p>
+<p>Les écoles suisses rémunèrent l’accompagnement des candidatures et la réservation des visites familiales ; les familles ne paient pas de frais de service à LEP pour ces démarches. Les seuls honoraires que LEP facture aux familles forment un forfait unique pour les élèves hors UE qui viennent au Luxembourg en collège ou en lycée : la recherche d’une famille d’accueil et le suivi local sont facturés ensemble. La candidature scolaire n’en fait pas partie.</p>
 <p>Précisez l’âge, le cursus et les résultats, les langues, la rentrée souhaitée, le budget et les deux questions prioritaires de votre famille.</p>
 <p><a href="https://wa.me/352661221289">Contacter LEP sur WhatsApp</a> · <a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a></p>
 
