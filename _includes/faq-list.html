@@ -1,0 +1,9 @@
+{%- if page.faq -%}
+<h2{% if include.id %} id="{{ include.id }}"{% endif %}>{{ include.heading | default: site.data.ui[page.lang].faq_label }}</h2>
+<dl class="faq">
+{%- for f in page.faq %}
+<dt>{%- if f.q contains "](" -%}{{ f.q | markdownify | replace: "<p>", "" | replace: "</p>", "" | strip }}{%- else -%}{{ f.q }}{%- endif -%}</dt>
+<dd>{% include faq-answer-html.html f=f lang=page.lang %}</dd>
+{%- endfor %}
+</dl>
+{%- endif -%}

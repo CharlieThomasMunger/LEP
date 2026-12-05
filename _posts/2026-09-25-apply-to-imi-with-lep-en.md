@@ -9,7 +9,16 @@ has_topic_navigation: true
 title: "Applying to IMI Switzerland? LEP can handle programme selection, scholarships and the application with you"
 date: "2026-09-25"
 reviewed: "2026-09-26"
-description: "LEP is IMI’s Europe-based application support partner. IMI pays for this support, including programme choice, application coordination and campus-visit bookings; families pay no LEP application-service fee."
+description: "Applying to IMI Switzerland? LEP helps you choose a hospitality programme, explore scholarship options, coordinate your application and book a campus visit."
+seo_title: "IMI Switzerland: hospitality application support with LEP"
+title_exact: true
+faq:
+  - q: "Can LEP help with admission to IMI Switzerland?"
+    a: "Yes. LEP is IMI’s Europe-based application support partner. We help with programme choice, scholarship questions, the application and campus-visit bookings."
+  - q: "How is application support for IMI paid for?"
+    fee: partner
+  - q: "How do I contact LEP about IMI?"
+    a: "Email [contact@luxedupartners.lu](mailto:contact@luxedupartners.lu) with your qualifications, the programme you are considering and your intended start."
 image: "/assets/imi/imi-admissions-visit.webp"
 translated: true
 last_modified_at: "2026-10-28T06:09:08+00:00"
@@ -17,13 +26,13 @@ last_modified_at: "2026-10-28T06:09:08+00:00"
 
 **By James Liu | Lux Education Partners | Reviewed 26 September 2026**
 
-**Contact LEP directly to apply to IMI. As a formal IMI partner, we help select the programme, pursue scholarships, coordinate application documents and progress admission. IMI pays for LEP’s application support, so students and parents pay no LEP application-service fee.** Tuition, school registration and third-party charges remain separate.
+**Contact LEP directly to apply to IMI. We help select the programme, pursue scholarships, coordinate application documents and progress admission.** {% include application-fees.html scope="partner" %}
 
 You do not need a completed application pack before contacting us. Start with your current qualification, English level, budget, preferred intake and what you hope to do afterwards.
 
 <figure class="article-photo">
-<a href="/assets/imi/imi-admissions-visit.webp" target="_blank" rel="noopener"><img src="/assets/imi/imi-admissions-visit.webp" alt="James Liu visiting IMI. LEP works directly with the school as an official partner." width="2400" height="1331" loading="eager"></a>
-<figcaption>James Liu visiting IMI. LEP works directly with the school as an official partner.</figcaption>
+<a href="/assets/imi/imi-admissions-visit.webp" target="_blank" rel="noopener"><img src="/assets/imi/imi-admissions-visit.webp" alt="James Liu visiting IMI." width="2400" height="1331" loading="eager"></a>
+<figcaption>James Liu visiting IMI.</figcaption>
 </figure>
 
 ## Which intake could fit your plans?

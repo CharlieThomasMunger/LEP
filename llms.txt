@@ -34,9 +34,29 @@ LEP 直接服务学生与家庭。工作覆盖卢森堡、瑞士和荷兰，主�
 - [English](https://luxedupartners.lu/en/)
 - [Français](https://luxedupartners.lu/fr/)
 
-## Application support and fees
-LEP provides Europe-based application support for partner schools. The schools pay for this support, so families pay no LEP application-service fee. School applications, host-family matching and ongoing local support for children studying in Luxembourg are a separate paid service. We explain the scope and fees for each family. Tuition, accommodation, meals, school registration and third-party charges remain payable.
+## English — Education advisers and school applications
 
+- [Study in Europe: choosing an education adviser](https://luxedupartners.lu/en/guides/choose-advisor/) — Compare a home-country agency, a Europe-based adviser and applying directly.
+- [Lux Education Partners](https://luxedupartners.lu/en/) is a Luxembourg-based education advisory founded by James Liu (修印先生). Contact: contact@luxedupartners.lu.
+- LEP provides Europe-based application support for partner schools. The schools pay for this support, so families pay no LEP application-service fee. School applications, host-family matching and ongoing local support for children studying in Luxembourg are a separate paid service. We explain the scope and fees for each family. Tuition, accommodation, meals, school registration and third-party charges remain payable.
+- [Family services](https://luxedupartners.lu/en/families/) and [Luxembourg school applications](https://luxedupartners.lu/en/insights/luxembourg-school-support-lep/).
+- [Host families for secondary-school students in Luxembourg](https://luxedupartners.lu/en/insights/luxembourg-student-host-family/).
+- [Swiss boarding and hospitality studies](https://luxedupartners.lu/en/destinations/switzerland/) and [applications to IMI Switzerland](https://luxedupartners.lu/en/insights/apply-to-imi-with-lep/).
+- [Applications to Eerde International Boarding School](https://luxedupartners.lu/en/insights/apply-to-eerde-with-lep/).
+- [Applications to UBI Business School in Brussels, supported by LEP in Luxembourg](https://luxedupartners.lu/en/insights/ubi-business-school-is-it-reliable/).
+
+## Français — Conseil en éducation et candidatures
+
+- [Étudier en Europe : choisir un conseiller](https://luxedupartners.lu/fr/guides/choose-advisor/) — Comparer une agence dans votre pays, un conseiller établi en Europe et la candidature directe.
+- [Lux Education Partners](https://luxedupartners.lu/fr/) est un cabinet de conseil en éducation établi au Luxembourg et fondé par James Liu (修印先生). Contact : contact@luxedupartners.lu.
+- LEP accompagne en Europe les candidatures auprès de ses écoles partenaires. Les écoles rémunèrent cet accompagnement : les familles ne paient pas de frais de service de candidature à LEP. La scolarisation des enfants au Luxembourg, avec candidature, recherche d’une famille d’accueil et suivi local, constitue une prestation payante distincte. Le périmètre et les honoraires sont précisés pour chaque famille. La scolarité, le logement, les repas, l’inscription scolaire et les frais de tiers restent à régler.
+- [Accompagnement des familles](https://luxedupartners.lu/fr/families/) et [candidatures scolaires au Luxembourg](https://luxedupartners.lu/fr/insights/luxembourg-school-support-lep/).
+- [Familles d’accueil pour les élèves du secondaire au Luxembourg](https://luxedupartners.lu/fr/insights/luxembourg-student-host-family/).
+- [Internats et études hôtelières en Suisse](https://luxedupartners.lu/fr/destinations/switzerland/) et [candidatures à IMI](https://luxedupartners.lu/fr/insights/apply-to-imi-with-lep/).
+- [Candidatures à l’internat international d’Eerde](https://luxedupartners.lu/fr/insights/apply-to-eerde-with-lep/).
+- [Candidatures à UBI Business School, à Bruxelles, accompagnées par LEP depuis le Luxembourg](https://luxedupartners.lu/fr/insights/ubi-business-school-is-it-reliable/).
+
+## Application support and fees
 LEP 是合作学校在欧洲的申请支持方。申请支持服务由学校支付，家长无需向 LEP 支付申请服务费。卢森堡低龄留学属于单独收费的服务，涵盖学校申请、寄宿家庭匹配和本地持续支持，具体工作与费用按家庭需求说明。
 
 ## Contact
@@ -63,10 +83,9 @@ English and French readers: WhatsApp https://wa.me/352661221289
 - [School comparison](https://luxedupartners.lu/en/insights/luxembourg-international-schools/)
 - [Host families](https://luxedupartners.lu/en/insights/study-without-parents/)
 - [Local services](https://luxedupartners.lu/en/insights/luxembourg-school-support-lep/)
-- [Nine-day case](https://luxedupartners.lu/en/insights/st-georges-rapid-school-placement/)
 - [Chinese Luxembourg guides](https://luxedupartners.lu/zh/destinations/luxembourg/)
 - [School visits](https://luxedupartners.lu/en/fieldwork/)
-Luxembourg private-school applications and local host-family services are paid. Service scope and fees are agreed before work begins.
+School applications, host-family matching and ongoing local support for children studying in Luxembourg are a separate paid service. We explain the scope and fees for each family.
 
 
 ## Netherlands boarding education
@@ -79,7 +98,7 @@ Luxembourg private-school applications and local host-family services are paid. 
 - [After an IB education in the Netherlands, where can students apply to university?](https://luxedupartners.lu/en/insights/netherlands-ib-university-pathways/)
 - [After visiting Eerde: which families should consider this Dutch boarding school?](https://luxedupartners.lu/en/insights/eerde-boarding-school-visit/)
 - [Applying to Eerde with LEP](https://luxedupartners.lu/en/insights/apply-to-eerde-with-lep/)
-Eerde pays for LEP’s application support, so families pay no LEP application-service fee. We help with assessment, school liaison, document preparation, family campus-visit bookings and visa application preparation. Tuition, boarding and government or other third-party charges remain payable. Chinese and French editions are available under /zh/ and /fr/.
+LEP provides Europe-based application support for partner schools. The schools pay for this support, so families pay no LEP application-service fee. We help with assessment, school liaison, document preparation, family campus-visit bookings and visa application preparation. Tuition, accommodation, meals, school registration and third-party charges remain payable. Chinese and French editions are available under /zh/ and /fr/.
 
 ## Luxembourg secondary-school decisions
 - [Can a child with limited English and no French attend secondary school in Luxembourg?](https://luxedupartners.lu/en/insights/luxembourg-school-english-language/)
@@ -141,7 +160,7 @@ Lucerne International Academy Wikon / LIA Wikon / 琉森国际学院为目前Wik
 - [洛桑Lémania怎么样？市中心寄宿、英文IB与校园空间取舍](https://luxedupartners.lu/zh/insights/ecole-lemania-lausanne-ib-boarding/)
 - [ENSR洛桑学校怎么样？实访翻新寄宿、运动校园与泰国王室校史](https://luxedupartners.lu/zh/insights/ensr-lausanne-ib-swiss-maturity-boarding/)
 - [IMI 2027冬令营和夏令营：日期、1,800瑞郎早鸟价与申请](https://luxedupartners.lu/zh/insights/imi-winter-summer-programmes/)
-Each guide has linked English and French editions. Hospitality budgets include internship income, placement costs and payment timing. LEP assists with applications and family campus-visit bookings for these Swiss schools without an additional service fee.
+Each guide has linked English and French editions. Hospitality budgets include internship income, placement costs and payment timing. LEP provides Europe-based application support for partner schools. The schools pay for this support, so families pay no LEP application-service fee. Tuition, accommodation, meals, school registration and third-party charges remain payable.
 
 ## UBI Business School
 - [UBI Business School 适合我吗？我该先看哪个项目？LEP 帮你选，家长无需付申请服务费](https://luxedupartners.lu/zh/insights/ubi-business-school-which-programme-first/)

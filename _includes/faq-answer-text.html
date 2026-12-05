@@ -1,0 +1,22 @@
+{%- comment -%}
+  Plain-text FAQ answer. Markdown links become their visible labels.
+  Optional f.fee appends the matching application-support sentences.
+  Optional f.after is appended after the fee text.
+{%- endcomment -%}
+{%- assign fees = site.data.application_support[include.lang] -%}
+{%- assign answer = include.f.a | default: "" | strip -%}
+{%- if answer contains "](" -%}{%- assign answer = answer | markdownify | strip_html | strip -%}{%- endif -%}
+{%- assign after = include.f.after | default: "" | strip -%}
+{%- if after contains "](" -%}{%- assign after = after | markdownify | strip_html | strip -%}{%- endif -%}
+{%- assign fee_text = "" -%}
+{%- case include.f.fee -%}
+{%- when "all" -%}{%- capture fee_text -%}{{ fees.partner }} {{ fees.luxembourg }} {{ fees.school_costs }}{%- endcapture -%}
+{%- when "partner" -%}{%- capture fee_text -%}{{ fees.partner }} {{ fees.school_costs }}{%- endcapture -%}
+{%- when "local" -%}{%- capture fee_text -%}{{ fees.luxembourg }} {{ fees.school_costs }}{%- endcapture -%}
+{%- endcase -%}
+{%- assign fee_text = fee_text | strip -%}
+{%- assign pieces = "" -%}
+{%- if answer != "" -%}{%- assign pieces = answer -%}{%- endif -%}
+{%- if fee_text != "" -%}{%- if pieces != "" -%}{%- assign pieces = pieces | append: " " -%}{%- endif -%}{%- assign pieces = pieces | append: fee_text -%}{%- endif -%}
+{%- if after != "" -%}{%- if pieces != "" -%}{%- assign pieces = pieces | append: " " -%}{%- endif -%}{%- assign pieces = pieces | append: after -%}{%- endif -%}
+{{ pieces }}

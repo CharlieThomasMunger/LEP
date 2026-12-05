@@ -29,3 +29,10 @@ description: "您访问的页面不存在或已更换地址。请从中文首页
 </ul>
 <p>其他语言：<a href="/en/">English</a> · <a href="/fr/">Français</a></p>
 <p>联系：微信 xiuyinxiansheng · <a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a></p>
+<script>
+(function () {
+  var path = location.pathname || "";
+  if (path.indexOf("/fr/") === 0) document.title = {{ site.data.ui.fr.not_found_title | jsonify }};
+  else if (path.indexOf("/en/") === 0) document.title = {{ site.data.ui.en.not_found_title | jsonify }};
+})();
+</script>

@@ -501,7 +501,7 @@
       },
       {
         "title": "Who pays for LEP’s application support?",
-        "text": "Partner schools fund the application support. School and host-family services for children in Luxembourg have a separate fee arrangement."
+        "text": "Schools pay for LEP’s application support, so families pay no LEP application-service fee. School applications, host-family matching and ongoing local support for children studying in Luxembourg are a separate paid service. We explain the scope and fees for each family."
       },
       {
         "title": "Can school and regular riding fit together?",
@@ -545,12 +545,6 @@
     "audience": "We support families already living in Luxembourg, families planning to relocate, and international students coming to Europe independently.",
     "proof_heading": "See LEP’s work in Luxembourg",
     "proof_links": [
-      {
-        "label": "A real family case",
-        "title": "Nine days from engagement to a school start",
-        "text": "Follow the school discussions, trial days and local arrangements, with the parent’s letter.",
-        "path": "/insights/st-georges-rapid-school-placement/"
-      },
       {
         "label": "Luxembourg school visits",
         "title": "Inside public and private international schools",
@@ -759,7 +753,7 @@
       },
       {
         "title": "Qui rémunère l’accompagnement de candidature de LEP ?",
-        "text": "Les écoles partenaires le financent. La scolarisation des enfants au Luxembourg et leur suivi local sont une prestation payante distincte."
+        "text": "Les écoles rémunèrent l’accompagnement de candidature de LEP ; les familles ne paient pas de frais de service de candidature à LEP. La scolarisation des enfants au Luxembourg, avec candidature, recherche d’une famille d’accueil et suivi local, constitue une prestation payante distincte. Le périmètre et les honoraires sont précisés pour chaque famille."
       },
       {
         "title": "Comment concilier internat et équitation ?",
@@ -803,12 +797,6 @@
     "audience": "Nous accompagnons les familles déjà installées au Luxembourg, celles qui préparent leur arrivée et les élèves ou étudiants qui viennent étudier en Europe sans leurs parents.",
     "proof_heading": "Découvrir le travail de LEP au Luxembourg",
     "proof_links": [
-      {
-        "label": "Le parcours d’une famille",
-        "title": "Neuf jours entre notre intervention et la rentrée",
-        "text": "Échanges avec l’école, journées d’essai et coordination locale, avec le témoignage du parent.",
-        "path": "/insights/st-georges-rapid-school-placement/"
-      },
       {
         "label": "Visites au Luxembourg",
         "title": "À la rencontre des écoles publiques et privées",

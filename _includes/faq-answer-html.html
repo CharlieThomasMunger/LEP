@@ -1,0 +1,14 @@
+{%- comment -%}
+  Visible FAQ answer from the same fields as faq-answer-text.html.
+  Fee and after text stay in the same sentence, separated by one space.
+{%- endcomment -%}
+{%- if include.f.a -%}
+{%- if include.f.a contains "](" -%}{{ include.f.a | markdownify }}{%- else -%}{{ include.f.a }}{%- endif -%}
+{%- endif -%}
+{%- if include.f.fee -%}
+{%- if include.f.a -%}{{ " " }}{%- endif -%}{% include application-fees.html lang=include.lang scope=include.f.fee %}
+{%- endif -%}
+{%- if include.f.after -%}
+{%- if include.f.a or include.f.fee -%}{{ " " }}{%- endif -%}
+{%- if include.f.after contains "](" -%}{{ include.f.after | markdownify | replace: "<p>", "" | replace: "</p>", "" | strip }}{%- else -%}{{ include.f.after }}{%- endif -%}
+{%- endif -%}

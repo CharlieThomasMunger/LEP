@@ -1,0 +1,14 @@
+{%- comment -%}
+  Exact application-support copy for the current language.
+  scope: all = partner + luxembourg + school_costs
+         partner = partner + school_costs
+         local = luxembourg + school_costs
+  Values are joined with a single space. Do not edit the sentences here.
+{%- endcomment -%}
+{%- assign fee_lang = include.lang | default: page.lang -%}
+{%- assign fees = site.data.application_support[fee_lang] -%}
+{%- case include.scope -%}
+{%- when "all" -%}{{ fees.partner }} {{ fees.luxembourg }} {{ fees.school_costs }}
+{%- when "partner" -%}{{ fees.partner }} {{ fees.school_costs }}
+{%- when "local" -%}{{ fees.luxembourg }} {{ fees.school_costs }}
+{%- endcase -%}

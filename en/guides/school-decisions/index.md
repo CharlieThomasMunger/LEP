@@ -7,7 +7,17 @@
   "title": "School choice, boarding and arrival with LEP",
   "description": "Explore how James Liu’s school visits and LEP’s direct school communication support a family’s choice, application and living arrangements across Luxembourg, Switzerland and the Netherlands.",
   "standfirst": "Explore how James Liu’s school visits and LEP’s direct school communication support a family’s choice, application and living arrangements across Luxembourg, Switzerland and the Netherlands.",
-  "last_modified_at": "2026-10-12"
+  "last_modified_at": "2026-10-12",
+  "faq": [
+    {
+      "q": "How can I compare schools in Luxembourg, Switzerland and the Netherlands?",
+      "a": "Compare the curriculum, the living arrangements and the full annual budget. LEP draws on school visits and direct conversations with schools to help families compare these options."
+    },
+    {
+      "q": "When should I speak to an education adviser?",
+      "a": "A conversation can be useful while comparing countries or when a school choice also involves boarding or a host family. Our [guide to choosing an education adviser](/en/guides/choose-advisor/) explains the options."
+    }
+  ]
 }
 ---
 

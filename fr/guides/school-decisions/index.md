@@ -7,7 +7,17 @@
   "title": "Choix scolaire, hébergement et arrivée avec LEP",
   "description": "Découvrez comment les visites de James Liu et les échanges directs de LEP avec les écoles éclairent choix, candidature et vie quotidienne au Luxembourg, en Suisse et aux Pays-Bas.",
   "standfirst": "Découvrez comment les visites de James Liu et les échanges directs de LEP avec les écoles éclairent choix, candidature et vie quotidienne au Luxembourg, en Suisse et aux Pays-Bas.",
-  "last_modified_at": "2026-10-12"
+  "last_modified_at": "2026-10-12",
+  "faq": [
+    {
+      "q": "Comment comparer les écoles au Luxembourg, en Suisse et aux Pays-Bas ?",
+      "a": "Comparez le cursus, l’hébergement et le budget annuel total. Les visites de LEP et ses échanges avec les écoles aident les familles à examiner ces options."
+    },
+    {
+      "q": "Quand prendre contact avec un conseiller en éducation ?",
+      "a": "Un échange peut être utile lorsque vous comparez plusieurs pays ou que le choix de l’école implique aussi un internat ou une famille d’accueil. Notre [guide pour choisir un conseiller](/fr/guides/choose-advisor/) présente les possibilités."
+    }
+  ]
 }
 ---
 
