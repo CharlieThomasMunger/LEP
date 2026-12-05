@@ -1,0 +1,77 @@
+{%- comment -%}
+Insert the mid-article contact card after the strongest “why LEP” heading.
+A later heading of equal strength wins. Navigation closers are ignored.
+{%- endcomment -%}
+{%- capture mid_card -%}{%- include article-contact.html placement="mid" -%}{%- endcapture -%}
+{%- assign chunks = article_body_html | split: '<h2' -%}
+{%- assign best_score = 0 -%}
+{%- assign best_at = -1 -%}
+{%- for chunk in chunks -%}
+  {%- unless forloop.first -%}
+    {%- assign heading_html = chunk | split: '</h2>' | first -%}
+    {%- assign heading_text = heading_html | split: '>' | last | strip | downcase -%}
+    {%- assign score = 0 -%}
+    {%- assign closer = false -%}
+    {%- if heading_text contains 'continue the comparison' or heading_text contains 'continue your school' or heading_text contains 'poursuivre la comparaison' or heading_text contains 'poursuivre votre projet' or heading_text contains 'explore imi with lep' or heading_text contains 'approfondir imi' or heading_text contains '继续与 lep' or heading_text contains '继续了解' -%}
+      {%- assign closer = true -%}
+    {%- endif -%}
+    {%- unless closer -%}
+      {%- if heading_text contains '为什么我能做到' or heading_text contains 'why can i do this' or heading_text contains 'pourquoi puis-je' -%}
+        {%- assign score = 9 -%}
+      {%- elsif heading_text contains 'lep' -%}
+        {%- assign score = 1 -%}
+        {%- if heading_text contains '为什么' or heading_text contains 'why ' or heading_text contains 'why?' or heading_text contains 'pourquoi' -%}
+          {%- assign score = 7 -%}
+        {%- endif -%}
+        {%- if score < 6 -%}
+          {%- if heading_text contains '通过lep' or heading_text contains '通过 lep' or heading_text contains 'where lep' or heading_text contains 'what lep' or heading_text contains 'what does lep' or heading_text contains 'what does applying' or heading_text contains 'how lep' or heading_text contains 'how does lep' or heading_text contains 'through lep' or heading_text contains 'with lep' or heading_text contains 'let lep' or heading_text contains 'ce que lep' or heading_text contains 'comment lep' or heading_text contains 'avec lep' or heading_text contains 'par lep' or heading_text contains '交给lep' or heading_text contains '交给 lep' or heading_text contains '找lep' or heading_text contains '找 lep' or heading_text contains '和lep' or heading_text contains '与lep' or heading_text contains 'lep会' or heading_text contains 'lep 会' or heading_text contains 'lep帮' or heading_text contains 'lep 帮' -%}
+            {%- assign score = 6 -%}
+          {%- endif -%}
+        {%- endif -%}
+      {%- endif -%}
+    {%- endunless -%}
+    {%- if score > best_score -%}
+      {%- assign best_score = score -%}
+      {%- assign best_at = forloop.index0 -%}
+    {%- elsif score == best_score and score > 0 -%}
+      {%- assign best_at = forloop.index0 -%}
+    {%- endif -%}
+  {%- endunless -%}
+{%- endfor -%}
+{%- if best_score == 0 -%}
+  {%- for chunk in chunks -%}
+    {%- unless forloop.first -%}
+      {%- assign heading_html = chunk | split: '</h2>' | first -%}
+      {%- assign heading_text = heading_html | split: '>' | last | strip | downcase -%}
+      {%- if heading_text contains '继续了解' or heading_text contains '继续与' or heading_text contains '联系修印' or heading_text contains 'explore the related' or heading_text contains 'related guide' or heading_text contains 'en savoir plus' or heading_text contains 'pour aller plus loin' -%}
+        {%- assign prev = forloop.index0 | minus: 1 -%}
+        {%- if prev > 0 -%}{%- assign best_at = prev -%}{%- else -%}{%- assign best_at = forloop.index0 -%}{%- endif -%}
+        {%- assign best_score = 1 -%}
+        {%- break -%}
+      {%- endif -%}
+    {%- endunless -%}
+  {%- endfor -%}
+{%- endif -%}
+{%- if best_score > 0 -%}
+  {%- assign rebuilt = '' -%}
+  {%- for chunk in chunks -%}
+    {%- if forloop.first -%}
+      {%- assign rebuilt = chunk -%}
+    {%- else -%}
+      {%- capture piece -%}<h2{{ chunk }}{%- endcapture -%}
+      {%- assign piece = piece | strip -%}
+      {%- if forloop.index0 == best_at -%}
+        {%- if piece contains 'data-lep-contact="end"' -%}
+          {%- capture inserted -%}{{ mid_card }}<aside class="lep-article-contact"{%- endcapture -%}
+          {%- assign piece = piece | replace_first: '<aside class="lep-article-contact"', inserted -%}
+        {%- else -%}
+          {%- assign piece = piece | append: mid_card -%}
+        {%- endif -%}
+      {%- endif -%}
+      {%- assign rebuilt = rebuilt | append: piece -%}
+    {%- endif -%}
+  {%- endfor -%}
+  {{- rebuilt -}}
+{%- else -%}
+  {{- article_body_html -}}
+{%- endif -%}

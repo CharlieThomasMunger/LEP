@@ -1,0 +1,57 @@
+{%- comment -%}
+  One sitemap <url>. Skips redirects, non-HTML assets, and internal docs.
+  Adds xhtml:link alternates only when zh, en, and fr all exist.
+  x-default is the Chinese URL (site default). The Chinese homepage is /.
+{%- endcomment -%}
+{%- assign item = include.item -%}
+{%- assign skip = false -%}
+{%- if item.sitemap == false or item.layout == 'redirect' -%}{%- assign skip = true -%}{%- endif -%}
+{%- if item.noindex -%}{%- assign skip = true -%}{%- endif -%}
+{%- if item.url contains '/404' or item.url contains '/assets/' or item.path contains '/assets/' -%}{%- assign skip = true -%}{%- endif -%}
+{%- if item.url contains 'ARTICLE_PUBLISHING' or item.path contains 'ARTICLE_PUBLISHING' -%}{%- assign skip = true -%}{%- endif -%}
+{%- if item.path contains '.css' or item.path contains '.scss' or item.url contains '.css' or item.url contains '.scss' -%}{%- assign skip = true -%}{%- endif -%}
+{%- assign leaf = item.url | split: '/' | last -%}
+{%- if leaf contains '.' -%}
+  {%- unless leaf contains '.html' -%}{%- assign skip = true -%}{%- endunless -%}
+{%- endif -%}
+{%- unless skip -%}
+{%- assign lm = site.data.git_dates[item.path] -%}
+{%- if lm == nil -%}{%- assign lm = '' -%}{%- endif -%}
+{%- if lm == '' and item.last_modified_at -%}{%- assign lm = item.last_modified_at | date: '%Y-%m-%d' -%}{%- endif -%}
+{%- if lm == '' and item.date -%}{%- assign lm = item.date | date: '%Y-%m-%d' -%}{%- endif -%}
+{%- assign zh_href = '' -%}
+{%- assign en_href = '' -%}
+{%- assign fr_href = '' -%}
+{%- if item.translation_key -%}
+  {%- assign group = site.pages | where: 'translation_key', item.translation_key -%}
+  {%- for translated in group -%}
+    {%- unless translated.sitemap == false -%}
+      {%- assign href = translated.url -%}
+      {%- if item.translation_key == 'static-index.html' and translated.lang == 'zh' -%}
+        {%- assign href = '/' -%}
+      {%- endif -%}
+      {%- if translated.lang == 'zh' -%}{%- assign zh_href = href -%}
+      {%- elsif translated.lang == 'en' -%}{%- assign en_href = href -%}
+      {%- elsif translated.lang == 'fr' -%}{%- assign fr_href = href -%}
+      {%- endif -%}
+    {%- endunless -%}
+  {%- endfor -%}
+{%- elsif item.ref -%}
+  {%- assign group = site.posts | where: 'ref', item.ref -%}
+  {%- for translated in group -%}
+    {%- if translated.lang == 'zh' -%}{%- assign zh_href = translated.url -%}
+    {%- elsif translated.lang == 'en' -%}{%- assign en_href = translated.url -%}
+    {%- elsif translated.lang == 'fr' -%}{%- assign fr_href = translated.url -%}
+    {%- endif -%}
+  {%- endfor -%}
+{%- endif -%}
+<url><loc>{{ item.url | absolute_url | xml_escape }}</loc>{%- if lm != '' -%}<lastmod>{{ lm | xml_escape }}</lastmod>{%- endif -%}
+{%- if zh_href != '' and en_href != '' and fr_href != '' -%}
+<xhtml:link rel="alternate" hreflang="zh-CN" href="{{ zh_href | absolute_url | xml_escape }}"/>
+<xhtml:link rel="alternate" hreflang="zh" href="{{ zh_href | absolute_url | xml_escape }}"/>
+<xhtml:link rel="alternate" hreflang="en" href="{{ en_href | absolute_url | xml_escape }}"/>
+<xhtml:link rel="alternate" hreflang="fr" href="{{ fr_href | absolute_url | xml_escape }}"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="{{ zh_href | absolute_url | xml_escape }}"/>
+{%- endif -%}
+</url>
+{%- endunless -%}
