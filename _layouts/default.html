@@ -57,7 +57,7 @@
   "name":"{{ site.author.name }}","alternateName":"{{ site.author.alt_name }}",
   "jobTitle":"{{ site.author.job_title }}","url":"{{ site.author.url | absolute_url }}",
   "description":{{ identity.summary | jsonify }},
-  "sameAs":["https://space.bilibili.com/1159665750/","https://www.youtube.com/channel/UCS_sDG3qfrovEc_JdqVJx8g","{{ '/en/authors/james-liu/' | absolute_url }}","{{ '/zh/authors/james-liu/' | absolute_url }}","{{ '/fr/authors/james-liu/' | absolute_url }}"],
+  "sameAs":["https://www.linkedin.com/in/james-liu-049508454/","https://space.bilibili.com/1159665750/","https://www.youtube.com/channel/UCS_sDG3qfrovEc_JdqVJx8g","{{ '/en/authors/james-liu/' | absolute_url }}","{{ '/zh/authors/james-liu/' | absolute_url }}","{{ '/fr/authors/james-liu/' | absolute_url }}"],
   "worksFor":{"@id":"{{ '/#organization' | absolute_url }}"},
   "address":{"@type":"PostalAddress","addressCountry":"LU"}}
  ]}
@@ -189,6 +189,7 @@
     {% assign family_page = site.pages | where: "translation_key", "family-services" | where: "lang", lang | first %}
     {% if family_page %}<p><a href="{{ family_page.url | relative_url }}">{{ identity.scope }}</a></p>{% endif %}
     <p><a href="{{ identity.author_path }}">{{ identity.profile }}</a> · <a href="/{{ lang }}/school-guides/">{{ identity.names }}</a></p>
+    <p><a href="https://www.linkedin.com/in/james-liu-049508454/" rel="me noopener" target="_blank">{% case lang %}{% when 'zh' %}James Liu 的 LinkedIn{% when 'fr' %}LinkedIn de James Liu{% else %}James Liu on LinkedIn{% endcase %}</a></p>
     <p class="legal">{{ identity.org }}</p>
   </div>
 </footer>
