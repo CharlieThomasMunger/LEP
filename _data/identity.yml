@@ -30,7 +30,7 @@
         "按约定范围与学校、家庭及当地相关人员保持联系，将课程选择、大学申请和长期发展逐步衔接起来。"
       ]
     ],
-    "boundary": "录取由学校决定，签证与居留审批由相应主管机关决定。开始服务前，我们会把 LEP 负责、家庭需要亲自完成，以及涉及第三方的事项和收费说明清楚。",
+    "boundary": "录取由学校决定，签证与居留审批由相应主管机关决定。开始服务前，我们会把 LEP 负责、家庭需要亲自完成，以及涉及第三方的事项说明清楚。",
     "cta": "告诉我们学生年龄、年级、语言与成绩、期望入学时间、年度预算，以及父母是否同行。您可以直接与 LEP 沟通整个申请和当地安排。"
   },
   "en": {
@@ -64,7 +64,7 @@
         "We maintain the agreed liaison with the school, family and relevant local contacts, connecting this with curriculum choices and future study planning."
       ]
     ],
-    "boundary": "Schools decide admissions; the relevant authorities decide visa and residence applications. Before work begins, we agree the scope and fees, including what LEP handles, what the family must complete personally and where third parties are involved.",
+    "boundary": "Schools decide admissions; the relevant authorities decide visa and residence applications. Before work begins, we agree what LEP handles, what the family must complete personally and where third parties are involved.",
     "cta": "Share the student’s age, current class, languages and academic background, preferred start date, annual budget and whether a parent will accompany them."
   },
   "fr": {
@@ -98,7 +98,7 @@
         "Nous assurons les échanges convenus avec l’école, la famille et les interlocuteurs locaux, en préparant la suite du parcours."
       ]
     ],
-    "boundary": "L’admission relève de l’école ; les visas et titres de séjour relèvent des autorités compétentes. Nous convenons du périmètre et des honoraires avant de commencer, en précisant les tâches confiées à LEP, celles qui exigent l’intervention personnelle de la famille et celles qui impliquent des tiers.",
+    "boundary": "L’admission relève de l’école ; les visas et titres de séjour relèvent des autorités compétentes. Nous convenons du périmètre avant de commencer, en précisant les tâches confiées à LEP, celles qui exigent l’intervention personnelle de la famille et celles qui impliquent des tiers.",
     "cta": "Indiquez l’âge, la classe actuelle, les langues et le parcours scolaire de l’élève, la rentrée souhaitée, le budget annuel et la présence éventuelle d’un parent."
   }
 }

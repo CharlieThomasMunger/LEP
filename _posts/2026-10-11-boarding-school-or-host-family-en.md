@@ -32,7 +32,7 @@
     },
     {
       "q": "Are LEP’s services free for both routes?",
-      "a": "Swiss schools fund LEP’s application and family-visit support, so families pay no LEP application-service fee. Local school and host-family support for children in Luxembourg is a separate paid service."
+      "a": "Swiss schools fund LEP’s application and family-visit support, so families pay no LEP application-service fee. For non-EU students coming to Luxembourg for middle or high school, host-family matching and local support are charged together as LEP’s only family fee; school applications are not included."
     }
   ],
   "education_key": "schools"
@@ -60,7 +60,7 @@
 <p>After the initial discussion, we narrow the routes and progress school contact, budget and accommodation. The result should be a few options the family can meaningfully pursue.</p>
 
 <section class="lep-intent-contact"><h2>Discuss a plan with LEP</h2>
-<p>Swiss schools pay for LEP’s application assistance and family campus-visit bookings, so families pay no LEP application-service fee. School applications, host-family matching and local support for children in Luxembourg are priced according to the agreed scope.</p>
+<p>Swiss schools pay for LEP’s application assistance and family campus-visit bookings, so families pay no LEP application-service fee. LEP’s only family fee is one package for non-EU students coming to Luxembourg for middle or high school: host-family matching and local support in Luxembourg, charged together. School applications are not part of this package.</p>
 <p>Tell us the student’s age, current curriculum and results, languages, intended start date, budget and the two questions that matter most to your family.</p>
 <p><a href="https://wa.me/352661221289">Contact LEP on WhatsApp</a> · <a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a></p>
 

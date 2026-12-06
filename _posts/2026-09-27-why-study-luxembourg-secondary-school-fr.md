@@ -71,7 +71,7 @@ translated: true
 
 <p>Contacter l’établissement ne couvre qu’une partie du travail. L’hébergement doit s’articuler avec les procédures de visa et de séjour applicables. C’est un volet central de l’accompagnement local de LEP.</p>
 
-<p>Pour une première estimation, retenir <strong>environ 25 000 € par an pour la famille d’accueil, auxquels s’ajoutent les frais de scolarité</strong>. Les honoraires LEP et les éventuels frais scolaires supplémentaires de première année sont présentés séparément. Comparer uniquement la scolarité donne une vision incomplète.</p>
+<p>Pour une première estimation, retenir <strong>environ 25 000 € par an pour la famille d’accueil, auxquels s’ajoutent les frais de scolarité</strong>. Pour les élèves hors UE venant au Luxembourg en collège ou en lycée, la recherche d’une famille d’accueil et le suivi local forment les seuls honoraires LEP ; la candidature scolaire n’en fait pas partie. Les éventuels frais scolaires supplémentaires de première année sont présentés séparément. Comparer uniquement la scolarité donne une vision incomplète.</p>
 
 <p>Lorsque les parents vivent et travaillent déjà au Luxembourg, les options scolaires et le budget doivent être examinés dans ce contexte différent.</p>
 

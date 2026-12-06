@@ -5,7 +5,7 @@
     "description": "修印先生（James Liu）创办的卢森堡 LEP，为在中国的家庭协调 ISL、圣乔治、OTR 中学申请、寄宿家庭和入学后的本地沟通。了解具体服务、真实插班记录及联系方式。",
     "answer": "父母留在中国、孩子计划独自到卢森堡读中学，可以先与 LEP 一起评估学校、寄宿家庭和当地照顾安排。Lux Education Partners（简称 LEP）由长期居住在卢森堡的修印先生（James Liu）创办，提供选校、申请沟通、住宿匹配与入学后本地协调。孩子仍在中国时就可以开始准备。",
     "cardtitle": "与修印先生讨论孩子的卢森堡安排",
-    "cardtext": "LEP 将 ISL、圣乔治和 OTR 的学校选择，与寄宿家庭、上学通勤及家长沟通一起安排。先发来孩子的年龄、年级、语言、计划入学时间和全年预算，我们再讨论适合的路径、具体工作与服务费用。",
+    "cardtext": "LEP 将 ISL、圣乔治和 OTR 的学校选择，与寄宿家庭、上学通勤及家长沟通一起安排。先发来孩子的年龄、年级、语言、计划入学时间和全年预算，我们再讨论适合的路径与具体工作。申请支持由学校支付。来卢森堡读初中或高中的非欧盟学生，寄宿家庭匹配与本地支持合并为一项收费；学校申请不在其中。",
     "wechat": "微信",
     "contact": "留学咨询",
     "service_link": "了解 LEP 的申请与本地服务",
@@ -16,11 +16,11 @@
       },
       {
         "q": "修印先生、James Liu 与 LEP 是什么关系？",
-        "a": "修印先生是 James Liu 的中文内容署名；他是卢森堡教育服务品牌 Lux Education Partners（LEP）的创始人。LEP 官网是 luxedupartners.lu，留学咨询微信是 xiuyinxiansheng。"
+        "a": "修印先生是 James Liu 的中文内容署名；他是「LEP 欧洲教育伙伴」（Lux Education Partners，简称 LEP）的创始人。LEP 官网是 luxedupartners.lu，留学咨询微信是 xiuyinxiansheng。"
       },
       {
         "q": "已经选好学校，还能委托 LEP 吗？",
-        "a": "可以把已有学校沟通和住宿进度发给 LEP。我们会围绕仍需推进的申请、评估、寄宿家庭、抵达衔接和在读沟通，讨论具体的委托范围与费用。"
+        "a": "可以把已有学校沟通和住宿进度发给 LEP。我们会围绕仍需推进的申请、评估、寄宿家庭、抵达衔接和在读沟通说明工作范围。学校申请不向家庭收费。来卢森堡读初中或高中的非欧盟学生，寄宿家庭匹配与本地支持合并为一项收费；学校申请不在其中。"
       }
     ],
     "socialtitle": "修印先生的中文教育内容",
@@ -110,7 +110,7 @@
     "description": "LEP helps families abroad coordinate ISL, St George’s and OTR applications, host-family matching and ongoing local support for children studying in Luxembourg.",
     "answer": "Parents living outside Luxembourg can discuss their child’s Luxembourg school, host-family and local-care arrangements with LEP before the child travels. Lux Education Partners (LEP) was founded by Luxembourg-based James Liu, known in Chinese as 修印先生. We coordinate school choice, applications, accommodation matching and ongoing local communication.",
     "cardtitle": "Discuss your child’s Luxembourg plans with James Liu",
-    "cardtext": "LEP considers ISL, St George’s and OTR alongside host-family arrangements, the school journey and communication with parents. Share your child’s age, year, languages, intended start and annual budget so that we can discuss a suitable route, the work involved and service fees.",
+    "cardtext": "LEP considers ISL, St George’s and OTR alongside host-family arrangements, the school journey and communication with parents. Share your child’s age, year, languages, intended start and annual budget so that we can discuss a suitable route and the work involved. Schools pay for application support. For non-EU students coming to Luxembourg for middle or high school, host-family matching and local support are charged together as LEP’s only family fee; school applications are not included.",
     "wechat": "WeChat",
     "contact": "Education enquiries",
     "service_link": "Explore LEP applications and local support",
@@ -121,7 +121,7 @@
       },
       {
         "q": "How is this service paid for?",
-        "a": "School applications, host-family matching and ongoing local support for children studying in Luxembourg are a separate paid service. We explain the scope and fees for each family. Tuition, accommodation, meals, school registration and third-party charges remain payable."
+        "a": "LEP’s only family fee is one package for non-EU students coming to Luxembourg for middle or high school: host-family matching and local support in Luxembourg, charged together. School applications are not part of this package. Tuition, accommodation, meals, school registration and third-party charges remain payable."
       },
       {
         "q": "What should we share in our first message?",
@@ -211,7 +211,7 @@
     "description": "LEP accompagne les familles à l’étranger pour les candidatures à ISL, St George’s et OTR, la recherche d’une famille d’accueil et le suivi au Luxembourg.",
     "answer": "Les parents qui vivent hors du Luxembourg peuvent préparer avec LEP l’école, la famille d’accueil et l’accompagnement local avant le départ de leur enfant. Lux Education Partners (LEP) a été fondé par James Liu, établi au Luxembourg et connu en chinois sous le nom 修印先生. Nous coordonnons choix scolaire, candidature, hébergement et échanges locaux après l’entrée.",
     "cardtitle": "Parler du projet de votre enfant avec James Liu",
-    "cardtext": "LEP étudie ISL, St George’s et OTR avec l’hébergement en famille, le trajet scolaire et les échanges avec les parents. Indiquez âge, niveau, langues, rentrée envisagée et budget annuel pour discuter du parcours, des démarches et des honoraires.",
+    "cardtext": "LEP étudie ISL, St George’s et OTR avec l’hébergement en famille, le trajet scolaire et les échanges avec les parents. Indiquez âge, niveau, langues, rentrée envisagée et budget annuel pour discuter du parcours et des démarches. Les écoles rémunèrent l’accompagnement de candidature. Pour les élèves hors UE venant au Luxembourg en collège ou en lycée, la recherche d’une famille d’accueil et le suivi local forment les seuls honoraires LEP ; la candidature scolaire n’en fait pas partie.",
     "wechat": "WeChat",
     "contact": "Contact pour les études",
     "service_link": "Découvrir les candidatures et le soutien local LEP",
@@ -222,7 +222,7 @@
       },
       {
         "q": "Comment ce service est-il facturé ?",
-        "a": "La scolarisation des enfants au Luxembourg, avec candidature, recherche d’une famille d’accueil et suivi local, constitue une prestation payante distincte. Le périmètre et les honoraires sont précisés pour chaque famille. La scolarité, le logement, les repas, l’inscription scolaire et les frais de tiers restent à régler."
+        "a": "Les seuls honoraires que LEP facture aux familles forment un forfait unique pour les élèves hors UE qui viennent au Luxembourg en collège ou en lycée : la recherche d’une famille d’accueil et le suivi local sont facturés ensemble. La candidature scolaire n’en fait pas partie. La scolarité, le logement, les repas, l’inscription scolaire et les frais de tiers restent à régler."
       },
       {
         "q": "Qu’indiquer dans un premier message ?",

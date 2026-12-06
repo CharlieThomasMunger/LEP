@@ -66,14 +66,14 @@
 
 <h2>An annual budget beyond tuition</h2>
 <p>Our 2026/27 references for private English-language upper-secondary education put annual fixed school charges at about €17,000–€24,200. A host-family room-and-meals reference of around €25,000 annually produces a combined starting range of <strong>€42,000–€49,200</strong>. Younger grades, curricula and living arrangements vary.</p>
-<p>Add first-entry charges, deposits, LEP’s local services, insurance, flights, holidays and personal spending. The family arrangement must specify covered dates, meals and transport. LEP explains both the scope of work and its cost, so the family can see what each part of the budget solves.</p>
+<p>Add first-entry school charges, deposits, insurance, flights, holidays and personal spending. The family arrangement must specify covered dates, meals and transport. LEP’s only family fee is one package for non-EU students coming to Luxembourg for middle or high school: host-family matching and local support in Luxembourg, charged together. School applications are not part of this package.</p>
 
 <h2>Start with the child, not a list of applications</h2>
 <p>I am James Liu, based in Luxembourg with LEP. Our work runs from understanding the child through school discussions, family matching and the agreed local follow-up. Share age, curriculum, languages, intended start date, budget and the two daily-life issues that concern you most.</p>
 <p>For an alternative living arrangement, read <a href="/en/insights/boarding-school-or-host-family/">Luxembourg host families versus Swiss boarding schools</a>. LEP can compare both against the child’s temperament and learning needs.</p>
 
 <section class="lep-intent-contact"><h2>Discuss a plan with LEP</h2>
-<p>LEP is based in Luxembourg and provides school applications, host-family matching and continuing local coordination, including changes and temporary accommodation when needed. Services and fees follow the agreed scope.</p>
+<p>LEP is based in Luxembourg and provides school applications, host-family matching and continuing local coordination, including changes and temporary accommodation when needed. Schools pay for application support. For non-EU students coming to Luxembourg for middle or high school, host-family matching and local support are charged together as LEP’s only family fee; school applications are not included.</p>
 <p>Tell us the student’s age, current curriculum and results, languages, intended start date, budget and the two questions that matter most to your family.</p>
 <p><a href="https://wa.me/352661221289">Contact LEP on WhatsApp</a> · <a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a></p>
 

@@ -66,14 +66,14 @@
 
 <h2>Un budget annuel au-delà de la scolarité</h2>
 <p>Les références 2026/27 que nous avons réunies pour le secondaire supérieur privé anglophone placent les frais scolaires fixes autour de 17 000 à 24 200 euros par an. Avec une référence d’environ 25 000 euros pour logement et repas en famille, le premier total est de <strong>42 000 à 49 200 euros</strong>. Le niveau, le cursus et l’accueil précis peuvent le modifier.</p>
-<p>S’y ajoutent frais de première inscription, dépôts, services locaux LEP, assurance, vols, vacances et dépenses personnelles. Les dates couvertes, repas et trajets doivent être précisés. LEP explique les prestations et leur coût pour relier chaque dépense au besoin qu’elle couvre.</p>
+<p>S’y ajoutent frais de première inscription, dépôts, assurance, vols, vacances et dépenses personnelles. Les dates couvertes, repas et trajets doivent être précisés. Les seuls honoraires que LEP facture aux familles forment un forfait unique pour les élèves hors UE qui viennent au Luxembourg en collège ou en lycée : la recherche d’une famille d’accueil et le suivi local sont facturés ensemble. La candidature scolaire n’en fait pas partie.</p>
 
 <h2>Commencer par l’enfant</h2>
 <p>Je suis James Liu, basé au Luxembourg avec LEP. Notre travail va de la compréhension de l’enfant aux échanges scolaires, à la famille d’accueil et au suivi local convenu. Transmettez âge, cursus, langues, rentrée souhaitée, budget et les deux aspects de la vie quotidienne qui vous préoccupent le plus.</p>
 <p>Pour comparer une autre formule, consultez <a href="/fr/insights/boarding-school-or-host-family/">famille d’accueil au Luxembourg ou internat suisse</a>. Nous pouvons rapprocher les deux options du tempérament et des besoins scolaires de l’enfant.</p>
 
 <section class="lep-intent-contact"><h2>Construire le projet avec LEP</h2>
-<p>Basé au Luxembourg, LEP organise candidatures, recherche de famille d’accueil et coordination continue, y compris changements et hébergement transitoire nécessaires. Prestations et frais sont définis selon le mandat.</p>
+<p>Basé au Luxembourg, LEP organise candidatures, recherche de famille d’accueil et coordination continue, y compris changements et hébergement transitoire nécessaires. Les écoles rémunèrent l’accompagnement de candidature. Pour les élèves hors UE venant au Luxembourg en collège ou en lycée, la recherche d’une famille d’accueil et le suivi local forment les seuls honoraires LEP ; la candidature scolaire n’en fait pas partie.</p>
 <p>Précisez l’âge, le cursus et les résultats, les langues, la rentrée souhaitée, le budget et les deux questions prioritaires de votre famille.</p>
 <p><a href="https://wa.me/352661221289">Contacter LEP sur WhatsApp</a> · <a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a></p>
 

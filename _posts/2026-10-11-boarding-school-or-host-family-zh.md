@@ -33,7 +33,7 @@
     },
     {
       "q": "LEP两条路线都额外收申请服务费吗？",
-      "a": "瑞士学校支付 LEP 的申请与访校预约支持服务，家长无需另付申请服务费；卢森堡低龄留学按委托范围收费。"
+      "a": "瑞士学校支付 LEP 的申请与访校预约支持服务，家长无需另付申请服务费；来卢森堡读初中或高中的非欧盟学生，寄宿家庭匹配与本地支持合并为一项收费；学校申请不在其中。"
     }
   ],
   "education_key": "schools"
@@ -64,7 +64,7 @@
 <p>卢森堡方面，我们现行方案服务11岁以上、入读国际私立学校的孩子；符合要求的寄宿家庭是推进这条方案的关键前提。家长无需先整理学校名单或自行拼凑办理路径，可以直接交给LEP一起评估。</p>
 <p>第一次讨论之后，我们会围绕孩子的条件缩小路线，再推进具体学校沟通、预算和对应住宿。这样家长看到的是几个真正可以继续谈的安排。</p>
 
-<section class="lep-intent-contact"><h2>让LEP把比较落实到孩子的方案</h2><p>瑞士学校支付 LEP 的申请协助与家庭访校预约服务，家长无需向 LEP 支付申请服务费。卢森堡低龄留学的学校申请、寄宿家庭匹配与本地跟进，按委托范围明确服务和费用。</p>
+<section class="lep-intent-contact"><h2>让LEP把比较落实到孩子的方案</h2><p>瑞士学校支付 LEP 的申请协助与家庭访校预约服务，家长无需向 LEP 支付申请服务费。LEP 唯一向家庭收取的费用，是来卢森堡读初中或高中的非欧盟学生的寄宿家庭匹配与卢森堡本地支持，两项合并为一套服务。学校申请不包含在这套收费中。</p>
 <p>请告诉我们孩子年龄、课程、语言、是否喜欢集体生活、希望入学时间及全年预算。也请说出您最担心的两件事，我们据此比较两种生活。</p>
 <p>微信：<strong>xiuyinxiansheng</strong>；邮箱：<a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a>。</p>
 </section><nav class="related" aria-label="继续比较与联系LEP"><h2>继续比较</h2><ul><li><a href="/zh/insights/luxembourg-free-public-school-parents-in-china/">卢森堡公立学校免费，父母留在中国的孩子也能这样读吗？LEP能安排什么</a></li><li><a href="/zh/insights/uk-private-school-transfer-switzerland/">英国私校转瑞士要降级吗？把中学、大学总费用和未来发展一起算</a></li><li><a href="/zh/insights/swiss-maturite-ib-eth-epfl/">想申请ETH或EPFL，在瑞士读IB还是Maturité？课程、选科与语言怎么选</a></li><li><a href="/zh/insights/luxembourg-school-support-lep/">卢森堡中学申请与寄宿家庭：怎样委托 LEP？</a></li></ul>
