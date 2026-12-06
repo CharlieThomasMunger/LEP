@@ -40,3 +40,4 @@
 <p>你可以把孩子目前的年龄、学校和语言情况，以及希望入学的时间告诉我们。我们会结合家庭预算，判断适合的学校，并把寄宿家庭、日常生活和到校安排一并纳入服务。</p>
 <p><strong>低龄留学最需要的，是孩子来到这里之后，学校有人对接，生活有人照顾，事情有人在本地推进。</strong>来卢森堡读初中或高中的非欧盟学生，寄宿家庭匹配与本地支持合并为一项收费；学校申请不在其中。</p><h2>继续了解</h2><ul><li><a href="/zh/insights/luxembourg-international-schools/">卢森堡英文私立国际学校怎么选？ISL、圣乔治与 OTR 的区别</a></li><li><a href="/zh/insights/st-georges-rapid-school-placement/">9 天，把学校、试读和寄宿家庭安排接起来：LEP 在卢森堡完成的一次特殊插班</a></li><li><a href="/zh/insights/luxembourg-school-support-lep/">在卢森堡给孩子找学校，为什么找一家真正扎根本地的企业？</a></li></ul><p><strong>来卢森堡读初中或高中的非欧盟学生，寄宿家庭匹配与本地支持合并为一项收费；学校申请不在其中。</strong></p>
 {% assign lang = page.lang %}{% include article-contact.html placement="end" %}<details><summary>资料核对 · 2026 年 9 月</summary><p><a href="https://guichet.public.lu/en/citoyens/immigration/plus-3-mois/ressortissant-tiers/eleve/eleve-pays-tiers.html" target="_blank" rel="noopener">Guichet：第三国中学生交换项目居留</a></p></details>
+<p>更完整的对比与费用参考见：<a href="/zh/luxembourg-guide/">卢森堡国际学校与留学参考</a></p>

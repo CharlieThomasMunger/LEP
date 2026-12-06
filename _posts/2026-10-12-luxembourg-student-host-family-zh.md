@@ -68,3 +68,4 @@
 <section class="lep-intent-contact"><h2>把孩子的实际情况交给LEP讨论</h2><p>请说明年龄或已有学历、现读课程、语言、入学时间和完整预算。微信：<strong>xiuyinxiansheng</strong>；邮箱：<a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a>。</p><p><a href="/zh/insights/why-lep/">了解LEP的学校申请与本地服务 →</a></p></section>
 <section class="source-note"><h2>资料与更新时间</h2><p>修印先生公众号及短视频中的寄宿家庭与持续沟通安排；费用为此前参考口径。本次整理：2026年10月12日。</p></section>
 <nav class="related" aria-label="继续比较与安排申请"><h2>继续比较与安排申请</h2><ul><li><a href="/zh/insights/luxembourg-school-support-lep/">人在中国，怎样委托卢森堡本地机构办理中学申请与寄宿家庭？</a></li><li><a href="/zh/insights/luxembourg-international-school-fees/">父母不陪读，卢森堡读中学一年多少钱？学费、寄宿家庭与首年现金</a></li></ul></nav>
+<p>更完整的对比与费用参考见：<a href="/zh/luxembourg-guide/">卢森堡国际学校与留学参考</a></p>
