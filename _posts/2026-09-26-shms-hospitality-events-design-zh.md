@@ -17,7 +17,7 @@ school_key: "shms"
 last_modified_at: "2026-10-07"
 ---
 
-作者：修印先生｜Lux Education Partners　更新：2026 年 9 月 26 日
+作者：修印先生｜Lux Education Partners　更新：{{ page.last_modified_at | default: page.reviewed | default: page.date | date: '%Y年%-m月%-d日' }}
 
 **两座宫殿式校园、QS 2026 款待业与休闲管理学科世界第 4、两次全球带薪实习，以及瑞士 SHMS 与英国德比大学的学士学位——这是 SHMS Swiss Hotel Management School（瑞士酒店管理大学）最鲜明的几个特点。**
 

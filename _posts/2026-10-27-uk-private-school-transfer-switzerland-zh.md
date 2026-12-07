@@ -100,7 +100,7 @@
 <section class="lep-intent-contact"><h2>让LEP把比较落实到孩子的方案</h2><p>LEP 提供选校评估、校方沟通、申请协助和家庭访校预约。上述申请支持服务由学校支付，学生和家长无需向 LEP 支付服务费。</p>
 <p>请提供英国在读年级、考试局与科目、最近成绩、希望转学时间和目前全年开支。LEP先判断课程能否接上，再比较学校与住宿。</p>
 <p>微信：<strong>xiuyinxiansheng</strong>；邮箱：<a href="mailto:contact@luxedupartners.lu">contact@luxedupartners.lu</a>。</p>
-</section><section class="source-note"><h2>资料依据</h2><p>费用以标注学年与入学期为依据；就业收入使用OECD的2025年模型。金额演算及访校判断更新于2026年10月27日。</p>
+</section><section class="source-note"><h2>资料依据</h2><p>费用以标注学年与入学期为依据；就业收入使用OECD的2025年模型。金额演算及访校判断更新于{{ page.last_modified_at | default: page.reviewed | default: page.date | date: '%Y年%-m月%-d日' }}。</p>
 <p><a href="https://www.gov.uk/graduate-visa">英国政府：Graduate visa</a>；<a href="https://www.gov.uk/skilled-worker-visa">英国政府：Skilled Worker visa</a>；<a href="https://study-uk.britishcouncil.org/moving-uk/cost-studying">英国文化教育协会：留学费用与学制</a>；<a href="https://www.oecd.org/en/publications/taxing-wages-2026_3a5169ef-en/full-report/overview_d93131c3.html">OECD Taxing Wages 2026：2025年平均工资与个人税负</a></p>
 </section><nav class="related" aria-label="继续比较与联系LEP"><h2>继续比较</h2><ul><li><a href="/zh/insights/swiss-maturite-ib-eth-epfl/">想申请ETH或EPFL，在瑞士读IB还是Maturité？课程、选科与语言怎么选</a></li><li><a href="/zh/insights/chantemerle-switzerland-a-level-boarding-school/">瑞士 Chantemerle 圣特美勒适合什么孩子？A Level、寄宿生活与一年费用</a></li><li><a href="/zh/insights/ensr-lausanne-ib-swiss-maturity-boarding/">ENSR洛桑学校怎么样？实访翻新寄宿、运动校园与泰国王室校史</a></li><li><a href="/zh/insights/boarding-school-or-host-family/">卢森堡寄宿家庭和瑞士寄宿学校怎么选？父母不陪读的生活与费用比较</a></li></ul>
 </nav>

@@ -17,10 +17,19 @@ faq:
     fee: partner
   - q: "Comment contacter LEP au sujet d’Eerde ?"
     a: "Écrivez à [contact@luxedupartners.lu](mailto:contact@luxedupartners.lu) en précisant la classe de l’élève, son niveau d’anglais et la rentrée souhaitée."
+  - q: "Peut-on découvrir l'internat d'Eerde depuis la Chine ?"
+    a: "Oui. LEP a visité Eerde, l'internat et l'environnement d'études. Indiquez-nous la classe de votre enfant et vos questions sur l'internat pour préparer votre visite : contact@luxedupartners.lu."
+  - q: "Où loge mon enfant pendant les vacances ?"
+    a: "Les internats ferment pendant les vacances d'automne, de Noël, de printemps, de Pâques et d'été ; il faut prévoir à l'avance un retour ou une autre solution (selon le calendrier en vigueur de l'école). Écrivez-nous pour organiser les vacances : contact@luxedupartners.lu."
 lep_service_page: true
 image: "/assets/eerde/eerde-courtyard-buildings-lep.jpg"
 has_topic_navigation: true
-last_modified_at: "2026-10-28T06:09:08+00:00"
+last_modified_at: "2026-12-07"
+consult_hook: "Vous voulez découvrir l'internat d'Eerde depuis la Chine ?"
+case_text: "James Liu a visité Eerde, ses espaces d'internat et ses locaux d'enseignement."
+case_url: "/fr/insights/eerde-boarding-school-visit/"
+case_link: "Lire le compte rendu de visite"
+
 ---
 
 <h2>Un interlocuteur installé en Europe, qui connaît l’école</h2>

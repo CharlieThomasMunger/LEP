@@ -1,7 +1,11 @@
 {%- comment -%}
 Insert the mid-article contact card after the strongest “why LEP” heading.
 A later heading of equal strength wins. Navigation closers are ignored.
+Pages with consult_hook already place that entry after the opening paragraph.
 {%- endcomment -%}
+{%- if page.consult_hook -%}
+{{- article_body_html -}}
+{%- else -%}
 {%- capture mid_card -%}{%- include article-contact.html placement="mid" -%}{%- endcapture -%}
 {%- assign chunks = article_body_html | split: '<h2' -%}
 {%- assign best_score = 0 -%}
@@ -74,4 +78,5 @@ A later heading of equal strength wins. Navigation closers are ignored.
   {{- rebuilt -}}
 {%- else -%}
   {{- article_body_html -}}
+{%- endif -%}
 {%- endif -%}

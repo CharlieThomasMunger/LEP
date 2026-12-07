@@ -14,7 +14,7 @@ seo_description: "我实地访问过IMI、SHMS和HIM。IMI值得看性价比；S
 image: "/assets/seg/james-shms-window.jpg"
 ---
 
-作者：修印先生｜Lux Education Partners　更新：2026 年 9 月 26 日
+作者：修印先生｜Lux Education Partners　更新：{{ page.last_modified_at | default: page.reviewed | default: page.date | date: '%Y年%-m月%-d日' }}
 
 **我实地访问过 IMI、SHMS 和 HIM。我的判断很明确：IMI 值得看性价比；SHMS 的酒店、会展与设计方向鲜明；CRCS 更偏企业经营与细分商科；HIM 强在三次实习；CAA 适合在厨艺上追求卓越的学生。**
 

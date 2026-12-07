@@ -11,7 +11,17 @@ description: "ISL 的校园资源和活动丰富，圣乔治的英式学术管�
 seo_description: "ISL 的校园资源和活动丰富，圣乔治的英式学术管理鲜明，OTR 则小而温馨，走英法双语路线。"
 image: "/assets/fieldwork/isl.jpg"
 lep_service_page: false
-last_modified_at: "2026-12-06"
+last_modified_at: "2026-12-07"
+consult_hook: "正在比较 ISL、圣乔治和 OTR？"
+case_url: "/zh/insights/st-georges-rapid-school-placement/"
+faq:
+  - q: "ISL、圣乔治和 OTR 怎么选？"
+    a: "按我们的访校观察，先比较 ISL 的活动资源、圣乔治的英式教学和 OTR 的英法双语。把孩子的年级和最熟的语言发给 LEP，微信 xiuyinxiansheng，我们一起缩小范围。"
+  - q: "孩子英语一般，能读卢森堡国际学校吗？"
+    a: "各校对英语的要求不同，以学校当年规定和入学评估为准。把孩子目前的英语水平和年级发到 contact@luxedupartners.lu，我们先判断哪几所值得申请。"
+  - q: "通过 LEP 申请这些学校要付申请服务费吗？"
+    a: "合作学校的申请支持由学校支付，家长无需向 LEP 支付申请服务费。非欧盟学生需要寄宿家庭匹配和本地支持时，合并为一项收费，学校申请不在其中。学费按学校规定支付。"
+
 ---
 
 <p class="lead">ISL 的校园资源和活动丰富，圣乔治的英式学术管理鲜明，OTR 则小而温馨，走英法双语路线。这是我实地走访、与校方和家庭持续沟通后，对三所学校最直接的感受。孩子怎样学习、能否融入，以及父母是否在卢森堡，往往比学校名气更影响最后的选择。</p>

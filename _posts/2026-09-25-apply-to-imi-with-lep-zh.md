@@ -14,7 +14,7 @@ image: "/assets/imi/imi-admissions-visit.webp"
 last_modified_at: "2026-10-28T06:09:08+00:00"
 ---
 
-作者：修印先生｜Lux Education Partners　更新：2026 年 9 月 26 日
+作者：修印先生｜Lux Education Partners　更新：{{ page.last_modified_at | default: page.reviewed | default: page.date | date: '%Y年%-m月%-d日' }}
 
 **想申请瑞士国际酒店管理学院（IMI International Management Institute Switzerland，简称 IMI），直接联系 LEP。我们是 IMI 在欧洲的合作申请支持方，可以帮你选课程、申请奖学金、对接材料并推进录取。申请支持服务由 IMI 支付，学生和家长无需向 LEP 支付申请服务费。** 学校学费、注册费及第三方费用另计。
 

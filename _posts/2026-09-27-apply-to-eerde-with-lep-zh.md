@@ -12,7 +12,19 @@ description: "通过 LEP 申请 Eerde，学校支付申请支持服务，家长�
 lep_service_page: true
 image: "/assets/eerde/eerde-courtyard-buildings-lep.jpg"
 has_topic_navigation: true
-last_modified_at: "2026-10-28T06:09:08+00:00"
+last_modified_at: "2026-12-07"
+consult_hook: "父母在中国，想先了解 Eerde 寄宿？"
+case_text: "LEP 到访过 Eerde，看过宿舍和教学环境。"
+case_url: "/zh/insights/eerde-boarding-school-visit/"
+case_link: "阅读访校记录"
+faq:
+  - q: "父母在中国，可以先了解 Eerde 寄宿吗？"
+    a: "可以。LEP 到访过 Eerde，看过宿舍和教学环境。告诉我们孩子的年级和对寄宿的顾虑，微信 xiuyinxiansheng，我们帮你准备访校时要问的问题。"
+  - q: "Eerde 假期孩子住哪？"
+    a: "学校在秋假、圣诞假、春假、复活节假和暑假关闭宿舍，须提前安排回家或其他去向（以学校当年日历为准）。假期怎么排，微信 xiuyinxiansheng 聊。"
+  - q: "通过 LEP 申请 Eerde 要付申请服务费吗？"
+    a: "申请支持由学校支付，家长无需向 LEP 支付申请服务费，学费和寄宿费照常交学校。需要方案，邮件 contact@luxedupartners.lu。"
+
 ---
 
 <h2>我们了解学校，也替家庭把事情往前推进</h2>

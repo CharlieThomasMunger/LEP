@@ -11,6 +11,17 @@ description: "The family paid the initial engagement fee on 7 September; the sch
 image: "/assets/fieldwork/st-georges-principal-portrait.jpg"
 lep_service_page: false
 translated: true
+last_modified_at: "2026-12-07"
+consult_hook: "Transferring mid-term?"
+case_url: "/en/insights/st-georges-rapid-school-placement/"
+faq:
+  - q: "Can my child join a Luxembourg school mid-term?"
+    a: "If there is a place and the curriculum fits, yes. We supported an EU family whose child started classes nine days after formal start (one case, visa time not included). Send your child's year group and target start date to contact@luxedupartners.lu and we will tell you whether it is realistic."
+  - q: "Does contacting the head teacher guarantee admission?"
+    a: "No. In this case the school still required a trial period and a teacher assessment. Our role is to present your child's situation clearly and complete the host-family documents the school asks for. Email year group and English level to contact@luxedupartners.lu."
+  - q: "What does a host family need to explain to the school when parents are abroad?"
+    a: "Which decisions the parents keep, which daily responsibilities the host family takes, who receives school notices and who is the emergency contact. For non-EU students coming to secondary school in Luxembourg, host-family matching and local support are billed as one item; school applications are not part of it."
+
 ---
 
 <p class="lead">The family paid the initial engagement fee on 7 September; the school scheduled the child’s start for 16 September. In those nine days, LEP coordinated school leadership, trial attendance, an offer and the arrangements between the school, parents and an existing host family.</p>

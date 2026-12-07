@@ -11,6 +11,17 @@ description: "La famille a payé les frais de démarrage le 7 septembre ; l’é
 image: "/assets/fieldwork/st-georges-principal-portrait.jpg"
 lep_service_page: false
 translated: true
+last_modified_at: "2026-12-07"
+consult_hook: "Un changement d'école en cours d'année ?"
+case_url: "/fr/insights/st-georges-rapid-school-placement/"
+faq:
+  - q: "Mon enfant peut-il intégrer une école luxembourgeoise en cours d'année ?"
+    a: "Oui, s'il y a une place et que le programme est compatible. Nous avons accompagné une famille de l'UE dont l'enfant a eu son premier cours neuf jours après le début de l'accompagnement (un cas, délais de visa non inclus). Envoyez la classe et la date souhaitée à contact@luxedupartners.lu pour savoir si c'est réaliste."
+  - q: "Contacter le directeur garantit-il l'admission ?"
+    a: "Non. Dans ce cas, l'école a quand même exigé une période d'essai et une évaluation par les enseignants. Notre rôle est de présenter clairement la situation de l'enfant et de fournir à temps les documents de famille d'accueil demandés. Écrivez à contact@luxedupartners.lu avec la classe et le niveau d'anglais."
+  - q: "Que doit expliquer la famille d'accueil à l'école quand les parents sont à l'étranger ?"
+    a: "Les décisions que les parents conservent, les responsabilités quotidiennes de la famille d'accueil, le destinataire des communications de l'école et le contact d'urgence. Pour les élèves non européens du secondaire au Luxembourg, la recherche de famille d'accueil et le soutien local sont facturés en un seul poste ; la candidature scolaire n'en fait pas partie."
+
 ---
 
 <p class="lead">La famille a payé les frais de démarrage le 7 septembre ; l’école a fixé la rentrée au 16. Durant ces neuf jours, LEP a coordonné la direction, les journées d’essai, l’offre d’admission et les arrangements entre les parents, l’école et une famille d’accueil déjà trouvée.</p>

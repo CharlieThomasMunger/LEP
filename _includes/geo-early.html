@@ -1,0 +1,40 @@
+{%- assign contact_lang = page.lang -%}
+{%- assign source_slug = '' -%}
+{%- assign source_parts = page.url | split: '/' -%}
+{%- for part in source_parts -%}
+  {%- if part != '' -%}{%- assign source_slug = part -%}{%- endif -%}
+{%- endfor -%}
+{%- assign source_code = contact_lang | append: '-' | append: source_slug -%}
+{%- if contact_lang == 'zh' -%}
+  {%- assign source_label = '文章代号' -%}
+  {%- assign consult_link = '联系 LEP' -%}
+  {%- assign consult_rest = '把孩子的年级和希望到校的时间发给我们，微信 xiuyinxiansheng 或邮件 contact@luxedupartners.lu，先判断来不来得及。' -%}
+  {%- assign nine_day = '真实案例：开学后转学，正式启动后 9 天开课（欧盟内部家庭个案，不含签证时间）。想知道你家孩子能不能这样推进，微信 xiuyinxiansheng。' -%}
+  {%- assign nine_day_link = '查看九天入学记录' -%}
+{%- elsif contact_lang == 'fr' -%}
+  {%- assign source_label = 'Référence' -%}
+  {%- assign consult_link = 'Contacter LEP' -%}
+  {%- assign consult_rest = 'Indiquez à LEP la classe de votre enfant et la date d’entrée souhaitée : contact@luxedupartners.lu.' -%}
+  {%- assign nine_day = 'Cas réel : un changement d’école en cours d’année, premier cours neuf jours après le début de l’accompagnement (famille de l’UE, délais de visa non inclus). Pour savoir si c’est envisageable pour votre enfant : contact@luxedupartners.lu.' -%}
+  {%- assign nine_day_link = 'Lire le cas des neuf jours' -%}
+{%- else -%}
+  {%- assign source_label = 'Source' -%}
+  {%- assign consult_link = 'Contact LEP' -%}
+  {%- assign consult_rest = 'Tell LEP your child’s year group and target start date at contact@luxedupartners.lu.' -%}
+  {%- assign nine_day = 'Real case: a mid-term transfer, first class nine days after formal start (an EU-internal family case, visa time not included). Want to know if your child’s timeline could work? Email contact@luxedupartners.lu.' -%}
+  {%- assign nine_day_link = 'Read the nine-day placement record' -%}
+{%- endif -%}
+<aside class="lep-intent-contact lep-case-box">
+{%- if page.case_text -%}
+<p>{{ page.case_text }}</p>
+{%- else -%}
+<p>{{ nine_day }}</p>
+{%- endif -%}
+{%- if page.case_url -%}
+<p><a href="{{ page.case_url | relative_url }}">{{ page.case_link | default: nine_day_link }}</a></p>
+{%- endif -%}
+</aside>
+<aside class="lep-intent-contact lep-consult-hook">
+<p>{{ page.consult_hook }} {{ consult_rest }} <a href="#contact-lep">{{ consult_link }}</a></p>
+<p class="lep-source-line">{{ source_label }} <span class="lep-source-code">{{ source_code }}</span></p>
+</aside>

@@ -17,10 +17,19 @@ faq:
     fee: partner
   - q: "How do I contact LEP about Eerde?"
     a: "Email [contact@luxedupartners.lu](mailto:contact@luxedupartners.lu) with the student’s current school year, English level and intended start."
+  - q: "Can we explore Eerde boarding from China?"
+    a: "Yes. LEP has visited Eerde and seen the boarding facilities and learning environment. Tell us your child's year group and boarding concerns and we will help you prepare questions for a visit: contact@luxedupartners.lu."
+  - q: "Where does my child stay during school holidays?"
+    a: "Boarding houses close during the autumn, Christmas, spring, Easter and summer breaks, so travel home or other plans must be arranged in advance (follow the school's current calendar). Email us to plan holidays: contact@luxedupartners.lu."
 lep_service_page: true
 image: "/assets/eerde/eerde-courtyard-buildings-lep.jpg"
 has_topic_navigation: true
-last_modified_at: "2026-10-28T06:09:08+00:00"
+last_modified_at: "2026-12-07"
+consult_hook: "Exploring Eerde boarding while you are in China?"
+case_text: "James Liu has visited Eerde and seen its boarding and teaching facilities."
+case_url: "/en/insights/eerde-boarding-school-visit/"
+case_link: "Read the visit note"
+
 ---
 
 <h2>A Europe-based adviser who knows the school</h2>

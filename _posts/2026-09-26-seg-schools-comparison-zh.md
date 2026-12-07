@@ -15,7 +15,7 @@ image_position: "70% 50%"
 image_alt: "SHMS校园与周边景色。LEP访校实拍。"
 ---
 
-作者：修印先生｜Lux Education Partners　更新：2026 年 9 月 26 日
+作者：修印先生｜Lux Education Partners　更新：{{ page.last_modified_at | default: page.reviewed | default: page.date | date: '%Y年%-m月%-d日' }}
 
 **SEG 旗下四所学校，适合的是不同兴趣、不同发展目标的学生。** 我们与四校直接合作，推荐哪一所，先看孩子想学什么、以后希望做什么，再看家庭预算。
 

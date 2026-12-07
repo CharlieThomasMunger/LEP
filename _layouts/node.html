@@ -82,6 +82,31 @@ articles already have their own lead photograph in front matter.
     </div>
     {%- endif %}
 
+    {%- if insight_article and page.consult_hook -%}
+      {%- assign consult_at = page.consult_after | default: 1 | plus: 0 -%}
+      {%- if article_body_html contains '</p>' -%}
+        {%- assign body_parts = article_body_html | split: '</p>' -%}
+        {%- assign paragraph_total = body_parts.size | minus: 1 -%}
+        {%- if consult_at > paragraph_total -%}{%- assign consult_at = paragraph_total -%}{%- endif -%}
+        {%- if consult_at < 1 -%}{%- assign consult_at = 1 -%}{%- endif -%}
+        {%- capture geo_early -%}{% include geo-early.html %}{%- endcapture -%}
+        {%- assign rebuilt_body = '' -%}
+        {%- assign seen_p = 0 -%}
+        {%- for part in body_parts -%}
+          {%- if forloop.last -%}
+            {%- assign rebuilt_body = rebuilt_body | append: part -%}
+          {%- else -%}
+            {%- assign seen_p = seen_p | plus: 1 -%}
+            {%- assign rebuilt_body = rebuilt_body | append: part | append: '</p>' -%}
+            {%- if seen_p == consult_at -%}
+              {%- assign rebuilt_body = rebuilt_body | append: geo_early -%}
+            {%- endif -%}
+          {%- endif -%}
+        {%- endfor -%}
+        {%- assign article_body_html = rebuilt_body -%}
+      {%- endif -%}
+    {%- endif -%}
+
     {% include school-overview.html %}
     {% include school-name-card.html %}
     <div class="article-body">
@@ -93,7 +118,7 @@ articles already have their own lead photograph in front matter.
       {{ article_body_html }}
     {%- endif -%}
     </div>
-    {%- if insight_article and mid_in_body != true and will_service != true -%}
+    {%- if insight_article and mid_in_body != true and will_service != true and page.consult_hook == nil -%}
       {% include article-contact.html placement="mid" %}
     {%- endif -%}
 
@@ -139,7 +164,7 @@ articles already have their own lead photograph in front matter.
         <p><a href="/{{ lang }}/insights/apply-to-eerde-with-lep/">{% if lang == 'zh' %}了解LEP的Eerde申请服务{% elsif lang == 'fr' %}L’accompagnement LEP pour Eerde{% else %}LEP application support for Eerde{% endif %} →</a></p>
       {% elsif page.school_article or page.cluster == 'switzerland-hotel' or page.cluster == 'switzerland-boarding' %}
         {% include lep-service-link.html %}
-        {%- if insight_article and mid_in_body != true -%}
+        {%- if insight_article and mid_in_body != true and page.consult_hook == nil -%}
           {% include article-contact.html placement="mid" %}
         {%- endif -%}
       {% endif %}

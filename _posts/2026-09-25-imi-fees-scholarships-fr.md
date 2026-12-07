@@ -12,6 +12,20 @@ reviewed: "2026-09-25"
 description: "IMI me paraît intéressant pour son rapport qualité-prix : des enseignements concrets, des possibilités de bourses et d’avantages partenaires, ainsi que des stages rémunérés. Pour une famille, il faut réunir ces éléments dans un même budget."
 image: "/assets/imi/accommodation-fees.png"
 translated: true
+last_modified_at: "2026-12-07"
+consult_hook: "Vous calculez le budget d'un bachelor à IMI ?"
+consult_after: 2
+case_text: "James Liu a visité IMI. Ce compte rendu dit ce qu'il a regardé sur le campus, et la suite possible après le diplôme."
+case_url: "/fr/insights/imi-campus-visit/"
+case_link: "Lire le compte rendu de visite"
+faq:
+  - q: "Combien coûte un bachelor à IMI sur trois ans ?"
+    a: "Les frais de scolarité et d'inscription du bachelor hôtelier et du bachelor en management international s'élèvent à 105 000 CHF sur trois ans ; le bachelor culinaire, équipement compris, à 118 500 CHF. Ce sont les tarifs affichés avant remise, hébergement et repas en sus. Envoyez programme et rentrée à contact@luxedupartners.lu pour un budget après remises."
+  - q: "Y a-t-il des remises en passant par LEP ?"
+    a: "LEP vérifie avec l'école les remises et bourses applicables selon le programme, la rentrée et le dossier. L'éligibilité et les montants relèvent de l'école. Écrivez à contact@luxedupartners.lu avec le profil de votre enfant."
+  - q: "Dois-je payer LEP pour candidater à IMI ?"
+    a: "Non. L'école finance l'accompagnement et les familles ne versent à LEP aucuns frais de service de candidature. Scolarité et hébergement sont payés à l'école."
+
 ---
 
 **Par James Liu | Lux Education Partners | Vérifié le 25 septembre 2026**

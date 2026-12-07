@@ -11,6 +11,17 @@ description: "ISL se distingue par ses équipements et ses activités, St George
 image: "/assets/fieldwork/isl.jpg"
 lep_service_page: false
 translated: true
+last_modified_at: "2026-12-07"
+consult_hook: "Vous comparez ISL, St George's et OTR ?"
+case_url: "/fr/insights/st-georges-rapid-school-placement/"
+faq:
+  - q: "Comment choisir entre ISL, St George's et OTR ?"
+    a: "D'après nos visites : ISL se distingue par ses activités, St George's par son approche britannique, OTR par son enseignement bilingue anglais-français. Indiquez à LEP la classe et la langue principale de votre enfant pour réduire la liste ensemble."
+  - q: "Un enfant avec un anglais moyen peut-il intégrer une école internationale au Luxembourg ?"
+    a: "Les exigences varient selon l'école et sont fixées par son évaluation d'admission. Envoyez le niveau d'anglais et la classe à contact@luxedupartners.lu pour savoir quelles écoles viser."
+  - q: "Dois-je payer LEP pour candidater à ces écoles ?"
+    a: "Pour les écoles partenaires, l'école finance l'accompagnement et les familles ne versent à LEP aucuns frais de service de candidature. Pour les élèves non européens ayant besoin d'une famille d'accueil et d'un soutien local, un seul poste est facturé ; la candidature n'en fait pas partie."
+
 ---
 
 <p class="lead">ISL se distingue par ses équipements et ses activités, St George’s par son cadre académique britannique, OTR par sa taille plus humaine et son environnement bilingue. Mon regard vient de visites sur place et d’un travail suivi avec les établissements et les familles.</p>

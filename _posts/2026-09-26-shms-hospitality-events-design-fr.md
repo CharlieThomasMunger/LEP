@@ -14,7 +14,7 @@ translated: true
 
 school_key: "shms"
 
-last_modified_at: "2026-10-07"
+last_modified_at: "2026-12-07"
 ---
 
 **Par James Liu | Lux Education Partners | Vérifié le 26 septembre 2026**
@@ -27,7 +27,7 @@ Certains souhaitent diriger un hôtel, d’autres organiser des événements ou 
 
 <figure class="article-photo">
 <a href="/assets/seg/james-shms-partnership.jpg" target="_blank" rel="noopener"><img src="/assets/seg/james-shms-partnership.jpg" alt="James Liu en visite à SHMS, partenaire direct de LEP" loading="eager" width="1920" height="1280" decoding="async"></a>
-<figcaption>James Liu en visite à SHMS. LEP travaille directement avec l’école en tant que partenaire officiel. · Photo prise lors de la visite de LEP | Photo LEP</figcaption>
+<figcaption>James Liu en visite à SHMS. LEP travaille directement avec l’école en tant que partenaire. · Photo prise lors de la visite de LEP | Photo LEP</figcaption>
 </figure>
 
 <figure class="article-photo">
@@ -110,7 +110,7 @@ Les frais de master dépendent de la formation et de la rentrée choisies. Ils p
 
 ## Comment LEP aide-t-il à utiliser les ressources de l’école ?
 
-LEP est partenaire officiel de SHMS, des trois autres écoles du SEG — César Ritz Colleges Switzerland, HIM Business School et Culinary Arts Academy Switzerland — ainsi que d’IMI International Management Institute Switzerland. Nous comparons des formations précises et accompagnons les demandes de bourses adaptées au projet.
+LEP est partenaire de SHMS, des trois autres écoles du SEG — César Ritz Colleges Switzerland, HIM Business School et Culinary Arts Academy Switzerland — ainsi que d’IMI International Management Institute Switzerland. Nous comparons des formations précises et accompagnons les demandes de bourses adaptées au projet.
 
 Je dirige des activités en Europe et m’intéresse aux compétences recherchées par les employeurs. Pour la gestion hôtelière, les stages doivent construire une expérience opérationnelle. Pour l’événementiel ou l’expérience de marque, les projets doivent aussi aller dans cette direction. Les recommandations professionnelles après les études, les informations des entreprises locales et nos relations durables font partie intégrante de notre accompagnement.
 
