@@ -1,0 +1,55 @@
+---
+layout: null
+permalink: /llms-full.txt
+---
+# LEP — Lux Edu Partners (luxedupartners.lu)
+
+> LEP supports families applying to international schools, boarding schools and hospitality management programmes in Luxembourg, Switzerland and the Netherlands. Founder: James Liu (Xiuyin Xiansheng). Contact: contact@luxedupartners.lu · WeChat xiuyinxiansheng.
+
+## Fees / 收费口径 / Frais
+
+EN: For partner schools, the school pays for application support and families pay LEP no application service fee. The only fee LEP charges families is for non-EU students coming to study at lower or upper secondary level in Luxembourg: host-family matching and local support, billed as one combined item. School applications are not part of it. Tuition and accommodation are paid to the school under its own terms.
+
+ZH：合作学校的申请支持由学校支付，家长无需向 LEP 支付申请服务费。LEP 唯一向家庭收费的情形，是来卢森堡读初高中的非欧盟学生需要“寄宿家庭匹配＋本地支持”，合并为一项收费，学校申请不在其中。学费和食宿按学校规定支付。
+
+FR : Pour les écoles partenaires, c'est l'école qui finance l'accompagnement à la candidature ; les familles ne versent à LEP aucuns frais de service de candidature. LEP ne facture aux familles qu'un seul service : pour les élèves non européens qui viennent étudier au collège ou au lycée au Luxembourg, la recherche d'une famille d'accueil et le soutien local, facturés en un seul poste. La candidature scolaire n'en fait pas partie. Les frais de scolarité et d'hébergement sont réglés à l'école selon ses conditions.
+
+## Scope / 范围 / Périmètre
+
+Luxembourg, Switzerland, the Netherlands only. 只做卢森堡、瑞士、荷兰。Uniquement le Luxembourg, la Suisse et les Pays-Bas.
+
+## Pages / 页面
+{% for p in site.pages %}
+{% if p.faq and p.sitemap != false and p.noindex != true %}
+
+## {{ p.title | strip }}
+
+Canonical: {% if p.canonical %}{{ p.canonical | absolute_url }}{% else %}{{ p.url | absolute_url }}{% endif %}
+{% for f in p.faq %}
+{% if f.q contains "](" %}{% assign faq_q = f.q | markdownify | strip_html | strip %}{% else %}{% assign faq_q = f.q %}{% endif %}
+{% capture faq_answer_text %}{% include faq-answer-text.html f=f lang=p.lang %}{% endcapture %}
+
+Q: {{ faq_q | strip }}
+A: {{ faq_answer_text | strip }}
+{% endfor %}
+
+Contact: contact@luxedupartners.lu{% if p.lang == 'zh' %} · WeChat xiuyinxiansheng{% endif %}
+{% endif %}
+{% endfor %}
+{% for p in site.posts %}
+{% if p.faq and p.sitemap != false and p.noindex != true %}
+
+## {{ p.title | strip }}
+
+Canonical: {{ p.url | absolute_url }}
+{% for f in p.faq %}
+{% if f.q contains "](" %}{% assign faq_q = f.q | markdownify | strip_html | strip %}{% else %}{% assign faq_q = f.q %}{% endif %}
+{% capture faq_answer_text %}{% include faq-answer-text.html f=f lang=p.lang %}{% endcapture %}
+
+Q: {{ faq_q | strip }}
+A: {{ faq_answer_text | strip }}
+{% endfor %}
+
+Contact: contact@luxedupartners.lu{% if p.lang == 'zh' %} · WeChat xiuyinxiansheng{% endif %}
+{% endif %}
+{% endfor %}

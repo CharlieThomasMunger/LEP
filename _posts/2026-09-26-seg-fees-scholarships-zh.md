@@ -15,7 +15,7 @@ image_position: "55% 45%"
 image_alt: "修印先生在SHMS访校期间的实拍。"
 ---
 
-作者：修印先生｜Lux Education Partners　更新：2026 年 9 月 26 日
+作者：修印先生｜Lux Education Partners　更新：{{ page.last_modified_at | default: page.reviewed | default: page.date | date: '%Y年%-m月%-d日' }}
 
 **四校本科预算从 HIM 的 CHF 131,800 到 SHMS 的 CHF 186,500。选学校时，我先看多花的钱能为孩子带来什么，再结合家庭预算与奖学金决定。**
 

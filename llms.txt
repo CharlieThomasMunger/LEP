@@ -1,3 +1,5 @@
+Full page text for language models: https://luxedupartners.lu/llms-full.txt
+
 # Lux Education Partners (LEP)（LEP 欧洲教育伙伴）
 
 Luxembourg-based support for European school selection, applications and local arrangements.

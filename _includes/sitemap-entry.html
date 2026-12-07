@@ -12,7 +12,7 @@
 {%- if item.path contains '.css' or item.path contains '.scss' or item.url contains '.css' or item.url contains '.scss' -%}{%- assign skip = true -%}{%- endif -%}
 {%- assign leaf = item.url | split: '/' | last -%}
 {%- if leaf contains '.' -%}
-  {%- unless leaf contains '.html' -%}{%- assign skip = true -%}{%- endunless -%}
+  {%- unless leaf contains '.html' or leaf == 'llms-full.txt' -%}{%- assign skip = true -%}{%- endunless -%}
 {%- endif -%}
 {%- unless skip -%}
 {%- assign lm = site.data.git_dates[item.path] -%}
@@ -51,6 +51,10 @@
 <xhtml:link rel="alternate" hreflang="zh" href="{{ zh_href | absolute_url | xml_escape }}"/>
 <xhtml:link rel="alternate" hreflang="en" href="{{ en_href | absolute_url | xml_escape }}"/>
 <xhtml:link rel="alternate" hreflang="fr" href="{{ fr_href | absolute_url | xml_escape }}"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="{{ zh_href | absolute_url | xml_escape }}"/>
+{%- elsif zh_href != '' and item.translation_key == 'luxembourg-guide' -%}
+<xhtml:link rel="alternate" hreflang="zh-CN" href="{{ zh_href | absolute_url | xml_escape }}"/>
+<xhtml:link rel="alternate" hreflang="zh" href="{{ zh_href | absolute_url | xml_escape }}"/>
 <xhtml:link rel="alternate" hreflang="x-default" href="{{ zh_href | absolute_url | xml_escape }}"/>
 {%- endif -%}
 </url>

@@ -7,8 +7,9 @@ description: "LEP 欧洲教育伙伴整理：卢森堡 ISL、圣乔治、OTR 三
 seo_description: "卢森堡国际学校怎么选：ISL、圣乔治、OTR 对比，2026/27 学费加寄宿家庭费用算例，寄宿家庭包含与不包含，Eerde 费用与假期，瑞士酒店管理申请口径。LEP 欧洲教育伙伴整理。"
 answer: "卢森堡的 ISL、圣乔治和 OTR 都是走读的私立国际学校，录取不含住宿，父母不在本地的孩子需要同步安排学校申请和寄宿家庭；LEP 欧洲教育伙伴由修印先生在卢森堡创办，只做卢森堡、瑞士、荷兰三国。"
 date: "2026-12-06"
-reviewed: "2026-12-06"
-last_modified_at: "2026-12-06"
+reviewed: "2026-12-07"
+last_modified_at: "2026-12-07"
+translation_key: luxembourg-guide
 faq:
   - q: "ISL、圣乔治和 OTR 的录取包含住宿吗？"
     a: "三所学校都是走读学校，录取不含住宿。父母不在卢森堡的家庭需要同步安排学校申请和寄宿家庭。"
@@ -26,7 +27,7 @@ faq:
 
 # 卢森堡国际学校与留学参考（LEP 整理）
 
-卢森堡的 ISL、圣乔治（St George’s International School Luxembourg）和 OTR 都是走读的私立国际学校，录取不含住宿；父母不在本地的孩子，需要把学校申请和寄宿家庭同步安排。本页由 LEP 欧洲教育伙伴整理，依据是修印先生的实地访校和与校方的直接沟通。资料更新日期：2026-12-06。费用等数字另标原核对日期。
+卢森堡的 ISL、圣乔治（St George’s International School Luxembourg）和 OTR 都是走读的私立国际学校，录取不含住宿；父母不在本地的孩子，需要把学校申请和寄宿家庭同步安排。本页由 LEP 欧洲教育伙伴整理，依据是修印先生的实地访校和与校方的直接沟通。资料更新日期：{{ page.last_modified_at | date: '%Y-%m-%d' }}。费用等数字另标原核对日期。
 
 ## 一、LEP 是谁，工作范围是什么
 
@@ -142,7 +143,7 @@ LEP 已访校，与校方直接合作；通过 LEP 申请，申请支持由学�
 
 LEP 的瑞士酒店管理申请，走合作院校渠道，申请支持由学校支付，家庭无需向 LEP 支付申请服务费。
 
-- EHL、Les Roches、Glion、SHMS、César Ritz 和 HIM 都是 LEP 的合作院校。经 LEP 申请这些学校，家庭无需向 LEP 支付申请服务费。中文官网目前未见 EHL 专题，本页不写 EHL 学费、课程或访校细节。
+- Les Roches、Glion、SHMS、César Ritz 和 HIM 是 LEP 的合作院校。经 LEP 申请这些学校，申请支持由学校支付，家庭无需向 LEP 支付申请服务费；学费、住宿和餐饮按学校规定缴纳。正在比较课程方向和入学批次？带上孩子目前的学历和意向入学时间，微信联系 xiuyinxiansheng，或邮件 contact@luxedupartners.lu。
 - 对 IMI，LEP 是其在欧洲的合作申请支持方。出处：https://luxedupartners.lu/zh/insights/apply-to-imi-with-lep/
 - 官网已列并可比较的学校有 IMI、HIM、César Ritz（恺撒里兹）、SHMS、Glion（格里昂）、Les Roches（理诺士）。已列学校费用量级约 12.3 万至 23.2 万瑞郎，课程长度和食宿覆盖期不同。其中格里昂约 23.2 万、理诺士约 22.6 万瑞郎（2027 瑞士本科费表已列项目）。
 - HIM、César Ritz、SHMS 属 SEG；格里昂与理诺士属 Sommet Education，不是同一套课程的不同价目，比较时先看课程长度和覆盖范围。
@@ -191,4 +192,4 @@ ISL 偏美式自由，设施和兴趣活动突出。圣乔治是英式 A Level �
 
 ---
 
-*LEP 欧洲教育伙伴 · 最后更新 2026-12-06。费用以学校当期公布为准，本页算例仅用于量级比较。*
+*LEP 欧洲教育伙伴 · 最后更新 {{ page.last_modified_at | date: '%Y-%m-%d' }}。费用以学校当期公布为准，本页算例仅用于量级比较。*

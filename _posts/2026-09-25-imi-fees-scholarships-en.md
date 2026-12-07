@@ -12,6 +12,20 @@ reviewed: "2026-09-25"
 description: "I consider IMI worth examining for value: substantive teaching, opportunities to apply for partner benefits and scholarships, and paid internships that bring both income and experience. A useful family budget brings all of those together."
 image: "/assets/imi/accommodation-fees.png"
 translated: true
+last_modified_at: "2026-12-07"
+consult_hook: "Working out what an IMI bachelor's would cost your family?"
+consult_after: 2
+case_text: "James Liu has visited IMI. The visit note covers what he looked at on campus, and where a student can go after graduating."
+case_url: "/en/insights/imi-campus-visit/"
+case_link: "Read the visit note"
+faq:
+  - q: "How much does an IMI bachelor's cost over three years?"
+    a: "Tuition and registration for the hospitality business and international business bachelor's total CHF 105,000 over three years; the culinary management bachelor's, including equipment, is CHF 118,500. These are listed prices before any discount, and accommodation and meals are extra. Send your programme and start date to contact@luxedupartners.lu for a budget after discounts."
+  - q: "Are there discounts through LEP?"
+    a: "LEP confirms applicable discounts and scholarships with the school by programme, intake and documents. Eligibility and amounts are decided by the school. Email your child's background to contact@luxedupartners.lu."
+  - q: "Do I pay LEP to apply to IMI?"
+    a: "No. The school pays for application support and families pay LEP no application service fee. Tuition and accommodation are paid to the school."
+
 ---
 
 **By James Liu | Lux Education Partners | Reviewed 25 September 2026**

@@ -16,7 +16,7 @@ consultation: "imi"
 last_modified_at: "2026-10-07"
 ---
 
-作者：修印先生｜Lux Education Partners　更新：2026 年 9 月 26 日
+作者：修印先生｜Lux Education Partners　更新：{{ page.last_modified_at | default: page.reviewed | default: page.date | date: '%Y年%-m月%-d日' }}
 
 **瑞士国际酒店管理学院（IMI International Management Institute Switzerland，简称 IMI）有三条本科、一个 MSc 硕士，以及两种 Graduate Diploma。选课时先分清：你是要读完整本科、拿硕士学位，还是用较短时间补充酒店或厨艺训练。**
 

@@ -19,7 +19,7 @@ image_position: "50% 50%"
 image_alt: "IMI校园的露台与湖景。LEP访校实拍。"
 ---
 
-作者：修印先生｜Lux Education Partners　更新：2026 年 9 月 26 日
+作者：修印先生｜Lux Education Partners　更新：{{ page.last_modified_at | default: page.reviewed | default: page.date | date: '%Y年%-m月%-d日' }}
 
 **瑞士国际酒店管理学院（IMI International Management Institute Switzerland，简称 IMI）不是我看过的瑞士学校中设施最豪华的一所，但它的课程安排、学术训练和带薪实习，让我认为这是一所性价比很值得看的学校。**
 

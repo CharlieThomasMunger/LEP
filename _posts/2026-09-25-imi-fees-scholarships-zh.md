@@ -13,10 +13,23 @@ description: "我认为 IMI 的性价比值得认真看。原因很具体：课�
 seo_description: "我认为 IMI 的性价比值得认真看。原因很具体：课程有实际内容，通过合作渠道可以申请优惠和奖学金，带薪实习还会带来收入。"
 image: "/assets/imi/accommodation-fees.png"
 consultation: "imi"
-last_modified_at: "2026-10-07"
+last_modified_at: "2026-12-07"
+consult_hook: "想把 IMI 的学费和入学时间放进家庭预算？"
+consult_after: 2
+case_text: "修印先生到访过 IMI。这篇访校记录写他在校园里看什么，以及更关心孩子读完能走哪条路。"
+case_url: "/zh/insights/imi-campus-visit/"
+case_link: "阅读访校记录"
+faq:
+  - q: "IMI 本科三年要多少钱？"
+    a: "酒店商业管理、国际商业管理本科三年学费与注册费合计 105,000 瑞郎，国际烹饪管理含设备费 118,500 瑞郎（本页公开列出，未扣优惠，食宿另计）。想看扣优惠后的家庭实际预算，把项目和入学时间发到微信 xiuyinxiansheng。"
+  - q: "通过 LEP 申请 IMI 有优惠吗？"
+    a: "LEP 会按项目、入学时间和材料与校方确认适用的优惠和奖学金，是否适用、金额多少以校方确认为准。邮件 contact@luxedupartners.lu，附上孩子背景即可评估。"
+  - q: "申请 IMI 要给 LEP 付费吗？"
+    a: "不用。申请支持由学校支付，家长无需向 LEP 支付申请服务费，学费食宿照常交学校。想把 IMI 与其他瑞士学校一起比较，微信 xiuyinxiansheng。"
+
 ---
 
-作者：修印先生｜Lux Education Partners　更新：2026 年 9 月 26 日
+作者：修印先生｜Lux Education Partners　更新：{{ page.last_modified_at | default: page.reviewed | default: page.date | date: '%Y年%-m月%-d日' }}
 
 **我认为瑞士国际酒店管理学院（IMI International Management Institute Switzerland，简称 IMI）的性价比值得认真看。原因很具体：课程有实际内容，通过合作渠道可以申请优惠和奖学金，带薪实习还会带来收入。** 家庭最终要承担多少，得把这几笔放在一起算。
 
