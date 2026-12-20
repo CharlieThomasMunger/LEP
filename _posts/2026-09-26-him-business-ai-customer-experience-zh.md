@@ -15,7 +15,22 @@ image: "/assets/fieldwork/him-james-campus-visit.jpg"
 
 school_key: "him"
 
-last_modified_at: "2026-10-07"
+last_modified_at: "2026-12-20"
+faq:
+  - q: "HIM（瑞士蒙特勒工商管理大学）是什么学校？QS 排名怎么看？"
+    a: "HIM Business School（瑞士蒙特勒工商管理大学，原 Hotel Institute Montreux）的本科是三年商业管理路线，设金融、市场营销、管理学和款待业管理四个方向，安排三段带薪实习。HIM 在 QS 2026 Hospitality & Leisure Management 学科排名中列世界第 8。这里指款待业与休闲管理学科，不能写成商科综合排名世界第八。对希望读商科，又愿意通过实际工作学习的学生，HIM 值得放进比较名单。"
+  - q: "HIM 本科有哪些方向？三次带薪实习是怎么安排的？"
+    a: "HIM 本科有四个方向：金融 Finance、市场营销 Marketing、管理学 Management、款待业管理 Hospitality Management。金融覆盖投资组合、资本市场等金融主题；市场营销覆盖奢侈品牌、数字营销、电子商务；管理学覆盖人力资源、运营、领导力；款待业管理覆盖会展、餐饮、收益管理、度假村业务。前期共享商业数学、会计、经济学、营销、跨文化沟通、客户体验等基础，后期再深化方向。简章列出三段各 4—6 个月的带薪实习。第一次可以建立基本职业习惯，之后应逐步增加对业务的理解和承担的责任。"
+  - q: "HIM 本科学位由谁颁发？瑞士 ES 文凭情况如何？"
+    a: "本科 BBA 学位由美国 Northwood University（诺斯伍德大学）颁发。瑞士 ES 高等专业文凭路线计划于 2026 年 10 月完成审批，对应入学届别的最新情况可咨询 LEP 核实。"
+  - q: "HIM 的 AI 与客户体验硕士（Master in Applied AI in Customer Experience）怎么读？预算多少？"
+    a: "Master in Applied AI in Customer Experience 是 HIM 的一年制应用 AI 客户体验硕士项目，采用线上、澳门和瑞士蒙特勒分阶段学习：1—3 月线上学习用户体验与商业 AI 基础；4—5 月在澳门学习数据、量化方法、算法及行业应用；6—9 月在瑞士蒙特勒学习 AI 产品、伦理与知识产权、客户体验等；10—12 月以线上项目完成综合项目。它不是全年都在瑞士上课。预算参考 CHF 38,000，费用为申请预算参考，可能略有变化，以最新项目价格为准。"
+  - q: "HIM 本科学费和总预算大概是多少？"
+    a: "2027 本科预算参考 CHF 131,800，是 SEG 四校本轮本科预算金额中较低的一项，含表内在校食宿与相关服务。另列 2,000 瑞郎保证金；假期、实习生活及个人支出另计。费用为申请预算参考，可能略有变化，最新项目价格直接找我们咨询。"
+  - q: "通过 LEP（Lux Education Partners）申请 HIM 需要收服务费吗？"
+    a: "通过 LEP 申请，家庭不付 LEP 申请服务费，申请支持由学校支付；学校学费、食宿、注册及第三方费用仍按相应项目支付。LEP 与 HIM 正式合作，会协助学校申请、争取奖学金，并把课程、学位与费用安排问到具体届别。"
+  - q: "怎么联系 LEP 对比 HIM 与其他瑞士合作院校或预约季度访校？"
+    a: "可以把 HIM 与瑞士国际酒店管理学院（IMI）商业本科、CRCS（César Ritz）商业本科一起比较，也可以对比 SHMS、Les Roches、Glion 等合作院校。比较时结合家庭预算、后续升学和目标国家。我们每个季度都会组织访校，联系 LEP 可以了解近期安排。联系方式：邮箱 contact@luxedupartners.lu，微信 xiuyinxiansheng，WhatsApp +352661221289。"
 ---
 
 作者：修印先生｜Lux Education Partners　更新：{{ page.last_modified_at | default: page.reviewed | default: page.date | date: '%Y年%-m月%-d日' }}
