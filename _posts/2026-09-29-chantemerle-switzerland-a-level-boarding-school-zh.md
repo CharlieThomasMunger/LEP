@@ -17,7 +17,7 @@ faq: [{"q": "Chantemerle 是 IB 学校吗？", "a": "学校目前公开的主要
 
 school_key: "chantemerle"
 
-last_modified_at: "2026-12-22T13:00:00+00:00"
+last_modified_at: "2026-12-22T14:00:00+00:00"
 consultation: "swiss"
 ---
 
@@ -35,6 +35,8 @@ consultation: "swiss"
 <div class="table-scroll" tabindex="0" role="region" aria-label="课程与费用对照表"><table><thead><tr><th scope="col">学习阶段</th><th scope="col">学校公布的通常年龄</th><th scope="col">主要用途</th></tr></thead><tbody><tr><td>英文中学衔接阶段</td><td>Cambridge 路线整体面向约11—18岁</td><td>建立英文学习和学科基础，衔接后续课程</td></tr><tr><td>IGCSE</td><td>通常14—16岁</td><td>学习较广的基础科目，为高中选科和 A Level 做准备</td></tr><tr><td>A Level</td><td>通常16—18岁</td><td>深入学习较少的学科，围绕大学专业准备</td></tr></tbody></table></div><figure class="article-photo"><a href="/assets/swiss/cm-fold-classroom.jpg" target="_blank" rel="noopener"><img src="/assets/swiss/cm-fold-classroom.jpg" alt="Chantemerle 教室与窗外景色" width="1200" height="1600" loading="lazy" decoding="async"></a><figcaption>Chantemerle 教室与窗外景色 · LEP实拍。</figcaption></figure>
 <p>A Level 值得考虑的一个原因，是学生可以把更多精力放在自己的优势科目上。但选择少，并不等于随意选择：将来读工程、经济、生命科学，所需科目可能不同；学校能否开出所需组合，也要提前落实。</p>
 <p>对已经在国内读高中的孩子，LEP会先看现有课程、英语能力和目标专业，再与校方讨论接入哪个阶段。不能只按照中国年级名称，一一对应到国际课程。</p>
+<h2 id="hospitality-a-levels">A Level 酒店管理方向</h2>
+<p>Chantemerle 还提供一条把学业与酒店、商业和管理实践结合起来的路径，并可快速衔接蒙特勒的 Swiss Hotel Management School（SHMS）。LEP 欧洲教育伙伴也是 SHMS 的官方合作伙伴。家庭可以选择这条 Chantemerle 路径，也可以通过 LEP 直接申请 SHMS。详见本站 <a href="/zh/insights/shms-hospitality-events-design/">SHMS 学校介绍</a>。</p>
 <h2 id="section-3">英语一般或者法语零基础，有没有过渡的办法？</h2>
 <p>学校提供英语和法语强化学习，也有把语言学习与正常学科、寄宿生活结合的融入项目。对还没有准备好直接进入毕业课程的孩子，可以评估先过渡、再进入正式升学阶段，而不是带着明显的语言缺口匆忙进入 A Level。</p>
 <p>如果家长选择法语方向，Chantemerle 也有为非母语学生设置的法语融入安排，帮助学生向 B1/B2 水平提升。B1/B2 是这类语言准备的培养目标，申请具体年级仍需单独评估。</p>
@@ -44,7 +46,7 @@ consultation: "swiss"
 <p>学校介绍的宿舍通常每间2—3人，男女生生活区域分开；有日常管理、夜间值守和课后自习支持。生活安排还包括体育、艺术和户外活动，以及对屏幕使用时间的管理。</p>
 <p>这些安排和我看到的“小而温馨”是两个角度：学校制度说明孩子平时如何生活，实地走访则能帮助家长判断，自己是否喜欢这样的环境。</p>
 <h2 id="personalised-sport-study">个性化支持与 Sport &amp; Study</h2>
-<p>Chantemerle 提供小班个性化学业支持与结构化指导，较适合需要个别关注或有学习差异的学生。学校的 Sport &amp; Study 项目让学生运动员可以把学业与瑞士体育俱乐部及学院的训练结合起来，项目包括足球、篮球、网球、马术、冰球和滑雪。符合参赛资格的学生，也可以参加正式锦标赛。详见 [小班定制支持与 Sport &amp; Study 适合哪两类孩子](/zh/insights/chantemerle-personalised-support-sport-study/)。</p>
+<p>Chantemerle 提供小班个性化学业支持与结构化指导，较适合需要个别关注或有学习差异的学生。学校的 Sport &amp; Study 项目让学生运动员可以把学业与瑞士体育俱乐部及学院的训练结合起来，项目包括足球、篮球、网球、马术、冰球和滑雪。符合参赛资格的学生，也可以参加正式锦标赛。详见 <a href="/zh/insights/chantemerle-personalised-support-sport-study/">小班定制支持与 Sport &amp; Study 适合哪两类孩子</a>。</p>
 <h2 id="section-5">2026/27 学年，七天寄宿一年要多少钱？</h2>
 <p>以下为学校 <strong>2026/27 学年公开收费，币种为瑞士法郎 CHF</strong>。走读、五天寄宿和七天寄宿不能混在一起比。</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="课程与费用对照表"><table><thead><tr><th scope="col">课程</th><th scope="col">走读 / 学年</th><th scope="col">学费＋五天寄宿</th><th scope="col">学费＋七天寄宿</th></tr></thead><tbody><tr><td>瑞士中学课程</td><td>CHF 25,500</td><td>CHF 51,500</td><td>CHF 59,500</td></tr><tr><td>瑞士 Matura 高中项目</td><td>CHF 25,500</td><td>CHF 51,500</td><td>CHF 59,500</td></tr><tr><td>Cambridge IGCSE / A Level</td><td>CHF 29,500</td><td>CHF 54,500</td><td>CHF 62,500</td></tr></tbody></table></div>
