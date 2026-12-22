@@ -3,7 +3,7 @@ layout: "node"
 ref: "cm1-swiss-school"
 cluster: "switzerland-boarding"
 reviewed: "2026-09-28"
-image: "/assets/swiss/cm02.jpg"
+image: "/assets/swiss/chantemerle-campus-drone.jpg"
 lang: "en"
 permalink: "/en/insights/chantemerle-switzerland-a-level-boarding-school/"
 title: "Is Chantemerle right for your child? A Levels, boarding life and annual fees"
@@ -11,15 +11,15 @@ description: "English A Levels, Swiss Matura, 2026/27 fees and James Liu’s obs
 date: "2026-09-29"
 school_article: true
 translated: true
-answer: "Chantemerle is worth exploring for an English-medium A Level education in a small, welcoming Swiss boarding school. My visit left a clear impression: relative to the number of pupils, the extracurricular facilities were extensive, and the scenery and accommodation were excellent. Families should compare its English pathway separately from the Swiss Maturité route."
+answer: "Chantemerle is worth exploring for an English-speaking Cambridge A Level education in a small, welcoming Swiss boarding school. Relative to the number of pupils, the extracurricular facilities are extensive, and the scenery and accommodation are excellent. Families should compare its English pathway separately from the French-speaking Swiss Federal Maturité diploma route, which opens access to prestigious Swiss public universities such as EPFL and ETHZ."
 faq: [{"q": "Does Chantemerle offer the IB?", "a": "Its currently published main pathways are Cambridge IGCSE/A Levels and Swiss Matura preparation. Families seeking the IB can ask LEP to compare schools such as Saint-Charles."}, {"q": "Can a pupil study A Levels without French?", "a": "The English route can be assessed on the pupil’s English, subject knowledge and the school’s evaluation. Being in a French-speaking region does not make it a French-taught course."}, {"q": "Does a small school mean fewer extracurricular facilities?", "a": "My impression was the opposite: provision was extensive relative to pupil numbers. For a particular sporting or artistic interest, contact us directly for the current timetable, availability and charges."}, {"q": "Is CHF 62,500 the final annual cost?", "a": "No. It is the English tuition and seven-day boarding rate. Additional items, insurance, examinations, transport and personal spending need to be included in the plan."}]
 
 school_key: "chantemerle"
 
-last_modified_at: "2026-10-28T06:09:08+00:00"
+last_modified_at: "2026-12-22T13:00:00+00:00"
 ---
 
-<figure class="article-photo"><a href="/assets/swiss/cm02.jpg" target="_blank" rel="noopener"><img src="/assets/swiss/cm02.jpg" alt="Lake and mountain views from Chantemerle’s terrace" width="1600" height="900" loading="eager" fetchpriority="high" decoding="async"></a><figcaption>Lake and mountain views from Chantemerle’s terrace · LEP photograph.</figcaption></figure>
+<figure class="article-photo"><a href="/assets/swiss/chantemerle-campus-drone.jpg" target="_blank" rel="noopener"><img src="/assets/swiss/chantemerle-campus-drone.jpg" alt="Aerial view of Chantemerle’s campus overlooking Lake Geneva and the Alps" width="1600" height="900" loading="eager" fetchpriority="high" decoding="async"></a><figcaption>Aerial view of Chantemerle’s campus overlooking Lake Geneva and the Alps.</figcaption></figure>
 {% include fieldwork-video.html %}
 <h2 id="section-1">Why consider a school of this size?</h2>
 <p>Chantemerle’s boarding campus is in Blonay, near Montreux and Lake Geneva, in French-speaking Switzerland. Its Matura teaching programme is in Vevey. Founded in 1966, the school currently describes a community of around 45 boarders and 55 day pupils.</p>
@@ -40,6 +40,8 @@ last_modified_at: "2026-10-28T06:09:08+00:00"
 <p>The school currently accepts day pupils from age six and boarders from age nine, with five- and seven-day options. Families remaining abroad should primarily examine the full arrangements attached to seven-day boarding.</p>
 <p>Published information describes rooms generally shared by two or three pupils, separate living areas for boys and girls, daily supervision, night duty and supervised study. Sport, arts, outdoor activities and limits on screen time form part of daily life.</p>
 <p>The school’s arrangements explain how boarding operates; visiting helps a family decide whether the small, welcoming atmosphere suits their child.</p>
+<h2 id="personalised-sport-study">Personalised support and Sport &amp; Study</h2>
+<p>Chantemerle offers small-class personalised academic support and structured guidance, which can suit pupils who benefit from individual attention or have learning differences. Its Sport &amp; Study programme allows student-athletes to combine academic study with training in Swiss sports clubs and academies, including football, basketball, tennis, horse riding, ice hockey and skiing. Eligible students may also compete in official championships, subject to the relevant eligibility requirements. See [personalised small-class support and the Sport &amp; Study programme](/en/insights/chantemerle-personalised-support-sport-study/).</p>
 <h2 id="section-5">What does the 2026/27 school year cost?</h2>
 <p>The following are <strong>published 2026/27 fees in Swiss francs (CHF)</strong>. Day tuition, five-day boarding and seven-day boarding should be compared separately.</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Programme and fee comparison"><table><thead><tr><th scope="col">Programme</th><th scope="col">Day tuition / year</th><th scope="col">Tuition + five-day boarding</th><th scope="col">Tuition + seven-day boarding</th></tr></thead><tbody><tr><td>Swiss lower secondary</td><td>CHF 25,500</td><td>CHF 51,500</td><td>CHF 59,500</td></tr><tr><td>Swiss Matura programme</td><td>CHF 25,500</td><td>CHF 51,500</td><td>CHF 59,500</td></tr><tr><td>Cambridge IGCSE / A Levels</td><td>CHF 29,500</td><td>CHF 54,500</td><td>CHF 62,500</td></tr></tbody></table></div>

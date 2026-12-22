@@ -10,7 +10,7 @@
     },
     {
       "ref": "cm1-swiss-school",
-      "image": "/assets/swiss/cm02.jpg"
+      "image": "/assets/swiss/chantemerle-campus-drone.jpg"
     },
     {
       "ref": "tasis-swiss-school",
@@ -82,7 +82,7 @@
         "country": "瑞士",
         "title": "Chantemerle 圣德美拉",
         "text": "小规模校园、住宿与升学路径",
-        "alt": "LEP 访校实拍：Chantemerle 校园眺望日内瓦湖"
+        "alt": "Chantemerle 校园航拍，俯瞰日内瓦湖与阿尔卑斯山"
       },
       {
         "country": "瑞士",
@@ -343,7 +343,7 @@
         "country": "Switzerland",
         "title": "Chantemerle",
         "text": "A small school, boarding life and academic pathways",
-        "alt": "The view of Lake Geneva from Chantemerle photographed during a LEP visit"
+        "alt": "Aerial view of Chantemerle’s campus overlooking Lake Geneva and the Alps"
       },
       {
         "country": "Switzerland",
@@ -595,7 +595,7 @@
         "country": "Suisse",
         "title": "Chantemerle",
         "text": "Une petite école, l’internat et les parcours scolaires",
-        "alt": "Vue du lac Léman depuis Chantemerle lors d’une visite LEP"
+        "alt": "Vue aérienne du campus de Chantemerle, face au Léman et aux Alpes"
       },
       {
         "country": "Suisse",

@@ -3,7 +3,7 @@ layout: "node"
 ref: "cm1-swiss-school"
 cluster: "switzerland-boarding"
 reviewed: "2026-09-28"
-image: "/assets/swiss/cm02.jpg"
+image: "/assets/swiss/chantemerle-campus-drone.jpg"
 lang: "zh"
 permalink: "/zh/insights/chantemerle-switzerland-a-level-boarding-school/"
 title: "瑞士 Chantemerle 圣特美勒适合什么孩子？A Level、寄宿生活与一年费用"
@@ -12,16 +12,16 @@ description: "了解Chantemerle圣特美勒英文A Level、法语Maturité、202
 date: "2026-09-29"
 school_article: true
 translated: false
-answer: "希望孩子在瑞士读英文 A Level，又更喜欢小规模、温馨的寄宿环境，可以认真了解 Chantemerle 圣特美勒。我到访后的印象很鲜明：学校虽小，相对学生人数而言，课外活动设施很齐全；风景和住宿环境都非常好。选校时，还要把英文路线和通向瑞士大学的 Maturité 路线分开比较。"
+answer: "希望孩子在瑞士接受英文 Cambridge A Level 教育，并偏好小规模、温馨寄宿环境的家庭，可以认真了解 Chantemerle。相对学生人数，学校的课外活动设施很齐全，风景与住宿条件也很好。选校时应把英文路线与法语授课的瑞士联邦 Maturité 文凭路线分开比较；后者可为进入 EPFL、ETHZ 等瑞士知名公立大学打开通道。"
 faq: [{"q": "Chantemerle 是 IB 学校吗？", "a": "学校目前公开的主要升学路线是 Cambridge IGCSE / A Level，以及瑞士 Matura。如果希望读 IB，可以让 LEP 同时比较圣查尔斯等学校。"}, {"q": "不会法语，可以读它的英文 A Level 吗？", "a": "可以评估英文路线。是否适合直接入读，还要看英语、相关学科基础和校方评估，所在地区讲法语不等于课程必须用法语上课。"}, {"q": "学校这么小，课外活动会不会很少？", "a": "我的访校印象恰好是：相对它的学生人数，课外活动设施很齐全。具体到某个孩子的运动或艺术兴趣，项目、时间和最新收费直接找我们咨询。"}, {"q": "七天寄宿 CHF 62,500 就是最后总支出吗？", "a": "不是。它是英文课程的学费加七天寄宿价，还需把附加项目、保险、考试、交通和个人消费列入计划。"}]
 
 school_key: "chantemerle"
 
-last_modified_at: "2026-10-28T06:09:08+00:00"
+last_modified_at: "2026-12-22T13:00:00+00:00"
 consultation: "swiss"
 ---
 
-<figure class="article-photo"><a href="/assets/swiss/cm02.jpg" target="_blank" rel="noopener"><img src="/assets/swiss/cm02.jpg" alt="Chantemerle 露台望向湖面与山景" width="1600" height="900" loading="eager" fetchpriority="high" decoding="async"></a><figcaption>Chantemerle 露台望向湖面与山景。LEP实拍。</figcaption></figure>
+<figure class="article-photo"><a href="/assets/swiss/chantemerle-campus-drone.jpg" target="_blank" rel="noopener"><img src="/assets/swiss/chantemerle-campus-drone.jpg" alt="Chantemerle 校园航拍，俯瞰日内瓦湖与阿尔卑斯山" width="1600" height="900" loading="eager" fetchpriority="high" decoding="async"></a><figcaption>Chantemerle 校园航拍，俯瞰日内瓦湖与阿尔卑斯山。</figcaption></figure>
 {% include lep-intent-contact.html %}
 {% include fieldwork-video.html %}
 <h2 id="section-1">学校小，为什么仍然值得专门了解？</h2>
@@ -43,6 +43,8 @@ consultation: "swiss"
 <p>学校目前接收6岁起的走读学生，寄宿从9岁起，并提供五天和七天寄宿。对父母留在中国的家庭，应主要评估七天寄宿的完整安排。</p>
 <p>学校介绍的宿舍通常每间2—3人，男女生生活区域分开；有日常管理、夜间值守和课后自习支持。生活安排还包括体育、艺术和户外活动，以及对屏幕使用时间的管理。</p>
 <p>这些安排和我看到的“小而温馨”是两个角度：学校制度说明孩子平时如何生活，实地走访则能帮助家长判断，自己是否喜欢这样的环境。</p>
+<h2 id="personalised-sport-study">个性化支持与 Sport &amp; Study</h2>
+<p>Chantemerle 提供小班个性化学业支持与结构化指导，较适合需要个别关注或有学习差异的学生。学校的 Sport &amp; Study 项目让学生运动员可以把学业与瑞士体育俱乐部及学院的训练结合起来，项目包括足球、篮球、网球、马术、冰球和滑雪。符合参赛资格的学生，也可以参加正式锦标赛。详见 [小班定制支持与 Sport &amp; Study 适合哪两类孩子](/zh/insights/chantemerle-personalised-support-sport-study/)。</p>
 <h2 id="section-5">2026/27 学年，七天寄宿一年要多少钱？</h2>
 <p>以下为学校 <strong>2026/27 学年公开收费，币种为瑞士法郎 CHF</strong>。走读、五天寄宿和七天寄宿不能混在一起比。</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="课程与费用对照表"><table><thead><tr><th scope="col">课程</th><th scope="col">走读 / 学年</th><th scope="col">学费＋五天寄宿</th><th scope="col">学费＋七天寄宿</th></tr></thead><tbody><tr><td>瑞士中学课程</td><td>CHF 25,500</td><td>CHF 51,500</td><td>CHF 59,500</td></tr><tr><td>瑞士 Matura 高中项目</td><td>CHF 25,500</td><td>CHF 51,500</td><td>CHF 59,500</td></tr><tr><td>Cambridge IGCSE / A Level</td><td>CHF 29,500</td><td>CHF 54,500</td><td>CHF 62,500</td></tr></tbody></table></div>

@@ -9,7 +9,7 @@
   "seo_title": "国际中小学与寄宿｜卢森堡瑞士荷兰",
   "description": "为孩子选择课程、学校与日常照顾。比较卢森堡的国际学校与寄宿家庭、瑞士和荷兰的寄宿教育，再由 LEP 衔接校方沟通、申请与访校。",
   "image": "/assets/eerde/eerde-historic-campus-lep.jpg",
-  "last_modified_at": "2026-12-17T09:40:00+00:00",
+  "last_modified_at": "2026-12-22T13:00:00+00:00",
   "faq": [
     {
       "q": "卢森堡、瑞士、荷兰的国际学校和寄宿学校怎么选？",

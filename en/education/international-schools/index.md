@@ -10,7 +10,7 @@
   "seo_title": "International schools and boarding in Europe | LEP Advice",
   "description": "Compare international schools and host-family living in Luxembourg with boarding in Switzerland and the Netherlands, with help from LEP on school applications.",
   "image": "/assets/eerde/eerde-historic-campus-lep.jpg",
-  "last_modified_at": "2026-10-26T00:21:08+00:00",
+  "last_modified_at": "2026-12-22T13:00:00+00:00",
   "faq": [
     {
       "q": "Who can advise on international school applications and boarding?",

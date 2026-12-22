@@ -3,7 +3,7 @@ layout: "node"
 ref: "cm1-swiss-school"
 cluster: "switzerland-boarding"
 reviewed: "2026-09-28"
-image: "/assets/swiss/cm02.jpg"
+image: "/assets/swiss/chantemerle-campus-drone.jpg"
 lang: "fr"
 permalink: "/fr/insights/chantemerle-switzerland-a-level-boarding-school/"
 title: "Chantemerle convient-il à votre enfant ? A Levels, internat et budget annuel"
@@ -11,15 +11,15 @@ description: "A Levels anglophones, maturité suisse, tarifs 2026/27 et observat
 date: "2026-09-29"
 school_article: true
 translated: true
-answer: "Chantemerle mérite d’être considéré pour préparer des A Levels en anglais dans un petit internat suisse chaleureux. Lors de ma visite, j’ai trouvé les équipements extrascolaires très complets au regard du nombre d’élèves, et le paysage comme l’hébergement excellents. Il faut distinguer cette voie anglophone du parcours de maturité suisse."
+answer: "Chantemerle mérite d’être étudié pour une formation Cambridge A Level en anglais dans un petit internat suisse chaleureux. Au regard du nombre d’élèves, les équipements extrascolaires sont très complets, et le paysage comme l’hébergement sont excellents. Les familles doivent distinguer cette voie anglophone du parcours de Maturité fédérale suisse, enseigné en français, qui ouvre l’accès à des universités publiques suisses prestigieuses telles que l’EPFL et l’ETHZ."
 faq: [{"q": "Chantemerle propose-t-il l’IB ?", "a": "Les principales voies actuellement publiées sont Cambridge IGCSE/A Levels et la préparation à la maturité suisse. Pour l’IB, LEP peut comparer des écoles comme Saint-Charles."}, {"q": "Peut-on préparer les A Levels sans français ?", "a": "La voie anglophone peut être évaluée selon l’anglais, les bases disciplinaires et l’appréciation de l’école. Une région francophone n’implique pas un enseignement de ce cursus en français."}, {"q": "Une petite école signifie-t-elle peu d’équipements extrascolaires ?", "a": "Mon impression a été inverse : les équipements étaient très complets au regard du nombre d’élèves. Pour une activité précise, contactez-nous directement : nous vous donnons les horaires, disponibilités et frais à jour."}, {"q": "CHF 62 500 correspond-il au coût final de l’année ?", "a": "Non. C’est le tarif de scolarité anglophone avec internat sept jours. Il faut ajouter les postes supplémentaires, assurance, examens, transports et dépenses personnelles."}]
 
 school_key: "chantemerle"
 
-last_modified_at: "2026-10-28T06:09:08+00:00"
+last_modified_at: "2026-12-22T13:00:00+00:00"
 ---
 
-<figure class="article-photo"><a href="/assets/swiss/cm02.jpg" target="_blank" rel="noopener"><img src="/assets/swiss/cm02.jpg" alt="Vue sur le lac et les montagnes depuis la terrasse de Chantemerle" width="1600" height="900" loading="eager" fetchpriority="high" decoding="async"></a><figcaption>Vue sur le lac et les montagnes depuis la terrasse de Chantemerle · Photo LEP.</figcaption></figure>
+<figure class="article-photo"><a href="/assets/swiss/chantemerle-campus-drone.jpg" target="_blank" rel="noopener"><img src="/assets/swiss/chantemerle-campus-drone.jpg" alt="Vue aérienne du campus de Chantemerle, face au Léman et aux Alpes" width="1600" height="900" loading="eager" fetchpriority="high" decoding="async"></a><figcaption>Vue aérienne du campus de Chantemerle, face au Léman et aux Alpes.</figcaption></figure>
 {% include fieldwork-video.html %}
 <h2 id="section-1">Pourquoi s’intéresser à une école de cette taille ?</h2>
 <p>Le campus d’internat de Chantemerle est à Blonay, près de Montreux et du Léman, en Suisse romande. L’enseignement du programme de maturité se déroule à Vevey. Fondée en 1966, l’école présente actuellement une communauté d’environ 45 internes et 55 externes.</p>
@@ -40,6 +40,8 @@ last_modified_at: "2026-10-28T06:09:08+00:00"
 <p>L’école annonce actuellement l’externat dès six ans et l’internat dès neuf ans, avec des formules cinq et sept jours. Pour des parents restant à l’étranger, il faut principalement examiner l’ensemble des modalités de l’internat sept jours.</p>
 <p>Les informations publiées décrivent généralement des chambres de deux ou trois élèves, des espaces de vie séparés pour filles et garçons, une présence quotidienne et nocturne ainsi qu’une étude encadrée. Sport, arts, activités de plein air et encadrement du temps d’écran font partie de l’organisation.</p>
 <p>Ces dispositions expliquent le fonctionnement quotidien. La visite permet à la famille d’apprécier si l’atmosphère petite et chaleureuse correspond à son enfant.</p>
+<h2 id="personalised-sport-study">Accompagnement personnalisé et Sport &amp; Study</h2>
+<p>Chantemerle propose un accompagnement scolaire personnalisé en petits effectifs et un suivi structuré, adapté aux élèves qui bénéficient d’une attention individuelle ou présentent des différences d’apprentissage. Le programme Sport &amp; Study permet aux élèves sportifs de concilier les études avec l’entraînement dans des clubs et académies suisses, notamment en football, basketball, tennis, équitation, hockey sur glace et ski. Les élèves éligibles peuvent également participer à des championnats officiels, sous réserve des conditions requises. Voir [l’accompagnement personnalisé et le programme Sport &amp; Study](/fr/insights/chantemerle-personalised-support-sport-study/).</p>
 <h2 id="section-5">Quel budget prévoir pour 2026/27 ?</h2>
 <p>Voici les <strong>tarifs publiés pour 2026/27 en francs suisses (CHF)</strong>. Externat, internat cinq jours et internat sept jours doivent être comparés séparément.</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="Comparaison des programmes et tarifs"><table><thead><tr><th scope="col">Programme</th><th scope="col">Externat / an</th><th scope="col">Scolarité + internat cinq jours</th><th scope="col">Scolarité + internat sept jours</th></tr></thead><tbody><tr><td>Secondaire suisse</td><td>CHF 25 500</td><td>CHF 51 500</td><td>CHF 59 500</td></tr><tr><td>Maturité suisse</td><td>CHF 25 500</td><td>CHF 51 500</td><td>CHF 59 500</td></tr><tr><td>Cambridge IGCSE / A Levels</td><td>CHF 29 500</td><td>CHF 54 500</td><td>CHF 62 500</td></tr></tbody></table></div>

@@ -4,7 +4,7 @@
   "lang": "zh",
   "permalink": "/zh/destinations/switzerland/",
   "translation_key": "destination-switzerland",
-  "last_modified_at": "2026-12-13T09:30:00+00:00",
+  "last_modified_at": "2026-12-22T13:00:00+00:00",
   "title": "瑞士留学：国际寄宿中小学与酒店管理商科分开选",
   "heading": "瑞士寄宿学校与酒店管理留学",
   "description": "修印先生实地走访瑞士学校，与校长、老师和学生交流。比较Wikon、ENSR、Lémania及IMI、CRCS、Les Roches、Glion的课程、寄宿、费用与实习收支，LEP协助申请及访校。",
@@ -59,6 +59,7 @@ LEP 的瑞士留学服务覆盖低龄、小学、初中和高中阶段。我们�
 
 - [圣查尔斯 Saint-Charles 适合中国孩子吗？英文 IB、寄宿费用与瑞士升学路线](/zh/insights/saint-charles-switzerland-boarding-school/)
 - [瑞士 Chantemerle 圣特美勒适合什么孩子？A Level、寄宿生活与一年费用](/zh/insights/chantemerle-switzerland-a-level-boarding-school/)
+- [瑞士 Chantemerle 寄宿学校：小班定制支持与 Sport & Study 体育学业项目，适合哪两类孩子？](/zh/insights/chantemerle-personalised-support-sport-study/)
 - [TASIS瑞士美国学校适合什么孩子？IB、AP、寄宿年级与2026/27费用](/zh/insights/tasis-switzerland-ib-ap-boarding-school/)
 
 ## 酒店管理高等教育：本科与研究生
