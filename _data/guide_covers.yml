@@ -29,3 +29,12 @@ seg-guide-s6:
 # Show the second confirmed St George’s portrait in the case-study card.
 lux-guide-l5:
   position: 50% 50%
+
+# Keep the Sport & Study listing card distinct from the UK-transfer card, which already uses the campus drone photo.
+chantemerle-personalised-support-sport-study:
+  image: /assets/swiss/cm-fold-sport.jpg
+  position: 50% 45%
+  caption:
+    zh: Chantemerle 室内体育馆 · LEP实拍
+    en: Chantemerle indoor sports hall · LEP photograph
+    fr: Salle de sport de Chantemerle · Photo LEP

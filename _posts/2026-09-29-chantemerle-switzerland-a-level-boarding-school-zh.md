@@ -44,7 +44,7 @@ consultation: "swiss"
 <p>学校介绍的宿舍通常每间2—3人，男女生生活区域分开；有日常管理、夜间值守和课后自习支持。生活安排还包括体育、艺术和户外活动，以及对屏幕使用时间的管理。</p>
 <p>这些安排和我看到的“小而温馨”是两个角度：学校制度说明孩子平时如何生活，实地走访则能帮助家长判断，自己是否喜欢这样的环境。</p>
 <h2 id="personalised-sport-study">个性化支持与 Sport &amp; Study</h2>
-<p>Chantemerle 提供小班个性化学业支持与结构化指导，较适合需要个别关注或有学习差异的学生。学校的 Sport &amp; Study 项目让学生运动员可以把学业与瑞士体育俱乐部及学院的训练结合起来，项目包括足球、篮球、网球、马术、冰球和滑雪。符合参赛资格的学生，也可以参加正式锦标赛。</p>
+<p>Chantemerle 提供小班个性化学业支持与结构化指导，较适合需要个别关注或有学习差异的学生。学校的 Sport &amp; Study 项目让学生运动员可以把学业与瑞士体育俱乐部及学院的训练结合起来，项目包括足球、篮球、网球、马术、冰球和滑雪。符合参赛资格的学生，也可以参加正式锦标赛。详见 [小班定制支持与 Sport &amp; Study 适合哪两类孩子](/zh/insights/chantemerle-personalised-support-sport-study/)。</p>
 <h2 id="section-5">2026/27 学年，七天寄宿一年要多少钱？</h2>
 <p>以下为学校 <strong>2026/27 学年公开收费，币种为瑞士法郎 CHF</strong>。走读、五天寄宿和七天寄宿不能混在一起比。</p>
 <div class="table-scroll" tabindex="0" role="region" aria-label="课程与费用对照表"><table><thead><tr><th scope="col">课程</th><th scope="col">走读 / 学年</th><th scope="col">学费＋五天寄宿</th><th scope="col">学费＋七天寄宿</th></tr></thead><tbody><tr><td>瑞士中学课程</td><td>CHF 25,500</td><td>CHF 51,500</td><td>CHF 59,500</td></tr><tr><td>瑞士 Matura 高中项目</td><td>CHF 25,500</td><td>CHF 51,500</td><td>CHF 59,500</td></tr><tr><td>Cambridge IGCSE / A Level</td><td>CHF 29,500</td><td>CHF 54,500</td><td>CHF 62,500</td></tr></tbody></table></div>
