@@ -4,7 +4,7 @@
   "lang": "fr",
   "permalink": "/fr/destinations/switzerland/",
   "translation_key": "destination-switzerland",
-  "last_modified_at": "2026-10-26T00:21:08+00:00",
+  "last_modified_at": "2026-12-22T13:00:00+00:00",
   "title": "Internats et études hôtelières en Suisse",
   "heading": "Internats et études hôtelières en Suisse",
   "title_exact": true,

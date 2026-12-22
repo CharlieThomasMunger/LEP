@@ -9,10 +9,10 @@
   "answer": "Changer de pays n’impose pas, en soi, de redoubler. La continuité des matières et du cursus est déterminante. À mon avis, les familles recherchant qualité éducative, environnement international et maîtrise du budget doivent comparer sérieusement la Suisse. L’internat suivi d’une université publique suisse peut modifier sensiblement le coût total. LEP confronte résultats, langues et budget à des écoles précises.",
   "date": "2026-10-27",
   "reviewed": "2026-10-27",
-  "last_modified_at": "2026-10-28T06:09:08+00:00",
+  "last_modified_at": "2026-12-22T13:00:00+00:00",
   "permalink": "/fr/insights/uk-private-school-transfer-switzerland/",
-  "image": "/assets/swiss/cm02.jpg",
-  "image_alt": "Vue sur le lac et espaces extérieurs de Chantemerle.",
+  "image": "/assets/swiss/chantemerle-campus-drone.jpg",
+  "image_alt": "Vue aérienne du campus de Chantemerle, face au Léman et aux Alpes.",
   "image_position": "50% 45%",
   "custom_lep_support": true,
   "has_topic_navigation": true,
@@ -38,7 +38,7 @@
   "education_key": "schools"
 }
 ---
-<figure class="article-photo"><img src="/assets/swiss/cm02.jpg" width="1600" height="900" alt="Vue sur le lac et espaces extérieurs de Chantemerle." loading="eager" decoding="async"><figcaption>Vue sur le lac et espaces extérieurs de Chantemerle.</figcaption></figure>
+<figure class="article-photo"><img src="/assets/swiss/chantemerle-campus-drone.jpg" width="1600" height="900" alt="Vue aérienne du campus de Chantemerle, face au Léman et aux Alpes." loading="eager" decoding="async"><figcaption>Vue aérienne du campus de Chantemerle, face au Léman et aux Alpes.</figcaption></figure>
 <h2>Regarder l’ensemble du projet éducatif</h2>
 <p>Les familles s’intéressent de plus en plus au lien entre formation et avenir professionnel. Je ne considère pas la Suisse comme un choix par défaut destiné seulement à dépenser moins. Nos visites ont révélé des écoles intéressantes par leurs enseignements, leur cadre de vie et leurs échanges internationaux.</p>
 <p>Le Royaume-Uni conserve des dispositifs pour les diplômés admissibles et les emplois parrainés ; la Suisse applique ses propres conditions d’accès au travail. Un changement d’école doit être évalué par le cursus, la vie quotidienne, le budget et les choix futurs.</p>

@@ -4,7 +4,7 @@
   "lang": "en",
   "permalink": "/en/destinations/switzerland/",
   "translation_key": "destination-switzerland",
-  "last_modified_at": "2026-10-26T00:21:08+00:00",
+  "last_modified_at": "2026-12-22T13:00:00+00:00",
   "title": "Swiss boarding schools and hospitality studies",
   "heading": "Swiss boarding schools and hospitality studies",
   "title_exact": true,

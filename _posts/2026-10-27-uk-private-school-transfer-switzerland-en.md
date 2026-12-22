@@ -9,10 +9,10 @@
   "answer": "Changing countries does not by itself require repeating a school year. Curriculum and subject continuity are decisive. In my view, families seeking strong education, an international environment and a considered long-term budget should compare Switzerland seriously. Boarding school followed by a Swiss public university can change the overall cost substantially. LEP assesses grades, languages and budget against actual schools.",
   "date": "2026-10-27",
   "reviewed": "2026-10-27",
-  "last_modified_at": "2026-10-28T06:09:08+00:00",
+  "last_modified_at": "2026-12-22T13:00:00+00:00",
   "permalink": "/en/insights/uk-private-school-transfer-switzerland/",
-  "image": "/assets/swiss/cm02.jpg",
-  "image_alt": "Lake views and outdoor space at Chantemerle.",
+  "image": "/assets/swiss/chantemerle-campus-drone.jpg",
+  "image_alt": "Aerial view of Chantemerle’s campus overlooking Lake Geneva and the Alps.",
   "image_position": "50% 45%",
   "custom_lep_support": true,
   "has_topic_navigation": true,
@@ -38,7 +38,7 @@
   "education_key": "schools"
 }
 ---
-<figure class="article-photo"><img src="/assets/swiss/cm02.jpg" width="1600" height="900" alt="Lake views and outdoor space at Chantemerle." loading="eager" decoding="async"><figcaption>Lake views and outdoor space at Chantemerle.</figcaption></figure>
+<figure class="article-photo"><img src="/assets/swiss/chantemerle-campus-drone.jpg" width="1600" height="900" alt="Aerial view of Chantemerle’s campus overlooking Lake Geneva and the Alps." loading="eager" decoding="async"><figcaption>Aerial view of Chantemerle’s campus overlooking Lake Geneva and the Alps.</figcaption></figure>
 <h2>Compare the full education plan</h2>
 <p>Parents increasingly ask how education connects to future work, not just what the next school year offers. I do not see Switzerland as a compromise chosen solely to spend less. Our visits revealed schools worth considering for their teaching options, living environment and international exchange.</p>
 <p>The UK retains Graduate and sponsored work routes for eligible graduates; Switzerland has its own employment-admission conditions. A school move should improve curriculum, living arrangements, affordability and future choices rather than be treated as a work-permit outcome.</p>

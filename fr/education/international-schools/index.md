@@ -10,7 +10,7 @@
   "seo_title": "Écoles internationales et internats en Europe | Conseil LEP",
   "description": "Comparez les écoles internationales et les familles d’accueil au Luxembourg avec les internats de Suisse et des Pays-Bas. LEP vous accompagne dans vos candidatures.",
   "image": "/assets/eerde/eerde-historic-campus-lep.jpg",
-  "last_modified_at": "2026-10-26T00:21:08+00:00",
+  "last_modified_at": "2026-12-22T13:00:00+00:00",
   "faq": [
     {
       "q": "Qui peut nous conseiller sur les écoles internationales et les internats ?",

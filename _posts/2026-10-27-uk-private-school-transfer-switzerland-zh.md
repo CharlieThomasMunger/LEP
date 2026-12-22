@@ -10,10 +10,10 @@
   "answer": "英国私校转瑞士，不会仅因换国家就必须降级，关键在课程和科目能否衔接。我的判断是：对重视教育质量、国际环境和长期投入的家庭，瑞士值得认真比较。尤其把寄宿中学与瑞士公立大学放在一条完整路线里算，成本优势可能在大学阶段明显展开。LEP会结合成绩、语言与预算，落实到具体学校。",
   "date": "2026-10-27",
   "reviewed": "2026-10-27",
-  "last_modified_at": "2026-10-28T06:09:08+00:00",
+  "last_modified_at": "2026-12-22T13:00:00+00:00",
   "permalink": "/zh/insights/uk-private-school-transfer-switzerland/",
-  "image": "/assets/swiss/cm02.jpg",
-  "image_alt": "Chantemerle校园的湖景与户外空间。",
+  "image": "/assets/swiss/chantemerle-campus-drone.jpg",
+  "image_alt": "Chantemerle 校园航拍，俯瞰日内瓦湖与阿尔卑斯山。",
   "image_position": "50% 45%",
   "custom_lep_support": true,
   "has_topic_navigation": true,
@@ -45,7 +45,7 @@
 ---
 
 
-<figure class="article-photo"><img src="/assets/swiss/cm02.jpg" width="1600" height="900" alt="Chantemerle校园的湖景与户外空间。" loading="eager" decoding="async"><figcaption>Chantemerle校园的湖景与户外空间。</figcaption></figure>
+<figure class="article-photo"><img src="/assets/swiss/chantemerle-campus-drone.jpg" width="1600" height="900" alt="Chantemerle 校园航拍，俯瞰日内瓦湖与阿尔卑斯山。" loading="eager" decoding="async"><figcaption>Chantemerle 校园航拍，俯瞰日内瓦湖与阿尔卑斯山。</figcaption></figure>
 <h2>为什么我觉得英国私校家庭值得比较瑞士？</h2>
 <p>我看这个问题，核心是两件事：已经承担的教育成本，以及孩子毕业后的发展机会。家庭越来越关心教育能否与日后的就业连接起来，投入不再只是为了几年海外学习生活。</p>
 <p>我不把瑞士理解为因为预算退而求其次的选择。结合这次访校，我认为一些瑞士学校完全值得在教育内容、生活环境和国际交流方面认真考虑。尤其不要只比下一年的中学账单，要把高中、本科乃至硕士的总投入一起看。</p>
