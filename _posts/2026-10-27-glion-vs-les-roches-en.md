@@ -6,6 +6,7 @@
   "cluster": "switzerland-hotel",
   "title": "Glion or Les Roches: comparing cost, courses and what we saw on campus",
   "description": "Both schools combine practical learning with business pathways beyond hotels.",
+  "seo_description": "Compare Glion vs Les Roches for 2027: Swiss bachelor listed charges (~CHF 232,200 vs CHF 226,400), courses, campuses and firsthand visit notes from LEP.",
   "answer": "Both schools combine practical learning with business pathways beyond hotels. Their listed 2027 Swiss bachelor charges are about CHF 232,200 at Glion and CHF 226,400 at Les Roches, before later housing and personal spending. LEP recommends comparing the intended career, complete budget and campus experience, then checking the programme, campus and transfer conditions.",
   "date": "2026-10-27",
   "reviewed": "2026-10-27",

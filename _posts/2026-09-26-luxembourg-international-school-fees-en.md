@@ -9,6 +9,7 @@
   "cluster": "luxembourg-school",
   "title": "Luxembourg secondary-school costs without accompanying parents: tuition, host family and first-year cash",
   "description": "For a child attending a private English-medium school in Luxembourg while parents remain abroad, the upper-secondary examples below combine school fees and a host-family reference at EUR 41,992–49,226 per year. First-entry charges, LEP local services and other personal spending a",
+  "seo_description": "2026/27 Luxembourg English-medium secondary costs without parents locally: tuition + host family EUR 41,992–49,226/year (upper secondary), plus first-year cash.",
   "answer": "For a child attending a private English-medium school in Luxembourg while parents remain abroad, the upper-secondary examples below combine school fees and a host-family reference at EUR 41,992–49,226 per year. First-entry charges, LEP local services and other personal spending are then added. LEP builds the school and living budget together.",
   "date": "2026-09-26",
   "reviewed": "2026-10-12",
