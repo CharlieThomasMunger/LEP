@@ -6,7 +6,7 @@
   "ref": "netherlands-n4",
   "cluster": "netherlands-school",
   "title": "Eerde boarding-school costs: tuition, first-year cash and holiday arrangements",
-  "description": "Eerde’s 2026/27 tuition and boarding total is EUR 61,600 for IGCSE or IB DP and EUR 57,900 for Middle Years. Families without accompanying parents also need first-entry cash and a plan for holidays when the boarding house closes. LEP works with Eerde and connects these details to",
+  "description": "Eerde’s 2026/27 tuition and boarding is EUR 61,600 for IGCSE or IB DP and EUR 57,900 for Middle Years, plus first-year cash and holiday planning.",
   "answer": "Eerde’s 2026/27 tuition and boarding total is EUR 61,600 for IGCSE or IB DP and EUR 57,900 for Middle Years. Families without accompanying parents also need first-entry cash and a plan for holidays when the boarding house closes. LEP works with Eerde and connects these details to the application.",
   "date": "2026-09-27",
   "reviewed": "2026-10-12",
